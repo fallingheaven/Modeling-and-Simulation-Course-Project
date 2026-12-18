@@ -1,0 +1,31 @@
+{
+  "groups": 3,
+  "episodes": 60,
+  "transitions": 12000,
+  "baseline": "332e2e6db22ee0c12cd58c497bda99006c09f3f18b1a3e0971d2eb52330effe2",
+  "protocol": "e3c16ffe3684136aeabbeff4950395cdc8f13a3b255e8a776e22510dd93ffc7b",
+  "sources": {
+    "analyze_teacher14.py": "b4823d6330c23c10560513b939a6a739563508e712b387e50969a7b0b2da7eb4",
+    "teacher14_common.py": "902104fbe9ef1f62081989e1424258fa37035e8980a421a836516bf461c6dd05",
+    "analyze_prompt_data.py": "e6e67885ad36af208b24bc730b95ede2f0da11b984dbd17e5386d41cfcbafe29",
+    "analyze_teacher_prefix.py": "1ad4ed20352d77b3edc4a2cffa49b9c2e6298fc1de381840e2cbf041900c59de",
+    "analyze_teacher_lookup.py": "34a00c02d9fc5ddc56ddcde21d796baaf736b56115ecb716a363861e52efa9e1"
+  },
+  "inputs": {
+    "A0": "6d5121baf9a4922eb2862419e57084414b3f885678431fd090fc07dec07b5397",
+    "A1": "3a52d447e222234ef0bb1abf80e2436ce4371ee87e897f73742b308d1cb21d67",
+    "A2": "8d3659e7f58ea5005c2c63237dc54bf4c84ca871ef582256d3bc3fbf41954ea0",
+    "C0": "6d0b4c4720368586c945ac5592397583a859e0555a36a76712110470a69830ca",
+    "C1": "fc562a3aceba79f48e37e30e6ef43cc5e78496ea837ab51c5df61168ae7f5f40",
+    "C2": "27bf226fe39f190053c9d52c6c346a099100734a0e1b0d2ae656bbb80c92fd1a"
+  },
+  "files": {
+    "costs.csv": "e8cf35e2b9dac7856ebf290613b181b82e07c5c650f6f53dbfbb0bdfa55fa902",
+    "differences.csv": "635172759b7b40a75f7efac4a97c7c5f3e03698b8b3a58f967e637520c567489",
+    "directions.csv": "81a5a733ad2b46b81c9740e7e532ab31dd94f084a183c635759d8e99e89c5666",
+    "episodes.csv": "978adcc86ad53dda6be1bb4edca3c87c8de2749906916428047fe56db182a311",
+    "lookup.csv": "9623e4e85d51f9e3b6b9eb62ff1811751e308e6f6a32b535702527c03dc7f2bd",
+    "lookup_episodes.csv": "6385665ebbfe327da02650806d9f385e9854b942a45a87cf7eca398b6cb4ca61",
+    "summary.csv": "b0e8c451a712b04fb67764e1beb7b440ec66e9ed3dd91648ec5e5cb6baa8a3c1"
+  }
+}

@@ -1,0 +1,5 @@
+condition,starts,rounds,cumulative_return_mean,cumulative_return_sample_std,first_improved_episode,improved_points,final_10_mean,target_update_interval
+LORO shared,1,5,-60000.0,0.0,,0,-200.0,200
+LORO reload,1,5,-59555.6,608.8893988237932,153.0,65,-193.26,200
+LORO-mix,1,5,-60000.0,0.0,,0,-200.0,1000
+On-policy,1,5,-59951.8,107.77847651549068,15.0,11,-200.0,1000

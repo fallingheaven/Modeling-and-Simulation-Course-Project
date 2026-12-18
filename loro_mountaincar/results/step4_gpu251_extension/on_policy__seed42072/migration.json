@@ -1,0 +1,54 @@
+{
+  "source": "results/gpu_ablation_6000_resumable/onpolicy__seed42072",
+  "blocks": 400,
+  "source_sha256": "065c2acd5b33f8d2dabbd317d7e33e6db3e08bb8d31d84f26f9ff2f978e4d329",
+  "source_csv_sha256": "0aa7c5b10357c09a00b5da9b229a3e5c1da74587001442aebe8ff5fafc206e86",
+  "staged_sha256": "5ebd3ad6b76f1ba43dcd78bc4ddb6dfb3b58d7669020d4f553831885411a824b",
+  "old_fingerprint": {
+    "files": {
+      "train.py": "12d72b76842bed9179dc720843e4b7dfcbe27715379c775cf2f67e6bc0676001",
+      "experiment_state.py": "aae0425be901841ef4b9b37fa0228cd052443e8f5a355eea0285e665402cec2e",
+      "dataset_utils.py": "0503570370b627618bfc2f2d598540f014d50034e0306946d7cabee83deafddf",
+      "mountaincar_core.py": "8752838226081ad793f470971e49bd3e9dbcdb9812304d7868c7ef863b35dd6a"
+    },
+    "versions": {
+      "torch": "2.5.1+cu121",
+      "d3rlpy": "2.6.1",
+      "gymnasium": "0.29.1",
+      "numpy": "2.2.6"
+    },
+    "torch_threads": 16,
+    "resolved_device": "cuda:0",
+    "runner": "6f2bb4ed0e794f5452d25fde927fd18e3ff56ab9a6b83fd43d6e8050e4d070de"
+  },
+  "new_fingerprint": {
+    "files": {
+      "train.py": "6e1a4f80dcd305b3bb42568d6c05a902e059222327cc529ec5845fe3ae271e41",
+      "experiment_state.py": "aae0425be901841ef4b9b37fa0228cd052443e8f5a355eea0285e665402cec2e",
+      "dataset_utils.py": "2b3768da4ce516ba9f071b1c12d706f311113fa9cb00fa1c36df35b90b44f132",
+      "mountaincar_core.py": "8752838226081ad793f470971e49bd3e9dbcdb9812304d7868c7ef863b35dd6a"
+    },
+    "versions": {
+      "torch": "2.5.1+cu121",
+      "d3rlpy": "2.6.1",
+      "gymnasium": "0.29.1",
+      "numpy": "2.2.6"
+    },
+    "torch_threads": 16,
+    "resolved_device": "cuda:0",
+    "runner": "0a6e58572744db29e894d8c07fe72fbdde97ecbbefd1de5f9e19224cf85f185b"
+  },
+  "grad_step": 79742,
+  "buffer_count": 79600,
+  "verified_equal": [
+    "rewards",
+    "grad_step",
+    "q_funcs",
+    "targ_q_funcs",
+    "optim",
+    "buffer",
+    "envs",
+    "rng"
+  ],
+  "limitation": "Cross-version continuation. Original runner source unavailable."
+}

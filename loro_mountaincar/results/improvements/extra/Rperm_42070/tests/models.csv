@@ -1,0 +1,8 @@
+arm,seed,block,scheduled,first_event,rolling_event,sha256,path,updates
+Rperm,42070,0,1,0,0,1dcccdc0c5e566fd51e53759a7adc7b29476560db9ef604be40f6036dc6123d6,results/improvements/extra/Rperm_42070/run/models/b0.d3,3000
+Rperm,42070,1,1,0,0,1dcccdc0c5e566fd51e53759a7adc7b29476560db9ef604be40f6036dc6123d6,results/improvements/extra/Rperm_42070/run/models/b1.d3,3000
+Rperm,42070,10,1,0,0,28fa7e9cea537074cc6113c9970ea858864522ca4ceac0cc4cb6b9b0b8ca56c2,results/improvements/extra/Rperm_42070/run/models/b10.d3,4742
+Rperm,42070,50,1,0,0,ab5684fba592bdcf0b5dc3b757abde668638e3209caa4c6eb462c193f1225fd4,results/improvements/extra/Rperm_42070/run/models/b50.d3,12742
+Rperm,42070,100,1,0,0,9bbf99e81bdd311b3e470e4ccc67e7df6a1e79f5db65288ce621a57c17636cda,results/improvements/extra/Rperm_42070/run/models/b100.d3,22742
+Rperm,42070,200,1,0,0,51a02a393b0715c38a65a001330d190da83c5a713d88d57e93768444f5236aec,results/improvements/extra/Rperm_42070/run/models/b200.d3,42742
+Rperm,42070,270,1,0,0,874af95c2afb6c868f8962ba807ff26c099c4e2d824e49a164fc2052d09b9723,results/improvements/extra/Rperm_42070/run/models/b270.d3,56742

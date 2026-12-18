@@ -1,0 +1,29 @@
+{
+  "arm": "RBCstd",
+  "seed": 42072,
+  "blocks": 270,
+  "avg": -138.8925925925926,
+  "early": 241,
+  "first": 4,
+  "rolling170": 10,
+  "roll_windows": 245,
+  "last50": -117.94,
+  "early_last50": 50,
+  "first50": -148.06,
+  "last10": -117.6,
+  "max10": -103.0,
+  "best10_block": 230,
+  "mean270": -138.8925925925926,
+  "fixed0": 0,
+  "fixedend": 64,
+  "fixed270": 64,
+  "fixedfirst": 64,
+  "changed": null,
+  "evaluator": "9347c277e7946d509c1394c7f8759ba84b17ae0e8cc7ee448fd4f8ac45c6d1c5",
+  "files": {
+    "fixed": "45a6797076e5022afce7b9397fa3865726a31456cbfaaca6805e169f2f496775",
+    "actions": "6710d8a4ee21b7e40c3da74960707d9c23a3a5d7947e1d2426f993938f088c87",
+    "models": "2c09b622cf5541195c91276864e49e9288cac1704a38afe36c6e73e5d94f48c0"
+  },
+  "source": "50421c94255296519e9c869caa4f03779260ca5bd6feb13881f2b9050d451848"
+}

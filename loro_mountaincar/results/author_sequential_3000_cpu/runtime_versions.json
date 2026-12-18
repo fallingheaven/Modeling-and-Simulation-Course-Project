@@ -1,0 +1,10 @@
+{
+  "python": "3.10.22 | packaged by Anaconda, Inc. | (main, Oct 29 2026, 20:28:38) [MSC v.1942 64 bit (AMD64)]",
+  "packages": {
+    "torch": "2.2.1+cpu",
+    "d3rlpy": "2.6.1",
+    "gymnasium": "0.29.1",
+    "numpy": "1.26.4",
+    "pandas": "2.2.3"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "code": "ff854bbb1b4f990228e2444a2ae3a87649dfe743b964daa4914e0279c4d25125",
+  "kind": "keep",
+  "arm": "RD",
+  "seed": 42070,
+  "block": 50,
+  "model": "results/improvements/train/RD_42070/b270/models/b50.d3",
+  "sha256": "0a8a95865676abaebff5abf9e45ba064cd56304dd78b2cede230bea83993b318",
+  "table": "5c855944ecb32da36629c426d87aa0841f09394ab0e8c86ed5da6bd73b31deac"
+}

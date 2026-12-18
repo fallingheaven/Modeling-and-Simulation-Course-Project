@@ -1,0 +1,297 @@
+{
+  "created_at": "2026-12-04T12:57:11.860955+00:00",
+  "seed": 42069,
+  "pretrain_episodes": 10,
+  "random_episode_length": 200,
+  "source": {
+    "data_path": "data\\MountainCar_Qwen2.5-7B-Instruct_Neps_30_20250415095844.pkl",
+    "data_sha256": "1f7cf717b310655fa697fb4194a259e49559402a95f9271d13c98c4c22e8c2f2",
+    "llm_episode_returns": [
+      -200.0,
+      -200.0,
+      -200.0,
+      -200.0,
+      -200.0,
+      -200.0,
+      -200.0,
+      -200.0,
+      -200.0,
+      -200.0
+    ],
+    "random_episode_returns": [
+      -200.0,
+      -200.0,
+      -200.0,
+      -200.0,
+      -200.0,
+      -200.0,
+      -200.0,
+      -200.0,
+      -200.0,
+      -200.0
+    ]
+  },
+  "corpora": {
+    "llm": {
+      "transition_count": 2000,
+      "episode_count": 10,
+      "episode_lengths": [
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200
+      ],
+      "sha256": "5b4c1808b8c17f3d0591d0c3bf10b76dcd77205f0881625ce1f35dd549cea456",
+      "array_sha256": {
+        "observations": "797d87b82cd7fdae3879733c1a494eca4caef3819541e12174a587ca97864599",
+        "next_observations": "78bf30eb63c90298c0a8825456346cccf5a577b748b953f30c9c6bd54a471494",
+        "actions": "942060d327bf8a093e169b11a76720b4e2b0c131ff65e5c6bb4368770751f03e",
+        "rewards": "05cf470c86658f441300c5516a5eaf88f65f9175da4ced37af9df9b95ade98d2",
+        "terminals": "58eb9c170105bcb8b3f8384704a169b7f46d239a72d5ce72da10c694ed7f6789"
+      },
+      "within_episode_state_link": {
+        "matching_links": 1990,
+        "total_links": 1990,
+        "all_equal": true,
+        "max_absolute_difference": 0.0
+      }
+    },
+    "random": {
+      "transition_count": 2000,
+      "episode_count": 10,
+      "episode_lengths": [
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200
+      ],
+      "sha256": "8c902fe64e705c8604f98b4b4a83eeac338bbd2e765546fe53103d6e817db5bb",
+      "array_sha256": {
+        "observations": "d0da9cb285d637502a65abe5b34a72b024e0fb617e34216d7ba1f060078c74d2",
+        "next_observations": "d939bc4c8e86c9a0ed0628338ef62221c63563781775c08ea2522812f3268ae1",
+        "actions": "f5b5f20b25d27a1bb5ea1ad2c488802cd53aa685a3c201f7c526834a6e0fe71b",
+        "rewards": "05cf470c86658f441300c5516a5eaf88f65f9175da4ced37af9df9b95ade98d2",
+        "terminals": "58eb9c170105bcb8b3f8384704a169b7f46d239a72d5ce72da10c694ed7f6789"
+      },
+      "within_episode_state_link": {
+        "matching_links": 1990,
+        "total_links": 1990,
+        "all_equal": true,
+        "max_absolute_difference": 0.0
+      }
+    }
+  },
+  "format_checks": {
+    "llm": {
+      "transition_counts": {
+        "standard": 2000,
+        "author_shift": 2000
+      },
+      "episode_lengths": {
+        "standard": [
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200
+        ],
+        "author_shift": [
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200
+        ]
+      },
+      "same_transition_count": true,
+      "same_episode_boundaries": true,
+      "same_actions": true,
+      "standard_uses_action_time_states": true,
+      "author_shift_uses_poststep_states": true,
+      "observations_differ": true,
+      "standard_first_state": [
+        -0.5405179262161255,
+        0.0
+      ],
+      "author_shift_first_state": [
+        -0.5393911004066467,
+        0.0011268393136560917
+      ]
+    },
+    "random": {
+      "transition_counts": {
+        "standard": 2000,
+        "author_shift": 2000
+      },
+      "episode_lengths": {
+        "standard": [
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200
+        ],
+        "author_shift": [
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200
+        ]
+      },
+      "same_transition_count": true,
+      "same_episode_boundaries": true,
+      "same_actions": true,
+      "standard_uses_action_time_states": true,
+      "author_shift_uses_poststep_states": true,
+      "observations_differ": true,
+      "standard_first_state": [
+        -0.5405179262161255,
+        0.0
+      ],
+      "author_shift_first_state": [
+        -0.5393911004066467,
+        0.0011268393136560917
+      ]
+    }
+  },
+  "random_environment_replay": {
+    "all_arrays_equal": true,
+    "transition_count": 2000,
+    "episode_lengths": [
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200
+    ]
+  },
+  "rng_checks": {
+    "llm": {
+      "before": "936e6c498bbf4e29ef7fc63d65f07a3c8b8e3daa7c730a4a5222454f9ba1ffc8",
+      "before_author_shift": "936e6c498bbf4e29ef7fc63d65f07a3c8b8e3daa7c730a4a5222454f9ba1ffc8",
+      "after_standard": "02bfc6269eef77f533c9ffdf032b10abc098e38a5e739fccfbe7bad9d9f9bfd6",
+      "after_author_shift": "02bfc6269eef77f533c9ffdf032b10abc098e38a5e739fccfbe7bad9d9f9bfd6",
+      "same_initial_rng": true,
+      "same_post_construction_rng": true,
+      "construction_consumes_rng": true
+    },
+    "random": {
+      "before": "936e6c498bbf4e29ef7fc63d65f07a3c8b8e3daa7c730a4a5222454f9ba1ffc8",
+      "before_author_shift": "936e6c498bbf4e29ef7fc63d65f07a3c8b8e3daa7c730a4a5222454f9ba1ffc8",
+      "after_standard": "02bfc6269eef77f533c9ffdf032b10abc098e38a5e739fccfbe7bad9d9f9bfd6",
+      "after_author_shift": "02bfc6269eef77f533c9ffdf032b10abc098e38a5e739fccfbe7bad9d9f9bfd6",
+      "same_initial_rng": true,
+      "same_post_construction_rng": true,
+      "construction_consumes_rng": true
+    }
+  },
+  "online_seed_reset": {
+    "digest": "936e6c498bbf4e29ef7fc63d65f07a3c8b8e3daa7c730a4a5222454f9ba1ffc8",
+    "repeatable": true
+  },
+  "gpu": {
+    "available": true,
+    "resolved_device": "cuda:0",
+    "name": "NVIDIA GeForce RTX 4090",
+    "torch": "2.5.1+cu121",
+    "cuda_version": "12.1",
+    "pretrain_rng": {
+      "device": "cuda:0",
+      "pretrain_steps": 5,
+      "families": {
+        "llm": {
+          "same_initial_rng": true,
+          "same_post_pretrain_rng": true,
+          "streams": {
+            "standard": {
+              "initial_rng": "936e6c498bbf4e29ef7fc63d65f07a3c8b8e3daa7c730a4a5222454f9ba1ffc8",
+              "post_pretrain_rng": "23550cc233ba46207dca3cc408cac5c19254a3f087fcb702b6ce2806121eae63"
+            },
+            "author_shift": {
+              "initial_rng": "936e6c498bbf4e29ef7fc63d65f07a3c8b8e3daa7c730a4a5222454f9ba1ffc8",
+              "post_pretrain_rng": "23550cc233ba46207dca3cc408cac5c19254a3f087fcb702b6ce2806121eae63"
+            }
+          }
+        },
+        "random": {
+          "same_initial_rng": true,
+          "same_post_pretrain_rng": true,
+          "streams": {
+            "standard": {
+              "initial_rng": "936e6c498bbf4e29ef7fc63d65f07a3c8b8e3daa7c730a4a5222454f9ba1ffc8",
+              "post_pretrain_rng": "23550cc233ba46207dca3cc408cac5c19254a3f087fcb702b6ce2806121eae63"
+            },
+            "author_shift": {
+              "initial_rng": "936e6c498bbf4e29ef7fc63d65f07a3c8b8e3daa7c730a4a5222454f9ba1ffc8",
+              "post_pretrain_rng": "23550cc233ba46207dca3cc408cac5c19254a3f087fcb702b6ce2806121eae63"
+            }
+          }
+        }
+      }
+    }
+  },
+  "config": {
+    "method": "loro",
+    "env_id": "MountainCar-v0",
+    "episodes": 300,
+    "pretrain_episodes": 10,
+    "pretrain_steps": 1000,
+    "pretrain_steps_per_epoch": 200,
+    "max_episode_len": 200,
+    "batch_size": 256,
+    "buffer_size": 100000,
+    "epsilon": 0.1,
+    "gamma": 0.99,
+    "learning_rate": 5e-05,
+    "pretrain_target_update_interval": 200,
+    "online_target_update_interval": 1000,
+    "evaluation_trials": 1,
+    "seed": 42069,
+    "runs": 5,
+    "independent_seeds": false,
+    "protocol": "author",
+    "device": "cuda",
+    "data_path": "data/MountainCar_Qwen2.5-7B-Instruct_Neps_30_20250415095844.pkl",
+    "pretrained_model": null,
+    "output_dir": "outputs"
+  },
+  "runner_sha256": "ee49901eee2929156999a8a76aa06ff5866bdc7cfc16ef65aaafcdb94e7101d3"
+}

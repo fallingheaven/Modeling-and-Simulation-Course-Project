@@ -1,0 +1,15 @@
+{
+  "arm": "JSboth",
+  "seed": 42070,
+  "online_seed": 52070,
+  "online_blocks": 290,
+  "target_update_interval": 200,
+  "status": "complete",
+  "completed": 290,
+  "grad_step": 60742,
+  "first_online": -183.0,
+  "checkpoint_sha256": "e36156e6eb190d08bfebda579c2395423d18e35a78aaf0e4b8c784923dc5dcf1",
+  "curve_sha256": "9e0fb7b94ce2b2d8c6484053a1fca8e4178a369ed268cddd7341e9aba69de361",
+  "score": -51793.0,
+  "model_sha256": "0ec18d13625220910bef001f7bf7340c0dbc8463fe7b05e7560d7bacd72ba878"
+}

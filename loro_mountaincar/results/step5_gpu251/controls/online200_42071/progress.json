@@ -1,0 +1,17 @@
+{
+  "arm": "online200",
+  "seed": 42071,
+  "blocks": 5990,
+  "target_update_interval": 200,
+  "frozen": false,
+  "interval_control": true,
+  "completed": 5990,
+  "status": "complete",
+  "grad_step": 1197742,
+  "first_online": -200.0,
+  "last100": -136.89,
+  "model_sha256": "c28ffaff63fcde15da11728760a7733e9d69462bcff62b67f12b5e1978fa5648",
+  "checkpoint_sha256": "15da88de1ec03764e1efaa15158941e5a3b8a469a33b5c8edec9515769707a9f",
+  "curve_sha256": "d0aeea3a9534ce801f97bdae565d2f7c57e732b5c4e6f972757d45f54270be80",
+  "online_290": -58000.0
+}

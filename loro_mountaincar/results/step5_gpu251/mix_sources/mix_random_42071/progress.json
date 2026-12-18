@@ -1,0 +1,17 @@
+{
+  "arm": "mix_random",
+  "seed": 42071,
+  "blocks": 1000,
+  "target_update_interval": 200,
+  "transition_format": "author_shift",
+  "pretrain_steps": 0,
+  "completed": 1000,
+  "status": "complete",
+  "grad_step": 200000,
+  "first_online": -200.0,
+  "last100": -200.0,
+  "model_sha256": "7fd5bc1f533a8da238f41d00420a5aa08d89d213be461d65871c0d6811e5e586",
+  "checkpoint_sha256": "e9f2aeb5898078ae20ec3def2fff119fa1abea0eeaab240e5dc3993edf7adbd3",
+  "curve_sha256": "7bdea3dc8a9f43dbe0176bc9befb00531b1937844444ced9e50bc948bc7804ef",
+  "online_290": -58000.0
+}

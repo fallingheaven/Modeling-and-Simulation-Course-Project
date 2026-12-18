@@ -1,0 +1,15 @@
+arm,seed,block,scheduled,first_event,rolling_event,sha256,path,updates
+RBC,42072,0,1,0,0,ff6ff964841c9c5aa40ee277db916a9887432ef0c4bb69e4996e4c3d50ccd0bc,results/improvements/train/RBC_42072/b270/models/b0.d3,3000
+RBC,42072,1,1,0,0,ff6ff964841c9c5aa40ee277db916a9887432ef0c4bb69e4996e4c3d50ccd0bc,results/improvements/train/RBC_42072/b270/models/b1.d3,3000
+RBC,42072,2,0,0,0,81836454510384ae50030dfd0979e50cd6fc33d481bbc8769a0f0220df915da8,results/improvements/train/RBC_42072/b270/models/b2.d3,3142
+RBC,42072,3,0,0,0,19337458a3883d6dfa896b5cef77bbd8ce05d5bade1055c6e973b86a6ee79397,results/improvements/train/RBC_42072/b270/models/b3.d3,3342
+RBC,42072,4,0,1,0,55866b1afe918490946e299fc5c9f6f165e7590cbec1d8a05bde98a4fbda5934,results/improvements/train/RBC_42072/b270/models/b4.d3,3542
+RBC,42072,5,0,0,0,4319f1508edcb99d4acb0ae43e2404e72a26fcad4971f5ce2f28fe638adcfdd8,results/improvements/train/RBC_42072/b270/models/b5.d3,3742
+RBC,42072,10,1,0,1,a98bec8b7006d75cd9290965acddb0920f482cb4ebc277b1036d9e51341629cd,results/improvements/train/RBC_42072/b270/models/b10.d3,4742
+RBC,42072,20,0,0,0,3d91133b42f8c736a5a6dfa9d98cd3aa583142cd34649a3e6f69106ad9faa5b6,results/improvements/train/RBC_42072/b270/models/b20.d3,6742
+RBC,42072,50,1,0,0,8625482f58e9b77ca90bdfb11726250e57fa562c2229384118e4d3b000f7ab10,results/improvements/train/RBC_42072/b270/models/b50.d3,12742
+RBC,42072,100,1,0,0,bbfea617f388971d511b1bbc8f72ba8bbc5e7f2a5a87abd9c106d459dcce5e48,results/improvements/train/RBC_42072/b270/models/b100.d3,22742
+RBC,42072,150,0,0,0,f272badca312d8572a5bee08fa76f5f83744a45e8c79d108a90db216b1ee72c9,results/improvements/train/RBC_42072/b270/models/b150.d3,32742
+RBC,42072,200,1,0,0,aa1870e9934075683b69cad123a45f40453efaecde022c4704e02ea2083ded9e,results/improvements/train/RBC_42072/b270/models/b200.d3,42742
+RBC,42072,250,0,0,0,aeb5617f48148dee27a33c9fb53b08c792a113a841f8b6b16bdd07059e414af9,results/improvements/train/RBC_42072/b270/models/b250.d3,52742
+RBC,42072,270,1,0,0,0194a78fc1e7cb3451eafba3f9371af5f0eac40734d7aa3287472bdc1584a0da,results/improvements/train/RBC_42072/b270/models/b270.d3,56742

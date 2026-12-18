@@ -1,0 +1,5 @@
+condition,mean_cumulative_return,improved_evaluations,fixed_start_trials,fixed_start_successes,fixed_start_mean_return,fixed_start_mean_peak
+continue_author,-60000.0,0,64,0,-200.0,-0.4240295491181314
+continue_legacy,-46363.4,1250,64,64,-144.453125,0.5291155846789479
+reset_author,-59989.4,2,64,0,-200.0,-0.5059139067307115
+reset_legacy,-52386.4,747,64,0,-200.0,-0.49438519729301333

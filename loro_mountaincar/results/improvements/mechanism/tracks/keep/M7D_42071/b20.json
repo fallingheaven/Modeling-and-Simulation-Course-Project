@@ -1,0 +1,10 @@
+{
+  "code": "ff854bbb1b4f990228e2444a2ae3a87649dfe743b964daa4914e0279c4d25125",
+  "kind": "keep",
+  "arm": "M7D",
+  "seed": 42071,
+  "block": 20,
+  "model": "results/improvements/archive32/M7D_42071/run/models/b20.d3",
+  "sha256": "c9b261e33b0aa0f6b674876bc6d3a78507839e1e5b45fd6a6d6fde1b0a75025a",
+  "table": "a92be3fb3eab2db0f6dfabf10fbb7e1c4f2073808b4fc3336e6ae84d0772dbfd"
+}

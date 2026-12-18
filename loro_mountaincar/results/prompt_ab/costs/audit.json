@@ -1,0 +1,15 @@
+{
+  "script": "befa4a9f473a72776b0ac87d6d1a33ad5e3578410e60be2c396d3825c8be4573",
+  "files": {
+    "above_floor.csv": "5146c2c07d8929c1b37f42b7150b89e191f96dd0110c892b90ca5eace77ebf99",
+    "training.csv": "c50f0cc50ae8c3ed6ad9df89efb5389f29beec1a699e368def0e72ae4e235437"
+  },
+  "runs": 10,
+  "budget": {
+    "offline_updates": 30000,
+    "online_interactions": 580000,
+    "online_updates": 577420,
+    "evaluation_interactions": 579853
+  },
+  "events": 5
+}

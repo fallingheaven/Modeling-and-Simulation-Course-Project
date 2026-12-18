@@ -1,0 +1,5 @@
+condition,family,transition_format,online_blocks,online_cumulative_return,first_improved_online_block,improved_online_blocks,first_10avg_ge_-190,first_10avg_ge_-170,first_50avg_ge_-150,learning_curve_area,last_100_mean,last_500_mean,fixed_start_successes,fixed_start_trials,target_update_interval
+LLM-standard,llm,standard,5990,-815238.0,315.0,5584,329,454,622,382762.0,-139.18,-133.958,64,64,200
+LLM-author-shift,llm,author_shift,5990,-1016808.0,3044.0,2529,3115,3464,3690,181192.0,-121.92,-122.062,64,64,200
+Random-standard,random,standard,5990,-1198000.0,,0,5990,5990,5990,0.0,-200.0,-200.0,0,64,200
+Random-author-shift,random,author_shift,5990,-856454.0,331.0,4891,911,996,1206,341546.0,-135.9,-133.142,64,64,200

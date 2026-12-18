@@ -1,0 +1,53 @@
+{
+  "same_pretrained_model_sha256": "b7a6f142d5e13f6f96e43efe6aee711a2a90159a351160343235df5724d578fd",
+  "same_online_seed": 42069,
+  "only_protocol_differs_in_config": true,
+  "data_and_versions_match": true,
+  "e1_runner_snapshot": {
+    "path": "baselines\\gpu_pretrain_v1\\reproduce_long_horizon.py",
+    "sha256": "ea88b726e207fc4a3c353290df63d42830428591b2c897dae32e4758b8fe2138"
+  },
+  "e2_runner_sha256": "44cd2a5641bcef047da6ea5a87911d95a5352a51b62cd5eabcfdd3fc2c90d769",
+  "protocol_metrics": [
+    {
+      "protocol": "author",
+      "online_blocks": 5990,
+      "full_round_cumulative_return": -889114.0,
+      "first_improved_block": 607,
+      "improved_blocks": 4153,
+      "last_100_mean_return": -130.53,
+      "figure2_prefix_cumulative_return": -60000.0
+    },
+    {
+      "protocol": "legacy",
+      "online_blocks": 5990,
+      "full_round_cumulative_return": -1197938.0,
+      "first_improved_block": 2321,
+      "improved_blocks": 4,
+      "last_100_mean_return": -200.0,
+      "figure2_prefix_cumulative_return": -60000.0
+    }
+  ],
+  "difference": {
+    "different_blocks": 4153,
+    "first_different_block": 607,
+    "max_abs_reward_difference": 117.0,
+    "cumulative_return_legacy_minus_author": -308824.0
+  },
+  "fixed_start_summary": [
+    {
+      "run": "author",
+      "fixed_start_trials": 64,
+      "fixed_start_successes": 64,
+      "fixed_start_mean_return": -129.984375,
+      "fixed_start_mean_peak": 0.5284416330978274
+    },
+    {
+      "run": "legacy",
+      "fixed_start_trials": 64,
+      "fixed_start_successes": 0,
+      "fixed_start_mean_return": -200.0,
+      "fixed_start_mean_peak": -0.25787424109876156
+    }
+  ]
+}

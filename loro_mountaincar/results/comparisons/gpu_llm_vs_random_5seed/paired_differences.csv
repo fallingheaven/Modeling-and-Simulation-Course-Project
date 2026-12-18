@@ -1,0 +1,6 @@
+seed,llm_cumulative_return,random_cumulative_return,difference_llm_minus_random,llm_time_to_-170,random_time_to_-170,difference_time_llm_minus_random,llm_curve_area,random_curve_area,difference_area_llm_minus_random,llm_fixed_start_successes,random_fixed_start_successes
+42069,-943316.0,-856454.0,-86862.0,2375,996,1379,254684.0,341546.0,-86862.0,64,64
+42070,-935243.0,-842159.0,-93084.0,408,1005,-597,262757.0,355841.0,-93084.0,64,64
+42071,-918451.0,-854654.0,-63797.0,2241,780,1461,279549.0,343346.0,-63797.0,64,64
+42072,-859824.0,-808824.0,-51000.0,1324,753,571,338176.0,389176.0,-51000.0,64,64
+42073,-872062.0,-790118.0,-81944.0,1802,386,1416,325938.0,407882.0,-81944.0,64,64

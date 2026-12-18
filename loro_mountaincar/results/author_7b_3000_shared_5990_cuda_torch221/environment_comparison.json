@@ -1,0 +1,997 @@
+{
+  "author_src_commit": "2fb45b45b832070b7da13f36ce64c07ef47f6220",
+  "author_lock_git_blob": "1601d5d3154fe645f75f29fdddfea85a340c76e6",
+  "author_requirements_lines": [
+    "d3rlpy",
+    "cython==0.29.32",
+    "torch == 2.2.1",
+    "transformers == 4.38.2",
+    "trl == 0.7.11",
+    "gymnasium == 0.29.1",
+    "peft == 0.7.1",
+    "accelerate == 0.21.0",
+    "bitsandbytes == 0.40.2",
+    "scipy == 1.12.0",
+    "wandb == 0.16.4",
+    "llamagym",
+    "matplotlib",
+    "gymnasium[atari]",
+    "gym[atari]",
+    "git+https://github.com/mila-iqia/atari-representation-learning.git",
+    "gymnasium[accept-rom-license]",
+    "autorom",
+    "ale_py"
+  ],
+  "notebook_python": "3.9.21 (visualization kernel)",
+  "training_python_author": null,
+  "python": "3.10.22 | packaged by Anaconda, Inc. | (main, Oct 29 2026, 20:28:38) [MSC v.1942 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.26200-SP0",
+  "driver_gpu": "NVIDIA GeForce RTX 4090, 576.02, 24564 MiB, 8.9",
+  "runtime": {
+    "files": {
+      "train.py": "6e1a4f80dcd305b3bb42568d6c05a902e059222327cc529ec5845fe3ae271e41",
+      "experiment_state.py": "aae0425be901841ef4b9b37fa0228cd052443e8f5a355eea0285e665402cec2e",
+      "dataset_utils.py": "2b3768da4ce516ba9f071b1c12d706f311113fa9cb00fa1c36df35b90b44f132",
+      "mountaincar_core.py": "8752838226081ad793f470971e49bd3e9dbcdb9812304d7868c7ef863b35dd6a",
+      "dataset": "1f7cf717b310655fa697fb4194a259e49559402a95f9271d13c98c4c22e8c2f2"
+    },
+    "versions": {
+      "torch": "2.2.1+cu121",
+      "d3rlpy": "2.6.1",
+      "gymnasium": "0.29.1",
+      "numpy": "1.26.4",
+      "scipy": "1.12.0"
+    },
+    "torch_threads": 1,
+    "resolved_device": "cuda:0",
+    "python": "3.10.22",
+    "os": "Windows-10-10.0.26200-SP0",
+    "gpu": "NVIDIA GeForce RTX 4090",
+    "cuda_runtime": "12.1",
+    "cudnn": 8801,
+    "matmul_tf32": false,
+    "cudnn_tf32": true,
+    "deterministic_algorithms": false,
+    "runner": "629faba51f657f1d6098b8cbd3ab4901b7bcae700756298d55020525ac13b350",
+    "blocks_per_round": 5990,
+    "prefix_length": 290,
+    "pretrained_model": {
+      "path": ".runs\\author_repo_audit\\MountainCar_ddqn_pretrain_7b_3000_steps_10.pkl",
+      "sha256": "2521dc2988daf967e0945692a7e3deeae7dfeed3b1b4d69d57a3c921c6f9a43c"
+    }
+  },
+  "package_inventory": {
+    "accelerate": {
+      "author_requirements": "0.21.0",
+      "author_poetry_lock": "0.21.0",
+      "previous_gpu": "1.11.0",
+      "current": null
+    },
+    "aiohappyeyeballs": {
+      "author_requirements": null,
+      "author_poetry_lock": null,
+      "previous_gpu": "2.6.1",
+      "current": null
+    },
+    "aiohttp": {
+      "author_requirements": null,
+      "author_poetry_lock": "3.9.3",
+      "previous_gpu": "3.13.1",
+      "current": null
+    },
+    "aiosignal": {
+      "author_requirements": null,
+      "author_poetry_lock": "1.3.1",
+      "previous_gpu": "1.4.0",
+      "current": null
+    },
+    "ale-py": {
+      "author_requirements": null,
+      "author_poetry_lock": null,
+      "previous_gpu": null,
+      "current": null
+    },
+    "annotated-types": {
+      "author_requirements": null,
+      "author_poetry_lock": "0.6.0",
+      "previous_gpu": null,
+      "current": null
+    },
+    "anyio": {
+      "author_requirements": null,
+      "author_poetry_lock": null,
+      "previous_gpu": "4.11.0",
+      "current": null
+    },
+    "appdirs": {
+      "author_requirements": null,
+      "author_poetry_lock": "1.4.4",
+      "previous_gpu": null,
+      "current": null
+    },
+    "async-timeout": {
+      "author_requirements": null,
+      "author_poetry_lock": "4.0.3",
+      "previous_gpu": "5.0.1",
+      "current": null
+    },
+    "attrs": {
+      "author_requirements": null,
+      "author_poetry_lock": "23.2.0",
+      "previous_gpu": "25.4.0",
+      "current": null
+    },
+    "autorom": {
+      "author_requirements": null,
+      "author_poetry_lock": null,
+      "previous_gpu": null,
+      "current": null
+    },
+    "bitsandbytes": {
+      "author_requirements": "0.40.2",
+      "author_poetry_lock": "0.40.2",
+      "previous_gpu": null,
+      "current": null
+    },
+    "blis": {
+      "author_requirements": null,
+      "author_poetry_lock": "0.7.11",
+      "previous_gpu": null,
+      "current": null
+    },
+    "catalogue": {
+      "author_requirements": null,
+      "author_poetry_lock": "2.0.10",
+      "previous_gpu": null,
+      "current": null
+    },
+    "certifi": {
+      "author_requirements": null,
+      "author_poetry_lock": "2024.2.2",
+      "previous_gpu": "2025.10.5",
+      "current": null
+    },
+    "cffi": {
+      "author_requirements": null,
+      "author_poetry_lock": "1.16.0",
+      "previous_gpu": null,
+      "current": null
+    },
+    "charset-normalizer": {
+      "author_requirements": null,
+      "author_poetry_lock": "3.3.2",
+      "previous_gpu": "3.4.4",
+      "current": null
+    },
+    "click": {
+      "author_requirements": null,
+      "author_poetry_lock": "8.1.7",
+      "previous_gpu": "8.5.1",
+      "current": "8.5.0"
+    },
+    "cloudpathlib": {
+      "author_requirements": null,
+      "author_poetry_lock": "0.16.0",
+      "previous_gpu": null,
+      "current": null
+    },
+    "cloudpickle": {
+      "author_requirements": null,
+      "author_poetry_lock": "3.0.0",
+      "previous_gpu": "3.1.3",
+      "current": "3.1.2"
+    },
+    "colorama": {
+      "author_requirements": null,
+      "author_poetry_lock": "0.4.6",
+      "previous_gpu": "0.4.6",
+      "current": "0.4.6"
+    },
+    "confection": {
+      "author_requirements": null,
+      "author_poetry_lock": "0.1.4",
+      "previous_gpu": null,
+      "current": null
+    },
+    "contourpy": {
+      "author_requirements": null,
+      "author_poetry_lock": null,
+      "previous_gpu": "1.3.2",
+      "current": "1.3.2"
+    },
+    "cycler": {
+      "author_requirements": null,
+      "author_poetry_lock": null,
+      "previous_gpu": "0.12.1",
+      "current": "0.12.1"
+    },
+    "cymem": {
+      "author_requirements": null,
+      "author_poetry_lock": "2.0.8",
+      "previous_gpu": null,
+      "current": null
+    },
+    "cython": {
+      "author_requirements": "0.29.32",
+      "author_poetry_lock": null,
+      "previous_gpu": null,
+      "current": "0.29.32"
+    },
+    "d3rlpy": {
+      "author_requirements": null,
+      "author_poetry_lock": null,
+      "previous_gpu": "2.6.1",
+      "current": "2.6.1"
+    },
+    "dataclasses-json": {
+      "author_requirements": null,
+      "author_poetry_lock": null,
+      "previous_gpu": "0.6.7",
+      "current": "0.6.7"
+    },
+    "datasets": {
+      "author_requirements": null,
+      "author_poetry_lock": "2.14.4",
+      "previous_gpu": "4.3.0",
+      "current": null
+    },
+    "dill": {
+      "author_requirements": null,
+      "author_poetry_lock": "0.3.7",
+      "previous_gpu": "0.4.0",
+      "current": null
+    },
+    "docker-pycreds": {
+      "author_requirements": null,
+      "author_poetry_lock": "0.4.0",
+      "previous_gpu": null,
+      "current": null
+    },
+    "docstring-parser": {
+      "author_requirements": null,
+      "author_poetry_lock": "0.15",
+      "previous_gpu": null,
+      "current": null
+    },
+    "exceptiongroup": {
+      "author_requirements": null,
+      "author_poetry_lock": null,
+      "previous_gpu": "1.3.0",
+      "current": "1.3.1"
+    },
+    "farama-notifications": {
+      "author_requirements": null,
+      "author_poetry_lock": "0.0.4",
+      "previous_gpu": "0.0.6",
+      "current": "0.0.6"
+    },
+    "filelock": {
+      "author_requirements": null,
+      "author_poetry_lock": "3.13.1",
+      "previous_gpu": "3.19.1",
+      "current": "4.1.0"
+    },
+    "fonttools": {
+      "author_requirements": null,
+      "author_poetry_lock": null,
+      "previous_gpu": "4.60.1",
+      "current": "4.65.0"
+    },
+    "frozenlist": {
+      "author_requirements": null,
+      "author_poetry_lock": "1.4.1",
+      "previous_gpu": "1.8.0",
+      "current": null
+    },
+    "fsspec": {
+      "author_requirements": null,
+      "author_poetry_lock": "2024.2.0",
+      "previous_gpu": "2025.9.0",
+      "current": "2026.9.0"
+    },
+    "gitdb": {
+      "author_requirements": null,
+      "author_poetry_lock": "4.0.11",
+      "previous_gpu": null,
+      "current": null
+    },
+    "gitpython": {
+      "author_requirements": null,
+      "author_poetry_lock": "3.1.42",
+      "previous_gpu": null,
+      "current": null
+    },
+    "gym": {
+      "author_requirements": null,
+      "author_poetry_lock": null,
+      "previous_gpu": "0.26.2",
+      "current": "0.26.2"
+    },
+    "gym-notices": {
+      "author_requirements": null,
+      "author_poetry_lock": null,
+      "previous_gpu": "0.1.0",
+      "current": "0.1.0"
+    },
+    "gymnasium": {
+      "author_requirements": "0.29.1",
+      "author_poetry_lock": "0.29.1",
+      "previous_gpu": "0.29.1",
+      "current": "0.29.1"
+    },
+    "h11": {
+      "author_requirements": null,
+      "author_poetry_lock": null,
+      "previous_gpu": "0.16.0",
+      "current": null
+    },
+    "h5py": {
+      "author_requirements": null,
+      "author_poetry_lock": null,
+      "previous_gpu": "3.16.0",
+      "current": "3.16.0"
+    },
+    "hashids": {
+      "author_requirements": null,
+      "author_poetry_lock": "1.3.1",
+      "previous_gpu": null,
+      "current": null
+    },
+    "httpcore": {
+      "author_requirements": null,
+      "author_poetry_lock": null,
+      "previous_gpu": "1.0.9",
+      "current": null
+    },
+    "httpx": {
+      "author_requirements": null,
+      "author_poetry_lock": null,
+      "previous_gpu": "0.28.1",
+      "current": null
+    },
+    "huggingface-hub": {
+      "author_requirements": null,
+      "author_poetry_lock": "0.21.3",
+      "previous_gpu": "0.25.1",
+      "current": null
+    },
+    "idna": {
+      "author_requirements": null,
+      "author_poetry_lock": "3.6",
+      "previous_gpu": "3.11",
+      "current": null
+    },
+    "importlib-metadata": {
+      "author_requirements": null,
+      "author_poetry_lock": "7.0.1",
+      "previous_gpu": null,
+      "current": null
+    },
+    "iniconfig": {
+      "author_requirements": null,
+      "author_poetry_lock": null,
+      "previous_gpu": null,
+      "current": "2.3.1"
+    },
+    "jericho": {
+      "author_requirements": null,
+      "author_poetry_lock": "3.1.2",
+      "previous_gpu": null,
+      "current": null
+    },
+    "jinja2": {
+      "author_requirements": null,
+      "author_poetry_lock": "3.1.3",
+      "previous_gpu": "3.1.6",
+      "current": "3.1.6"
+    },
+    "kiwisolver": {
+      "author_requirements": null,
+      "author_poetry_lock": null,
+      "previous_gpu": "1.4.9",
+      "current": "1.5.1"
+    },
+    "langcodes": {
+      "author_requirements": null,
+      "author_poetry_lock": "3.3.0",
+      "previous_gpu": null,
+      "current": null
+    },
+    "llamagym": {
+      "author_requirements": null,
+      "author_poetry_lock": null,
+      "previous_gpu": null,
+      "current": null
+    },
+    "markdown-it-py": {
+      "author_requirements": null,
+      "author_poetry_lock": "3.0.0",
+      "previous_gpu": null,
+      "current": null
+    },
+    "markupsafe": {
+      "author_requirements": null,
+      "author_poetry_lock": "2.1.5",
+      "previous_gpu": "2.1.5",
+      "current": "3.0.3"
+    },
+    "marshmallow": {
+      "author_requirements": null,
+      "author_poetry_lock": null,
+      "previous_gpu": "3.26.2",
+      "current": "3.26.2"
+    },
+    "matplotlib": {
+      "author_requirements": null,
+      "author_poetry_lock": null,
+      "previous_gpu": "3.10.7",
+      "current": "3.8.4"
+    },
+    "mdurl": {
+      "author_requirements": null,
+      "author_poetry_lock": "0.1.2",
+      "previous_gpu": null,
+      "current": null
+    },
+    "mementos": {
+      "author_requirements": null,
+      "author_poetry_lock": "1.3.1",
+      "previous_gpu": null,
+      "current": null
+    },
+    "more-itertools": {
+      "author_requirements": null,
+      "author_poetry_lock": "10.2.0",
+      "previous_gpu": null,
+      "current": null
+    },
+    "mpmath": {
+      "author_requirements": null,
+      "author_poetry_lock": "1.3.0",
+      "previous_gpu": "1.3.0",
+      "current": "1.3.0"
+    },
+    "multidict": {
+      "author_requirements": null,
+      "author_poetry_lock": "6.0.5",
+      "previous_gpu": "6.7.0",
+      "current": null
+    },
+    "multiprocess": {
+      "author_requirements": null,
+      "author_poetry_lock": "0.70.15",
+      "previous_gpu": "0.70.16",
+      "current": null
+    },
+    "murmurhash": {
+      "author_requirements": null,
+      "author_poetry_lock": "1.0.10",
+      "previous_gpu": null,
+      "current": null
+    },
+    "mypy-extensions": {
+      "author_requirements": null,
+      "author_poetry_lock": null,
+      "previous_gpu": "1.2.0",
+      "current": "1.2.0"
+    },
+    "networkx": {
+      "author_requirements": null,
+      "author_poetry_lock": "3.2.1",
+      "previous_gpu": "3.3",
+      "current": "3.4.2"
+    },
+    "numpy": {
+      "author_requirements": null,
+      "author_poetry_lock": "1.26.4",
+      "previous_gpu": "2.2.6",
+      "current": "1.26.4"
+    },
+    "nvidia-cublas-cu12": {
+      "author_requirements": null,
+      "author_poetry_lock": "12.1.3.1",
+      "previous_gpu": null,
+      "current": null
+    },
+    "nvidia-cuda-cupti-cu12": {
+      "author_requirements": null,
+      "author_poetry_lock": "12.1.105",
+      "previous_gpu": null,
+      "current": null
+    },
+    "nvidia-cuda-nvrtc-cu12": {
+      "author_requirements": null,
+      "author_poetry_lock": "12.1.105",
+      "previous_gpu": null,
+      "current": null
+    },
+    "nvidia-cuda-runtime-cu12": {
+      "author_requirements": null,
+      "author_poetry_lock": "12.1.105",
+      "previous_gpu": null,
+      "current": null
+    },
+    "nvidia-cudnn-cu12": {
+      "author_requirements": null,
+      "author_poetry_lock": "8.9.2.26",
+      "previous_gpu": null,
+      "current": null
+    },
+    "nvidia-cufft-cu12": {
+      "author_requirements": null,
+      "author_poetry_lock": "11.0.2.54",
+      "previous_gpu": null,
+      "current": null
+    },
+    "nvidia-curand-cu12": {
+      "author_requirements": null,
+      "author_poetry_lock": "10.3.2.106",
+      "previous_gpu": null,
+      "current": null
+    },
+    "nvidia-cusolver-cu12": {
+      "author_requirements": null,
+      "author_poetry_lock": "11.4.5.107",
+      "previous_gpu": null,
+      "current": null
+    },
+    "nvidia-cusparse-cu12": {
+      "author_requirements": null,
+      "author_poetry_lock": "12.1.0.106",
+      "previous_gpu": null,
+      "current": null
+    },
+    "nvidia-nccl-cu12": {
+      "author_requirements": null,
+      "author_poetry_lock": "2.19.3",
+      "previous_gpu": null,
+      "current": null
+    },
+    "nvidia-nvjitlink-cu12": {
+      "author_requirements": null,
+      "author_poetry_lock": "12.3.101",
+      "previous_gpu": null,
+      "current": null
+    },
+    "nvidia-nvtx-cu12": {
+      "author_requirements": null,
+      "author_poetry_lock": "12.1.105",
+      "previous_gpu": null,
+      "current": null
+    },
+    "opencv-python": {
+      "author_requirements": null,
+      "author_poetry_lock": null,
+      "previous_gpu": "4.12.0.88",
+      "current": null
+    },
+    "packaging": {
+      "author_requirements": null,
+      "author_poetry_lock": "23.2",
+      "previous_gpu": "26.3",
+      "current": "26.3"
+    },
+    "pandas": {
+      "author_requirements": null,
+      "author_poetry_lock": "2.2.1",
+      "previous_gpu": "2.3.3",
+      "current": "2.2.1"
+    },
+    "peft": {
+      "author_requirements": "0.7.1",
+      "author_poetry_lock": "0.7.1",
+      "previous_gpu": null,
+      "current": null
+    },
+    "pillow": {
+      "author_requirements": null,
+      "author_poetry_lock": null,
+      "previous_gpu": "11.3.0",
+      "current": "12.3.0"
+    },
+    "pip": {
+      "author_requirements": null,
+      "author_poetry_lock": null,
+      "previous_gpu": "25.2",
+      "current": "26.2.2"
+    },
+    "pluggy": {
+      "author_requirements": null,
+      "author_poetry_lock": null,
+      "previous_gpu": null,
+      "current": "1.7.0"
+    },
+    "preshed": {
+      "author_requirements": null,
+      "author_poetry_lock": "3.0.9",
+      "previous_gpu": null,
+      "current": null
+    },
+    "prompt-toolkit": {
+      "author_requirements": null,
+      "author_poetry_lock": "3.0.43",
+      "previous_gpu": null,
+      "current": null
+    },
+    "propcache": {
+      "author_requirements": null,
+      "author_poetry_lock": null,
+      "previous_gpu": "0.4.1",
+      "current": null
+    },
+    "protobuf": {
+      "author_requirements": null,
+      "author_poetry_lock": "4.25.3",
+      "previous_gpu": null,
+      "current": null
+    },
+    "psutil": {
+      "author_requirements": null,
+      "author_poetry_lock": "5.9.8",
+      "previous_gpu": "7.1.2",
+      "current": null
+    },
+    "pyarrow": {
+      "author_requirements": null,
+      "author_poetry_lock": "15.0.0",
+      "previous_gpu": "22.0.0",
+      "current": null
+    },
+    "pycparser": {
+      "author_requirements": null,
+      "author_poetry_lock": "2.21",
+      "previous_gpu": null,
+      "current": null
+    },
+    "pydantic": {
+      "author_requirements": null,
+      "author_poetry_lock": "2.6.3",
+      "previous_gpu": null,
+      "current": null
+    },
+    "pydantic-core": {
+      "author_requirements": null,
+      "author_poetry_lock": "2.16.3",
+      "previous_gpu": null,
+      "current": null
+    },
+    "pygments": {
+      "author_requirements": null,
+      "author_poetry_lock": "2.17.2",
+      "previous_gpu": null,
+      "current": null
+    },
+    "pyparsing": {
+      "author_requirements": null,
+      "author_poetry_lock": null,
+      "previous_gpu": "3.2.5",
+      "current": "3.3.3"
+    },
+    "pytest": {
+      "author_requirements": null,
+      "author_poetry_lock": null,
+      "previous_gpu": null,
+      "current": "8.3.5"
+    },
+    "python-dateutil": {
+      "author_requirements": null,
+      "author_poetry_lock": "2.9.0",
+      "previous_gpu": "2.9.0.post0",
+      "current": "3.0.0"
+    },
+    "pytz": {
+      "author_requirements": null,
+      "author_poetry_lock": "2024.1",
+      "previous_gpu": "2025.2",
+      "current": "2026.6"
+    },
+    "pyyaml": {
+      "author_requirements": null,
+      "author_poetry_lock": "6.0.1",
+      "previous_gpu": "6.0.3",
+      "current": null
+    },
+    "regex": {
+      "author_requirements": null,
+      "author_poetry_lock": "2023.12.25",
+      "previous_gpu": "2025.10.23",
+      "current": null
+    },
+    "requests": {
+      "author_requirements": null,
+      "author_poetry_lock": "2.31.0",
+      "previous_gpu": "2.32.5",
+      "current": null
+    },
+    "rich": {
+      "author_requirements": null,
+      "author_poetry_lock": "13.7.1",
+      "previous_gpu": null,
+      "current": null
+    },
+    "safetensors": {
+      "author_requirements": null,
+      "author_poetry_lock": "0.4.2",
+      "previous_gpu": "0.6.2",
+      "current": null
+    },
+    "scipy": {
+      "author_requirements": "1.12.0",
+      "author_poetry_lock": "1.12.0",
+      "previous_gpu": null,
+      "current": "1.12.0"
+    },
+    "sentry-sdk": {
+      "author_requirements": null,
+      "author_poetry_lock": "1.40.6",
+      "previous_gpu": null,
+      "current": null
+    },
+    "setproctitle": {
+      "author_requirements": null,
+      "author_poetry_lock": "1.3.3",
+      "previous_gpu": null,
+      "current": null
+    },
+    "setuptools": {
+      "author_requirements": null,
+      "author_poetry_lock": "69.1.1",
+      "previous_gpu": "80.9.0",
+      "current": "84.2.1"
+    },
+    "shtab": {
+      "author_requirements": null,
+      "author_poetry_lock": "1.7.0",
+      "previous_gpu": null,
+      "current": null
+    },
+    "six": {
+      "author_requirements": null,
+      "author_poetry_lock": "1.16.0",
+      "previous_gpu": "1.17.0",
+      "current": "1.17.0"
+    },
+    "smart-open": {
+      "author_requirements": null,
+      "author_poetry_lock": "6.4.0",
+      "previous_gpu": null,
+      "current": null
+    },
+    "smmap": {
+      "author_requirements": null,
+      "author_poetry_lock": "5.0.1",
+      "previous_gpu": null,
+      "current": null
+    },
+    "sniffio": {
+      "author_requirements": null,
+      "author_poetry_lock": null,
+      "previous_gpu": "1.3.1",
+      "current": null
+    },
+    "spacy": {
+      "author_requirements": null,
+      "author_poetry_lock": "3.7.4",
+      "previous_gpu": null,
+      "current": null
+    },
+    "spacy-legacy": {
+      "author_requirements": null,
+      "author_poetry_lock": "3.0.12",
+      "previous_gpu": null,
+      "current": null
+    },
+    "spacy-loggers": {
+      "author_requirements": null,
+      "author_poetry_lock": "1.0.5",
+      "previous_gpu": null,
+      "current": null
+    },
+    "srsly": {
+      "author_requirements": null,
+      "author_poetry_lock": "2.4.8",
+      "previous_gpu": null,
+      "current": null
+    },
+    "structlog": {
+      "author_requirements": null,
+      "author_poetry_lock": null,
+      "previous_gpu": "26.1.0",
+      "current": "26.1.0"
+    },
+    "sympy": {
+      "author_requirements": null,
+      "author_poetry_lock": "1.12",
+      "previous_gpu": "1.13.1",
+      "current": "1.14.0"
+    },
+    "tatsu": {
+      "author_requirements": null,
+      "author_poetry_lock": "5.8.3",
+      "previous_gpu": null,
+      "current": null
+    },
+    "termcolor": {
+      "author_requirements": null,
+      "author_poetry_lock": "2.4.0",
+      "previous_gpu": null,
+      "current": null
+    },
+    "textworld": {
+      "author_requirements": null,
+      "author_poetry_lock": "1.6.1",
+      "previous_gpu": null,
+      "current": null
+    },
+    "thinc": {
+      "author_requirements": null,
+      "author_poetry_lock": "8.2.3",
+      "previous_gpu": null,
+      "current": null
+    },
+    "tokenizers": {
+      "author_requirements": null,
+      "author_poetry_lock": "0.15.2",
+      "previous_gpu": "0.22.1",
+      "current": null
+    },
+    "tomli": {
+      "author_requirements": null,
+      "author_poetry_lock": null,
+      "previous_gpu": null,
+      "current": "2.5.0"
+    },
+    "torch": {
+      "author_requirements": "2.2.1",
+      "author_poetry_lock": "2.2.1",
+      "previous_gpu": "2.5.1+cu121",
+      "current": "2.2.1+cu121"
+    },
+    "torchaudio": {
+      "author_requirements": null,
+      "author_poetry_lock": null,
+      "previous_gpu": "2.5.1+cu121",
+      "current": null
+    },
+    "torchvision": {
+      "author_requirements": null,
+      "author_poetry_lock": null,
+      "previous_gpu": "0.20.1+cu121",
+      "current": null
+    },
+    "tqdm": {
+      "author_requirements": null,
+      "author_poetry_lock": "4.66.2",
+      "previous_gpu": "4.70.1",
+      "current": "4.66.2"
+    },
+    "transformers": {
+      "author_requirements": "4.38.2",
+      "author_poetry_lock": "4.38.2",
+      "previous_gpu": "4.57.1",
+      "current": null
+    },
+    "triton": {
+      "author_requirements": null,
+      "author_poetry_lock": "2.2.0",
+      "previous_gpu": null,
+      "current": null
+    },
+    "trl": {
+      "author_requirements": "0.7.11",
+      "author_poetry_lock": "0.7.11",
+      "previous_gpu": null,
+      "current": null
+    },
+    "typer": {
+      "author_requirements": null,
+      "author_poetry_lock": "0.9.0",
+      "previous_gpu": null,
+      "current": null
+    },
+    "typing-extensions": {
+      "author_requirements": null,
+      "author_poetry_lock": "4.10.0",
+      "previous_gpu": "4.16.0",
+      "current": "4.16.0"
+    },
+    "typing-inspect": {
+      "author_requirements": null,
+      "author_poetry_lock": null,
+      "previous_gpu": "0.9.0",
+      "current": "0.9.0"
+    },
+    "tyro": {
+      "author_requirements": null,
+      "author_poetry_lock": "0.7.3",
+      "previous_gpu": null,
+      "current": null
+    },
+    "tzdata": {
+      "author_requirements": null,
+      "author_poetry_lock": "2024.1",
+      "previous_gpu": "2025.2",
+      "current": "2026.6"
+    },
+    "urllib3": {
+      "author_requirements": null,
+      "author_poetry_lock": "2.2.1",
+      "previous_gpu": "2.5.0",
+      "current": null
+    },
+    "wandb": {
+      "author_requirements": "0.16.4",
+      "author_poetry_lock": "0.16.4",
+      "previous_gpu": null,
+      "current": null
+    },
+    "wasabi": {
+      "author_requirements": null,
+      "author_poetry_lock": "1.1.2",
+      "previous_gpu": null,
+      "current": null
+    },
+    "wcwidth": {
+      "author_requirements": null,
+      "author_poetry_lock": "0.2.13",
+      "previous_gpu": null,
+      "current": null
+    },
+    "weasel": {
+      "author_requirements": null,
+      "author_poetry_lock": "0.3.4",
+      "previous_gpu": null,
+      "current": null
+    },
+    "wheel": {
+      "author_requirements": null,
+      "author_poetry_lock": null,
+      "previous_gpu": "0.45.1",
+      "current": "0.48.0"
+    },
+    "xxhash": {
+      "author_requirements": null,
+      "author_poetry_lock": "3.4.1",
+      "previous_gpu": "3.6.0",
+      "current": null
+    },
+    "yarl": {
+      "author_requirements": null,
+      "author_poetry_lock": "1.9.4",
+      "previous_gpu": "1.22.0",
+      "current": null
+    },
+    "zipp": {
+      "author_requirements": null,
+      "author_poetry_lock": "3.17.0",
+      "previous_gpu": null,
+      "current": null
+    }
+  },
+  "historical_author_weight_cpu": {
+    "status": "complete",
+    "completed_blocks": 29950,
+    "training_steps": 5990000,
+    "fingerprint": {
+      "files": {
+        "train.py": "18d512fd22238308dd191535dee25f42ade36471aae2775f885aa085ea190b16",
+        "experiment_state.py": "eb1cb170d0ef91e5db16402ca0ca4d31980965bc08153ad44c52349d45ecfdc3",
+        "dataset_utils.py": "0503570370b627618bfc2f2d598540f014d50034e0306946d7cabee83deafddf",
+        "mountaincar_core.py": "8752838226081ad793f470971e49bd3e9dbcdb9812304d7868c7ef863b35dd6a",
+        "dataset": "1f7cf717b310655fa697fb4194a259e49559402a95f9271d13c98c4c22e8c2f2"
+      },
+      "versions": {
+        "torch": "2.2.1+cpu",
+        "d3rlpy": "2.6.1",
+        "gymnasium": "0.29.1",
+        "numpy": "1.26.4"
+      },
+      "torch_threads": 1,
+      "runner": "159293fd21b711d6b6c85d25ed2b9c4fd2821aadc87a186159277abdeeba94f4",
+      "pretrained_model": {
+        "path": ".runs\\author_repo_audit\\MountainCar_ddqn_pretrain_7b_3000_steps_10.pkl",
+        "sha256": "2521dc2988daf967e0945692a7e3deeae7dfeed3b1b4d69d57a3c921c6f9a43c"
+      }
+    }
+  }
+}

@@ -1,0 +1,11 @@
+motion,stream,n,A_with_motion,C_with_motion,delta,changed_toward,changed_away,changed_choice
+left,1,100,6,3,-3,3,6,13
+left,2,100,3,3,0,2,2,9
+left,3,100,5,2,-3,2,5,12
+left,4,100,9,2,-7,2,9,15
+left,5,100,6,1,-5,1,6,9
+right,1,100,98,94,-4,2,6,8
+right,2,100,97,93,-4,3,7,10
+right,3,100,89,96,7,11,4,15
+right,4,100,96,88,-8,4,12,16
+right,5,100,96,95,-1,4,5,9

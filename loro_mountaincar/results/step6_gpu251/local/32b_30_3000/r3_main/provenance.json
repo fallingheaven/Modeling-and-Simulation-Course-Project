@@ -1,0 +1,73 @@
+{
+  "config": {
+    "arm": "32b_30_3000",
+    "size": "32b",
+    "episodes": 30,
+    "offline_steps": 3000,
+    "seed": 42069,
+    "online_seed": 52069,
+    "segment": 3,
+    "mode": "main",
+    "online_blocks": 270,
+    "target_update_interval": 200
+  },
+  "fingerprint": {
+    "files": {
+      "train.py": "6e1a4f80dcd305b3bb42568d6c05a902e059222327cc529ec5845fe3ae271e41",
+      "experiment_state.py": "aae0425be901841ef4b9b37fa0228cd052443e8f5a355eea0285e665402cec2e",
+      "dataset_utils.py": "2b3768da4ce516ba9f071b1c12d706f311113fa9cb00fa1c36df35b90b44f132",
+      "mountaincar_core.py": "8752838226081ad793f470971e49bd3e9dbcdb9812304d7868c7ef863b35dd6a"
+    },
+    "versions": {
+      "torch": "2.5.1+cu121",
+      "d3rlpy": "2.6.1",
+      "gymnasium": "0.29.1",
+      "numpy": "2.2.6"
+    },
+    "torch_threads": 16,
+    "runner": "2792aaa1f085121ae66f3fd285d8a1664a6b493ea10b4d7979658adef63c6b03",
+    "resolved_device": "cuda:0",
+    "boundary_lib": "28a3def6f337b5d709a4c826ddbf8adc273f519e4ba9a1ba1935e9ea08e46eb9",
+    "short_lib": "62237efbc175ac3496e0ea6322a46763f8ec8c59b023912ee5b3db7472764a3b",
+    "offline_record_sha256": "2dfbc7a9c6941307e008504927b7eded07f0db4535b5303f2866cfe55b40194d",
+    "initial_sha256": "5b211e60d54bf87b8630fbe0985516ff2f4cab0c007db6e851a6a280272734ac",
+    "parent_sha256": "bfd25cfb17134d50dcab0745a24380a7dcc55703b4f3fb32f51aeb72856c941b"
+  },
+  "start_step": 110484,
+  "initial_returns": [
+    -100.0,
+    -100.0,
+    -100.0,
+    -100.0,
+    -100.0,
+    -100.0,
+    -100.0,
+    -100.0,
+    -100.0,
+    -100.0,
+    -100.0,
+    -100.0,
+    -100.0,
+    -100.0,
+    -100.0,
+    -100.0,
+    -100.0,
+    -100.0,
+    -100.0,
+    -100.0,
+    -100.0,
+    -100.0,
+    -100.0,
+    -100.0,
+    -100.0,
+    -100.0,
+    -100.0,
+    -100.0,
+    -100.0,
+    -100.0
+  ],
+  "buffer_count": 0,
+  "start_rng": "13e2f7d02cc8f5cfe3d4ad072e7d8ba7e9238e29c8ab352179dbd4b101ee1edc",
+  "ready_rng": "878eda5034c3bae6551c2a9f3d688f55cd6f0e22a268345b509d5bf38d4bff45",
+  "start_model_sha256": "c94583b0859d5751d820e3c3d6c44ae5821ff250d17a413670e3c87804888576"
+}

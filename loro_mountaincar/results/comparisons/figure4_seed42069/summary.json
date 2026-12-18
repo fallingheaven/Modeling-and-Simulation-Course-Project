@@ -1,0 +1,106 @@
+{
+  "status": "complete",
+  "seed_scope": "42069-42073",
+  "conditions": [
+    {
+      "condition": "LLM pretrain",
+      "rounds": 5,
+      "cumulative_return_mean": -59730.2,
+      "cumulative_return_sample_std": 603.291140329443,
+      "first_improved_episode": 116.0,
+      "improved_points": 36,
+      "final_10_mean": -196.16,
+      "target_update_interval": 200.0
+    },
+    {
+      "condition": "Random pretrain",
+      "rounds": 5,
+      "cumulative_return_mean": -59828.0,
+      "cumulative_return_sample_std": 270.4477768442553,
+      "first_improved_episode": 56.0,
+      "improved_points": 22,
+      "final_10_mean": -200.0,
+      "target_update_interval": 200.0
+    },
+    {
+      "condition": "On-policy pretrain",
+      "rounds": 5,
+      "cumulative_return_mean": -59958.6,
+      "cumulative_return_sample_std": 87.62876240139433,
+      "first_improved_episode": 193.0,
+      "improved_points": 7,
+      "final_10_mean": -200.0,
+      "target_update_interval": 200.0
+    },
+    {
+      "condition": "Pure LLM",
+      "rounds": 5,
+      "cumulative_return_mean": -60000.0,
+      "cumulative_return_sample_std": 0.0,
+      "first_improved_episode": NaN,
+      "improved_points": 0,
+      "final_10_mean": -200.0,
+      "target_update_interval": NaN
+    },
+    {
+      "condition": "Pure random",
+      "rounds": 5,
+      "cumulative_return_mean": -60000.0,
+      "cumulative_return_sample_std": 0.0,
+      "first_improved_episode": NaN,
+      "improved_points": 0,
+      "final_10_mean": -200.0,
+      "target_update_interval": NaN
+    },
+    {
+      "condition": "On-policy baseline",
+      "rounds": 5,
+      "cumulative_return_mean": -59951.8,
+      "cumulative_return_sample_std": 107.77847651549068,
+      "first_improved_episode": 15.0,
+      "improved_points": 11,
+      "final_10_mean": -200.0,
+      "target_update_interval": 1000.0
+    }
+  ],
+  "paired_comparisons": [
+    {
+      "candidate": "LLM pretrain",
+      "control": "Random pretrain",
+      "candidate_minus_control_mean": 97.8,
+      "positive_rounds": 1,
+      "zero_rounds": 2,
+      "negative_rounds": 2,
+      "screening_pass": false
+    },
+    {
+      "candidate": "LLM pretrain",
+      "control": "On-policy pretrain",
+      "candidate_minus_control_mean": 228.4,
+      "positive_rounds": 1,
+      "zero_rounds": 2,
+      "negative_rounds": 2,
+      "screening_pass": false
+    },
+    {
+      "candidate": "Random pretrain",
+      "control": "Pure random",
+      "candidate_minus_control_mean": 172.0,
+      "positive_rounds": 2,
+      "zero_rounds": 3,
+      "negative_rounds": 0,
+      "screening_pass": false
+    },
+    {
+      "candidate": "On-policy pretrain",
+      "control": "On-policy baseline",
+      "candidate_minus_control_mean": -6.8,
+      "positive_rounds": 2,
+      "zero_rounds": 2,
+      "negative_rounds": 1,
+      "screening_pass": false
+    }
+  ],
+  "data_quality_controls_use_same_pretraining_device": true,
+  "on_policy_pretrain_definition": "Collect 10 episodes with an online DDQN, then offline-pretrain a fresh DDQN for 3000 steps on those trajectories."
+}

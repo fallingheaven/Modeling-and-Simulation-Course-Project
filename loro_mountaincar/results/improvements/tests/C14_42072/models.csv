@@ -1,0 +1,8 @@
+arm,seed,block,scheduled,first_event,rolling_event,sha256,path,updates
+C14,42072,0,1,0,0,1419ff9cafb6395b83ddc7231ea6830aff56f67827c747c2f993958781e53b91,results/teacher14/train/C_42072/b290/models/b0.d3,3000
+C14,42072,1,1,0,0,1419ff9cafb6395b83ddc7231ea6830aff56f67827c747c2f993958781e53b91,results/teacher14/train/C_42072/b290/models/b1.d3,3000
+C14,42072,10,1,0,0,8606c5b63c5d4675a28bbcb8d2f15011ee41fd3bc9fa8a5ed90b445b9923e90c,results/teacher14/train/C_42072/b290/models/b10.d3,4742
+C14,42072,50,1,0,0,ecdd28fc0f6fc695b725e956e3db30087712512db186347ddbd893f217b2df94,results/teacher14/train/C_42072/b290/models/b50.d3,12742
+C14,42072,100,1,0,0,d3967062e4be18096b80eeed5ec46aca3d3138cc18aebf9b13f24a99fd067c0b,results/teacher14/train/C_42072/b290/models/b100.d3,22742
+C14,42072,200,1,0,0,1ebd5c3ca856266af5dfb75566d31d14a221c406f11fcd9641cc619bad3f2c96,results/teacher14/train/C_42072/b290/models/b200.d3,42742
+C14,42072,290,1,0,0,527a1d4f29dbcef3b542b0eabb8bc89b0f6df71a07a35b144bfe9d5d0b2dcdf7,results/teacher14/train/C_42072/b290/models/b290.d3,60742

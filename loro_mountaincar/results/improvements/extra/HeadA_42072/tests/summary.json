@@ -1,0 +1,25 @@
+{
+  "arm": "HeadA",
+  "seed": 42072,
+  "blocks": 290,
+  "avg": -199.70344827586206,
+  "early": 3,
+  "first": 230,
+  "rolling170": null,
+  "last50": -198.34,
+  "early_last50": 2,
+  "last10": -200.0,
+  "max10": -191.70000000000002,
+  "fixed0": 0,
+  "fixedend": 0,
+  "fixedfirst": 19,
+  "changed": null,
+  "files": {
+    "models": "5d3c9fc0377ed9a06f64a38f22a545a6dd656ad43ceaa3d532ef7b4f8d3160d8",
+    "fixed": "8926e9946252f0e40e743b70c34251c2a4e1fe7f974f60ff599a90bf4703c502",
+    "actions": "6bf8a93e37ea775cc623d6272945ac426b2a61b080e5747b196cea272985e376"
+  },
+  "source": "3043e7c4cb26151c6788398831d11f7e2c937e12ae07cd08de2094a9dffec731",
+  "extended_marks": false,
+  "evaluator": "96a655b6ad1cd6a20515d0ce79aeb9db110984e1a36c345a5424f7d99213a382"
+}

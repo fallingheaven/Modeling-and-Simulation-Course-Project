@@ -1,0 +1,51 @@
+{
+  "seed": 42073,
+  "fingerprint": {
+    "files": {
+      "train.py": "6e1a4f80dcd305b3bb42568d6c05a902e059222327cc529ec5845fe3ae271e41",
+      "experiment_state.py": "aae0425be901841ef4b9b37fa0228cd052443e8f5a355eea0285e665402cec2e",
+      "dataset_utils.py": "2b3768da4ce516ba9f071b1c12d706f311113fa9cb00fa1c36df35b90b44f132",
+      "mountaincar_core.py": "8752838226081ad793f470971e49bd3e9dbcdb9812304d7868c7ef863b35dd6a"
+    },
+    "versions": {
+      "torch": "2.5.1+cu121",
+      "d3rlpy": "2.6.1",
+      "gymnasium": "0.29.1",
+      "numpy": "2.2.6"
+    },
+    "torch_threads": 16,
+    "transition_format": "author_shift",
+    "corpus": "be6abb3ecc162d5cb2253077b45cc5b9d2e1e96a3748abb5521f24769b8f6ccd",
+    "collection": "2eb915416cf5827f839aa95c7c0fc9477974be113f49bda4795e529104b8a596",
+    "protocol": "332e2e6db22ee0c12cd58c497bda99006c09f3f18b1a3e0971d2eb52330effe2",
+    "runner": "9128f4441e0b19be8f7e1096b09e44e298bcfc890a857cbee6e43fd5c25ac4ac",
+    "dependencies": {
+      "prompt_pair.py": "bb8a3a7afbed40e01cdbe7dbf00d2a202fa1ba2fe0f6a88a8ab3f6d31b4c988e",
+      "run_step5_boundary.py": "28a3def6f337b5d709a4c826ddbf8adc273f519e4ba9a1ba1935e9ea08e46eb9",
+      "run_step5_short.py": "62237efbc175ac3496e0ea6322a46763f8ec8c59b023912ee5b3db7472764a3b"
+    }
+  },
+  "models": {
+    "1000": "35ead4d8144ff747c8cbc5917aa7ee9cb6e34fc73e1963a8815c2ed204a259de",
+    "3000": "c0789c9bab4ab5a85afd742bc63621e30cbddf564693c9c88feb2ae5ae4d2e64"
+  },
+  "returns": [
+    -200.0,
+    -200.0,
+    -200.0,
+    -200.0,
+    -200.0,
+    -200.0,
+    -200.0,
+    -200.0,
+    -200.0,
+    -200.0
+  ],
+  "batch": 256,
+  "gamma": 0.99,
+  "lr": 5e-05,
+  "updates": 3000,
+  "interval": 200,
+  "transitions": 2000,
+  "pretrain_seed_reset_after_data_construction": true
+}

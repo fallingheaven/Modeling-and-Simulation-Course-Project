@@ -1,0 +1,8 @@
+arm,seed,block,scheduled,first_event,rolling_event,sha256,path,updates
+HeadD,42070,0,1,0,0,14419b9ac652d611c9602139f5bf62b7d8bdd1762cffeaba564e8f357d804bd1,results/improvements/extra/HeadD_42070/run/models/b0.d3,0
+HeadD,42070,1,1,0,0,14419b9ac652d611c9602139f5bf62b7d8bdd1762cffeaba564e8f357d804bd1,results/improvements/extra/HeadD_42070/run/models/b1.d3,0
+HeadD,42070,10,1,0,0,95212161f0b83c2c5e4dd1a890373c80f288996c46bc2c65fafdb0e017dbefef,results/improvements/extra/HeadD_42070/run/models/b10.d3,1742
+HeadD,42070,50,1,0,0,9f668ec35ed772c56e8776e6a9ffb2078333b79722a0fbfa755b95ead9351de5,results/improvements/extra/HeadD_42070/run/models/b50.d3,9742
+HeadD,42070,100,1,0,0,a1b3a36fdb657a1129037efb1226446c34cee2ea9763032113e31f261ff97ca1,results/improvements/extra/HeadD_42070/run/models/b100.d3,19742
+HeadD,42070,200,1,0,0,183d452890713ca841d88bbde0f3912cd68e0825def6df1fd03984968a189136,results/improvements/extra/HeadD_42070/run/models/b200.d3,39742
+HeadD,42070,290,1,0,0,c9f4fab5d4ac1aa9031d635f11c344cbcd666695321366cec2fd93a1a0fd6dc5,results/improvements/extra/HeadD_42070/run/models/b290.d3,57742

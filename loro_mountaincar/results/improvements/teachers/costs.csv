@@ -1,0 +1,10 @@
+arm,training_samples,generator_episodes_required,seconds_for_training_data,extra_simulator_steps,reused
+A,2000,10,4441.423874892294,0,True
+B,2000,10,4552.329481299035,0,True
+C14,2000,10,6325.783855297603,0,True
+F,2000,20,9337.856098199263,0,True
+P,2000,10,82.1259999955073,0,False
+Z,2000,10,11161.517652692273,0,False
+R,3000,0,,0,True
+JSdemo,1372,0,,4116,False
+JSeq,1372,0,,0,True

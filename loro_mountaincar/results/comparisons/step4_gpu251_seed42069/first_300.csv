@@ -1,0 +1,6 @@
+condition,prefix_points,online_points,first_300_return
+LLM,10,290,-60000.0
+Random,10,290,-60000.0
+On-policy pretrain,10,290,-60000.0
+Online,0,300,-60000.0
+LORO-mix,0,300,-60000.0

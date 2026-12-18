@@ -1,0 +1,2 @@
+source_index,source,seed,rounds,cumulative_return_mean,cumulative_return_sample_std,final_10_mean,pretrained_model_sha256
+0,author_protocol_3000_cpu,42069,5,-59989.4,23.702320561498176,-200.0,

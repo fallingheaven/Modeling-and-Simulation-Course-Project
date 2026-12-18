@@ -1,0 +1,46 @@
+{
+  "config": {
+    "arm": "random",
+    "seed": 42069,
+    "segment": 5,
+    "mode": "reset",
+    "blocks": 290
+  },
+  "fingerprint": {
+    "files": {
+      "train.py": "6e1a4f80dcd305b3bb42568d6c05a902e059222327cc529ec5845fe3ae271e41",
+      "experiment_state.py": "aae0425be901841ef4b9b37fa0228cd052443e8f5a355eea0285e665402cec2e",
+      "dataset_utils.py": "2b3768da4ce516ba9f071b1c12d706f311113fa9cb00fa1c36df35b90b44f132",
+      "mountaincar_core.py": "8752838226081ad793f470971e49bd3e9dbcdb9812304d7868c7ef863b35dd6a"
+    },
+    "versions": {
+      "torch": "2.5.1+cu121",
+      "d3rlpy": "2.6.1",
+      "gymnasium": "0.29.1",
+      "numpy": "2.2.6"
+    },
+    "torch_threads": 16,
+    "runner": "28a3def6f337b5d709a4c826ddbf8adc273f519e4ba9a1ba1935e9ea08e46eb9",
+    "parent": "results/step5_gpu251/boundaries/random_42069/r4_carry",
+    "parent_sha256": "856a4630544359cdd08dfe9792e64ef2f86c04a8c3a641656ba488053b51811c",
+    "parent_model_sha256": "6eaf6d31a390696b679ec0645ecd94d98e36919d3b809e4fe4ad6f5f7f846944",
+    "initial_sha256": "99eb1e283a3cb31fe03e91f1bcc6919704f7ee81faf0643924edc586cb4b9c1e",
+    "resolved_device": "cuda:0"
+  },
+  "start_step": 3000,
+  "initial_rng_sha256": "ef6925add5fa09bfd31159022d655f8d4910b76afb91e0d9d66a9f586dd7f6fc",
+  "ready_rng_sha256": "0b79cf9a48f86f7d2155fd317f662f96531f0d9d06420f83aefd81937d1be1a3",
+  "initial_returns": [
+    -200.0,
+    -200.0,
+    -200.0,
+    -200.0,
+    -200.0,
+    -200.0,
+    -200.0,
+    -200.0,
+    -200.0,
+    -200.0
+  ],
+  "buffer_count": 0
+}

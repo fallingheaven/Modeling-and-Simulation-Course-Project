@@ -1,0 +1,17 @@
+{
+  "bank": "59e0c8f944787e58055819e6c98eacf2e40129c7326fd1db94fbbbef4bcb08e0",
+  "design": "c33aa6ed70f1ec2fbc77cccd2aa95048e31f0c130ee12fb9412fc8445b0b0544",
+  "code": "957d70c63b6cfd2eed96451b000f48975c9a424760e0585656b5d798e9cf1b78",
+  "rollouts": "e53afa23371974601fe4c002e824b2917bed67aec1bf076decb2fd7a3869b5b1",
+  "arrays": "b5b5737084039ebecca68f3ccb0dc8ed38374b5373bcab29bc464933f52f94aa",
+  "by_seed": {
+    "rows": 1912,
+    "sha256": "7a323afd198ee597a93a3f54fe9ac2d3a54d66e9d76cb75d30f6acc2b50f2958"
+  },
+  "groups": {
+    "rows": 504,
+    "sha256": "cbf713fc2d3617f20ee884437c79ffd65c1bfa665785557ea48b4dcced186661"
+  },
+  "models": 911,
+  "pairs_per_model": 5028
+}

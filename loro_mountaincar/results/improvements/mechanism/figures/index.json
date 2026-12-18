@@ -1,0 +1,11 @@
+{
+  "script": "2d0f5ceae10dce0af62dd8d6e052067a8b06ea367ea29bd48a84e39d9bde3a69",
+  "files": {
+    "matched": "97eda68ae9669143f2cc22875521221b65ebdf6e29e9679e9245167ab910c751",
+    "example": "410de7b297aa4351cd1e7aec04d7dcad53ece70839a11779f5436e116b5d8138",
+    "behavior": "607550f576bbcbfef5ec613376a63505797adb70d5e6721e33f515ad00a40ab9",
+    "adam": "9af781a2d1e42d758727a171ea347116f7f4efa6256edeaf1d0c8ba0592c76f8",
+    "handoff": "59507fed6cc13902672af4b2b08b4470713fbbe1c790f21d0c2e7102d9da0df4"
+  },
+  "preview": false
+}

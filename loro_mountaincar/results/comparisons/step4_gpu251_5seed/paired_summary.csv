@@ -1,0 +1,8 @@
+candidate,control,mean_delta,sd_delta,wins,ties,losses,both_reached,mean_delta_if_both_reached
+LLM,LORO-mix,206953.8,126376.37647994186,5,0,0,2,-1190.5
+LLM,Online,116421.0,150271.44500869085,4,0,1,4,-509.5
+LLM,Random,114000.0,173897.1366282378,3,0,2,3,-65.33333333333333
+LLM,On-policy pretrain,72070.0,118601.03459076569,4,0,1,4,-256.0
+LORO-mix,Online,-90532.8,206616.52837732996,2,0,3,1,-920.0
+On-policy pretrain,Online,44351.0,161672.65605692263,2,0,3,3,595.0
+Random,Online,2421.0,206631.47031732608,3,0,2,2,-1436.5

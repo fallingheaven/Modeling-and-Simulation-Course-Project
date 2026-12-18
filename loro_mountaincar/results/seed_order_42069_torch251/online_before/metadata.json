@@ -1,0 +1,65 @@
+{
+  "config": {
+    "method": "loro",
+    "env_id": "MountainCar-v0",
+    "episodes": 6000,
+    "pretrain_episodes": 10,
+    "pretrain_steps": 3000,
+    "pretrain_steps_per_epoch": 200,
+    "max_episode_len": 200,
+    "batch_size": 256,
+    "buffer_size": 100000,
+    "epsilon": 0.1,
+    "gamma": 0.99,
+    "learning_rate": 5e-05,
+    "pretrain_target_update_interval": 200,
+    "online_target_update_interval": 1000,
+    "evaluation_trials": 1,
+    "seed": 42069,
+    "runs": 5,
+    "independent_seeds": false,
+    "protocol": "author",
+    "device": "cuda",
+    "data_path": "data\\MountainCar_Qwen2.5-7B-Instruct_Neps_30_20250415095844.pkl",
+    "pretrained_model": "results\\seed_order_42069_torch251\\before\\model.d3",
+    "output_dir": "results\\seed_order_42069_torch251\\online_before"
+  },
+  "fingerprint": {
+    "files": {
+      "train.py": "6e1a4f80dcd305b3bb42568d6c05a902e059222327cc529ec5845fe3ae271e41",
+      "experiment_state.py": "aae0425be901841ef4b9b37fa0228cd052443e8f5a355eea0285e665402cec2e",
+      "dataset_utils.py": "2b3768da4ce516ba9f071b1c12d706f311113fa9cb00fa1c36df35b90b44f132",
+      "mountaincar_core.py": "8752838226081ad793f470971e49bd3e9dbcdb9812304d7868c7ef863b35dd6a",
+      "dataset": "1f7cf717b310655fa697fb4194a259e49559402a95f9271d13c98c4c22e8c2f2",
+      "pretrained_model": "ca761ae4c44c45b19e803420625a26f000fe61098537b36cfd88a75214ec8ab6"
+    },
+    "versions": {
+      "torch": "2.5.1+cu121",
+      "d3rlpy": "2.6.1",
+      "gymnasium": "0.29.1",
+      "numpy": "2.2.6"
+    },
+    "torch_threads": 16,
+    "resolved_device": "cuda:0",
+    "runner": "669786a1aedd867425ee1370dd00e5b6d29e0511b706d7b331eba6a05e6245d3",
+    "external_pretrained_model": {
+      "path": "results\\seed_order_42069_torch251\\before\\model.d3",
+      "metadata_path": "results\\seed_order_42069_torch251\\before\\metadata.json",
+      "sha256": "ca761ae4c44c45b19e803420625a26f000fe61098537b36cfd88a75214ec8ab6",
+      "data_sha256": "1f7cf717b310655fa697fb4194a259e49559402a95f9271d13c98c4c22e8c2f2",
+      "pretrain_seed": 42069,
+      "pretrain_episodes": 10,
+      "pretrain_steps": 3000,
+      "pretrain_device": "cuda:0"
+    }
+  },
+  "status": "complete",
+  "completed_runs": 1,
+  "resolved_device": "cuda:0",
+  "online_blocks": 5990,
+  "online_cumulative_return": -1198000.0,
+  "last_100_mean": -200.0,
+  "last_500_mean": -200.0,
+  "model_path": "results\\seed_order_42069_torch251\\online_before\\models\\round_01.d3",
+  "model_sha256": "dd2aebc318d43a807040720194243b199e1abd98b0cdf705f457434dcfa24305"
+}

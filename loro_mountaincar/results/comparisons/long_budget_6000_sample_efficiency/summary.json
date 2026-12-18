@@ -1,0 +1,140 @@
+{
+  "scope": "post-hoc sample-efficiency analysis; no new training",
+  "censor_block": 5990,
+  "per_seed": [
+    {
+      "condition": "LLM pretrain",
+      "seed": 42069,
+      "first_above_-200": 5990,
+      "first_10avg_ge_-190": 5990,
+      "first_10avg_ge_-170": 5990,
+      "first_50avg_ge_-150": 5990,
+      "learning_curve_area": 0.0,
+      "online_mean_return": -200.0,
+      "last_500_mean_return": -200.0
+    },
+    {
+      "condition": "LLM pretrain",
+      "seed": 42070,
+      "first_above_-200": 340,
+      "first_10avg_ge_-190": 5990,
+      "first_10avg_ge_-170": 5990,
+      "first_50avg_ge_-150": 5990,
+      "learning_curve_area": 38.0,
+      "online_mean_return": -199.99365609348914,
+      "last_500_mean_return": -200.0
+    },
+    {
+      "condition": "LLM pretrain",
+      "seed": 42071,
+      "first_above_-200": 343,
+      "first_10avg_ge_-190": 359,
+      "first_10avg_ge_-170": 883,
+      "first_50avg_ge_-150": 924,
+      "learning_curve_area": 386649.0,
+      "online_mean_return": -135.450918196995,
+      "last_500_mean_return": -127.226
+    },
+    {
+      "condition": "On-policy pretrain",
+      "seed": 42069,
+      "first_above_-200": 591,
+      "first_10avg_ge_-190": 5990,
+      "first_10avg_ge_-170": 5990,
+      "first_50avg_ge_-150": 5990,
+      "learning_curve_area": 78.0,
+      "online_mean_return": -199.98697829716193,
+      "last_500_mean_return": -200.0
+    },
+    {
+      "condition": "On-policy pretrain",
+      "seed": 42070,
+      "first_above_-200": 549,
+      "first_10avg_ge_-190": 553,
+      "first_10avg_ge_-170": 677,
+      "first_50avg_ge_-150": 763,
+      "learning_curve_area": 370737.0,
+      "online_mean_return": -138.10734557595993,
+      "last_500_mean_return": -133.232
+    },
+    {
+      "condition": "On-policy pretrain",
+      "seed": 42071,
+      "first_above_-200": 199,
+      "first_10avg_ge_-190": 454,
+      "first_10avg_ge_-170": 731,
+      "first_50avg_ge_-150": 986,
+      "learning_curve_area": 353856.0,
+      "online_mean_return": -140.9255425709516,
+      "last_500_mean_return": -135.464
+    },
+    {
+      "condition": "Random pretrain",
+      "seed": 42069,
+      "first_above_-200": 866,
+      "first_10avg_ge_-190": 1728,
+      "first_10avg_ge_-170": 1734,
+      "first_50avg_ge_-150": 1929,
+      "learning_curve_area": 297152.0,
+      "online_mean_return": -150.39198664440735,
+      "last_500_mean_return": -130.284
+    },
+    {
+      "condition": "Random pretrain",
+      "seed": 42070,
+      "first_above_-200": 358,
+      "first_10avg_ge_-190": 5990,
+      "first_10avg_ge_-170": 5990,
+      "first_50avg_ge_-150": 5990,
+      "learning_curve_area": 101.0,
+      "online_mean_return": -199.9831385642738,
+      "last_500_mean_return": -200.0
+    },
+    {
+      "condition": "Random pretrain",
+      "seed": 42071,
+      "first_above_-200": 146,
+      "first_10avg_ge_-190": 149,
+      "first_10avg_ge_-170": 575,
+      "first_50avg_ge_-150": 848,
+      "learning_curve_area": 335376.0,
+      "online_mean_return": -144.01068447412354,
+      "last_500_mean_return": -142.918
+    }
+  ],
+  "condition_summary": [
+    {
+      "condition": "LLM pretrain",
+      "seeds": 3.0,
+      "reached_-170": 1.0,
+      "reached_-150_stable": 1.0,
+      "median_censored_time_to_-170": 5990.0,
+      "median_censored_time_to_-150": 5990.0,
+      "mean_learning_curve_area": 128895.66666666667,
+      "learning_curve_area_sample_std": 223220.93538540092,
+      "last_500_mean": -175.742
+    },
+    {
+      "condition": "Random pretrain",
+      "seeds": 3.0,
+      "reached_-170": 2.0,
+      "reached_-150_stable": 2.0,
+      "median_censored_time_to_-170": 1734.0,
+      "median_censored_time_to_-150": 1929.0,
+      "mean_learning_curve_area": 210876.33333333334,
+      "learning_curve_area_sample_std": 183534.60000864507,
+      "last_500_mean": -157.734
+    },
+    {
+      "condition": "On-policy pretrain",
+      "seeds": 3.0,
+      "reached_-170": 2.0,
+      "reached_-150_stable": 2.0,
+      "median_censored_time_to_-170": 731.0,
+      "median_censored_time_to_-150": 986.0,
+      "mean_learning_curve_area": 241557.0,
+      "learning_curve_area_sample_std": 209297.21121171204,
+      "last_500_mean": -156.232
+    }
+  ]
+}

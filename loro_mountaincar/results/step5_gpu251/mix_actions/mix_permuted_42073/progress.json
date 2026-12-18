@@ -1,0 +1,18 @@
+{
+  "arm": "mix_permuted",
+  "seed": 42073,
+  "blocks": 1000,
+  "target_update_interval": 200,
+  "transition_format": "author_shift",
+  "pretrain_steps": 0,
+  "permutation_seed": 20261214,
+  "completed": 1000,
+  "status": "complete",
+  "grad_step": 200000,
+  "first_online": -200.0,
+  "last100": -200.0,
+  "model_sha256": "54ab641169263e75b9a70a1f54335abbc63a0ef9b71887c9eb8ad40b6a32faec",
+  "checkpoint_sha256": "8ba2670e8e3eadd98e3f0d87a6472796423d63112ead72c842cd6b879e998934",
+  "curve_sha256": "68e091fbe06a315f66b7c0c0d428d9c47f09a644cca878b97af323620a7c734d",
+  "online_290": -58000.0
+}

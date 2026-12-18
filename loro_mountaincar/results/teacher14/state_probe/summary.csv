@@ -1,0 +1,5 @@
+motion,arm,states,queries,with_motion,rate,majority,always,never,majority_left,majority_right,repeat_pairs,conditional_pairs,repeat_if_with_motion,same_action,states_with_0,states_with_1,states_with_2,states_with_3,states_with_4,states_with_5
+left,A,100,500,29,0.058,1,0,75,1,99,10,116,0.08620689655172414,0.842,75,22,2,1,0,0
+left,C,100,500,11,0.022,0,0,90,0,100,2,44,0.045454545454545456,0.934,90,9,1,0,0,0
+right,A,100,500,476,0.952,99,80,0,0,99,1818,1904,0.9548319327731093,0.914,0,0,1,2,17,80
+right,C,100,500,466,0.932,99,72,0,1,99,1742,1864,0.9345493562231759,0.878,0,0,1,4,23,72

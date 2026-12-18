@@ -1,0 +1,25 @@
+{
+  "arm": "JSeq",
+  "seed": 42071,
+  "blocks": 290,
+  "avg": -200.0,
+  "early": 0,
+  "first": null,
+  "rolling170": null,
+  "last50": -200.0,
+  "early_last50": 0,
+  "last10": -200.0,
+  "max10": -200.0,
+  "fixed0": 0,
+  "fixedend": 0,
+  "fixedfirst": null,
+  "changed": null,
+  "files": {
+    "models": "3c6c14d073ad3730c9816bceba779edfc4fa5db1f853e44a10381da44c31101f",
+    "fixed": "ce857c28a53fca191444e106204299c639cba98c8463c81acad3a41f1d08abe3",
+    "actions": "cbbc69f748e4106702b3c5fd8e3050ed75acbcc49f52adb67a8ef8c1f81f0394"
+  },
+  "source": "5767f204ab27423f1f2673cfe2decee12b25e3d08edbfa36ed13b192df5e6533",
+  "extended_marks": false,
+  "evaluator": "96a655b6ad1cd6a20515d0ce79aeb9db110984e1a36c345a5424f7d99213a382"
+}

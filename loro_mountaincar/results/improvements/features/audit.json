@@ -1,0 +1,19 @@
+{
+  "code": "eb9aefca533d10c302aa1bd1ad97e8d3f9f50a270986c25a004ee46277964965",
+  "model_index": "0269a2c0d0fdd44363bfe2e160f9c5f2371d77caae31890a6f14406747e1ab9a",
+  "indices": {
+    "main": "0269a2c0d0fdd44363bfe2e160f9c5f2371d77caae31890a6f14406747e1ab9a",
+    "archive32": "8eab22ddb02b31756a474efec425a7dca79578e152fc2779361806c41238c936"
+  },
+  "complete": true,
+  "snapshots": 1811,
+  "feature_bank": "59e0c8f944787e58055819e6c98eacf2e40129c7326fd1db94fbbbef4bcb08e0",
+  "states": 16384,
+  "train_episodes": 128,
+  "test_episodes": 80,
+  "hashes": {
+    "by_seed.csv": "e6d95e1579dcf315bc703082a000fcc5a66aa2d73d8848d263709fe050443c15",
+    "untrained.csv": "48f57d6b72be360691e41ebad701cef76a414de7a697e565dec9167d6d1bfe4f",
+    "mean.csv": "9d7387c6e492a1817237806645a0528fbfaef2b0c4815957f2e5498226c0a405"
+  }
+}

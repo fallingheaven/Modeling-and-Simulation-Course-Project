@@ -1,0 +1,39 @@
+{
+  "reason": "Windows WinError 5 replacing progress.json after writing b10 checkpoint and curve",
+  "old_status": {
+    "arm": "C",
+    "seed": 42069,
+    "online_seed": 52069,
+    "online_blocks": 290,
+    "target_update_interval": 200,
+    "transition_limit": 0,
+    "status": "running",
+    "completed": 1,
+    "grad_step": 3000,
+    "first_online": -200.0
+  },
+  "new_status": {
+    "arm": "C",
+    "seed": 42069,
+    "online_seed": 52069,
+    "online_blocks": 290,
+    "target_update_interval": 200,
+    "transition_limit": 0,
+    "status": "running",
+    "completed": 10,
+    "grad_step": 4742,
+    "first_online": -200.0
+  },
+  "buffer_count": 1990,
+  "resume_from_block": 11,
+  "files": {
+    "checkpoint.pkl": "2526704e59411514fa94cb12fbebbd0ffa9711478cea4825cc285477600445a9",
+    "curve.csv": "6ee7deef1e45b4622e90dcf0d0c6cb05d5e7a124e218e8c48b1c8cfab7aad38a",
+    "models/b10.d3": "e9d16c3294268d685b044dd8c226abf0188628807a4105276a42f7d276482fab",
+    "progress.json": "c8d43e76180546600dd932f2542bea6c850723596dc549d36bbe6b9b825ba2b7",
+    "progress.json.tmp": "e6d0899041bbfa30c763601a7159ef7150ddb40917fb81dbeb3ca1039bf9c65a",
+    "provenance.json": "d6f8b41fe14f6488761f16d2cf6fc3b9eb468267b7b270251f401107e56f5de1"
+  },
+  "signature": "5cb1db3ea2375eb2543c1a36aa4c30cf0834f46a4cf388e32fef0274b99ce952",
+  "log_before_resume": "bae88ff1f2b919f5cc245b905599214cf06c3803edcabea3af1195651305a5d3"
+}

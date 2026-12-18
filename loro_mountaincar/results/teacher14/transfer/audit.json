@@ -1,0 +1,26 @@
+{
+  "total": 290,
+  "policies": 100,
+  "selection": "3a48d6304f625f431435ac381cf703ac3f4f63c5b56051e04a9892d922b4b14d",
+  "labels": "744c81a223c6d1b2fb4be48be9324b601002ca88f282c25c7199d6ec984660f1",
+  "groups": {
+    "C0": "6d0b4c4720368586c945ac5592397583a859e0555a36a76712110470a69830ca",
+    "C1": "fc562a3aceba79f48e37e30e6ef43cc5e78496ea837ab51c5df61168ae7f5f40",
+    "C2": "27bf226fe39f190053c9d52c6c346a099100734a0e1b0d2ae656bbb80c92fd1a"
+  },
+  "sources": {
+    "analyze_teacher14_actions.py": "8032c112767ebf6c2f2684a514d808f3094d1a87e1d556a27d53547febd4ad8a",
+    "evaluate_teacher14.py": "36953116cee31a8db36a8c53fc865ee176357c62db6b93290c03f74fc20a399b",
+    "probe_prompt_transfer.py": "b411a609a0a5784cd7be2df68e22f7af92f962ac3e0eb95d7691d3cb9ed42af2",
+    "analyze_prompt_runs.py": "c6ef41e260d8c9ffa322a9bfff9a4bcb57b781e247a3ba5efd75d3544d49b835",
+    "check_prompt_overlap.py": "54c9709f9610daabea1a23dea5dea243349a2e95d7bf79eee9f3a5818c17c8dd",
+    "analyze_prompt_data.py": "e6e67885ad36af208b24bc730b95ede2f0da11b984dbd17e5386d41cfcbafe29"
+  },
+  "files": {
+    "agreement.csv": "c018e9a296efaed3de1dde8dd72b30783a3f2e35c6c4a96270bc578cf1dafe2e",
+    "changes.csv": "73dcda238bfab9ade6faca09f81d7b9fc57caac4448502c6a33f50bf89dbf359",
+    "choices.csv": "7a4d64270eeba99b084ccf3ba60b1e87108f65a118d9aaa2ea430c900aad7d3a",
+    "controls.csv": "8f59c2079eb678e411723e80dc1b714862cd6742429e43745a62fcea730d7577",
+    "overlap.csv": "e0bea29268fdd8a54963b725da844ec09a95554e46b20b571b60f3fc95aed929"
+  }
+}

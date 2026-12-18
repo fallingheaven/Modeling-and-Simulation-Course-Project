@@ -1,0 +1,8 @@
+arm,seed,block,scheduled,first_event,rolling_event,sha256,path,updates
+R,42069,0,1,0,0,5b211e60d54bf87b8630fbe0985516ff2f4cab0c007db6e851a6a280272734ac,results/step6_gpu251/local/32b_30_3000/r1_main/models/b0.d3,3000
+R,42069,1,1,0,0,5b211e60d54bf87b8630fbe0985516ff2f4cab0c007db6e851a6a280272734ac,results/step6_gpu251/local/32b_30_3000/r1_main/models/b1.d3,3000
+R,42069,10,1,0,0,96b813d693b47bd0f38b6acce126090f52f63ffa0b09da9d2318a5ef91f22cbc,results/step6_gpu251/local/32b_30_3000/r1_main/models/b10.d3,4742
+R,42069,50,1,0,0,d39c1eb49978e2c7f13fb9162b4412790e449021a69149d0637efd912e191a0c,results/step6_gpu251/local/32b_30_3000/r1_main/models/b50.d3,12742
+R,42069,100,1,0,0,b859e4fb2583e7de1910831b29eaaa9a3308745f7468a3fae99861614c28fcff,results/step6_gpu251/local/32b_30_3000/r1_main/models/b100.d3,22742
+R,42069,200,1,0,0,4c55c68aa2aa8df0b60d786f9b458422cb47f7585ed82fb9126d3d25a631bffc,results/step6_gpu251/local/32b_30_3000/r1_main/models/b200.d3,42742
+R,42069,270,1,0,0,8538c37cf33db06eddd5c93ba78f0ea6151ebabfad0f7705cf9a7a0206c91cb9,results/step6_gpu251/local/32b_30_3000/r1_main/models/b270.d3,56742

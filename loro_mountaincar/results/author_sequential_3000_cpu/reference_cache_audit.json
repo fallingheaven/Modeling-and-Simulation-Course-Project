@@ -1,0 +1,27 @@
+[
+  {
+    "key": "pretrain_7b_3000_0",
+    "online_points": 5990,
+    "first_online_point_above_minus200": 4702
+  },
+  {
+    "key": "pretrain_7b_3000_1",
+    "online_points": 5990,
+    "first_online_point_above_minus200": 1
+  },
+  {
+    "key": "pretrain_7b_3000_2",
+    "online_points": 5990,
+    "first_online_point_above_minus200": 1
+  },
+  {
+    "key": "pretrain_7b_3000_3",
+    "online_points": 5990,
+    "first_online_point_above_minus200": 1
+  },
+  {
+    "key": "pretrain_7b_3000_4",
+    "online_points": 5990,
+    "first_online_point_above_minus200": 1
+  }
+]

@@ -1,0 +1,31 @@
+{
+  "config": {
+    "seed": 42069,
+    "pretrain_steps": 3000,
+    "pretrain_episodes": 10,
+    "batch_size": 256,
+    "gamma": 0.99,
+    "learning_rate": 5e-05,
+    "target_update_interval": 200
+  },
+  "model_sha256": "7d407a925304c1cdbeb554a2440aa86c834f81f13f188715e43a204672af8039",
+  "data_sha256": "1f7cf717b310655fa697fb4194a259e49559402a95f9271d13c98c4c22e8c2f2",
+  "versions": {
+    "torch": "2.2.1+cu121",
+    "d3rlpy": "2.6.1",
+    "gymnasium": "0.29.1",
+    "numpy": "1.26.4",
+    "scipy": "1.12.0"
+  },
+  "baseline_pretrain_exact_replay": true,
+  "change": "d3rlpy.seed(hyperparams[\"seed\"])",
+  "max_online_network_param_delta": 0.001308739185333252,
+  "baseline_pretraining_script": "8932cd53bd2b90e3d4b1be25b2917b94df1b9fdea81112fa63078f51bfaa9fcf",
+  "treatment_pretraining_script": "a074b007f9970ffadf5fef91a8fc8c7e8a060b1a1c9074bb7e91aa2a85d598f3",
+  "early_stop": {
+    "minimum_observed_blocks": 5990,
+    "consecutive_returns_equal_to_minus_200": 1000,
+    "maximum_observed_blocks": 11980,
+    "check": "at existing checkpoint publications"
+  }
+}

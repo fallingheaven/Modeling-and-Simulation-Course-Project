@@ -1,0 +1,58 @@
+{
+  "fingerprint": {
+    "files": {
+      "train.py": "6e1a4f80dcd305b3bb42568d6c05a902e059222327cc529ec5845fe3ae271e41",
+      "experiment_state.py": "aae0425be901841ef4b9b37fa0228cd052443e8f5a355eea0285e665402cec2e",
+      "dataset_utils.py": "2b3768da4ce516ba9f071b1c12d706f311113fa9cb00fa1c36df35b90b44f132",
+      "mountaincar_core.py": "8752838226081ad793f470971e49bd3e9dbcdb9812304d7868c7ef863b35dd6a"
+    },
+    "versions": {
+      "torch": "2.5.1+cu121",
+      "d3rlpy": "2.6.1",
+      "gymnasium": "0.29.1",
+      "numpy": "2.2.6"
+    },
+    "torch_threads": 16,
+    "arm": "RBCperm",
+    "seed": 42069,
+    "corpus": "15ddf38d36eb6264634a36a02051d8452c67e6673d8c8fdf45586ac9fdc4e903",
+    "objective": "perm_bc",
+    "fmt": "author_shift",
+    "runner": "952fef7309dce78d0b9e744214fbe3296b5d031fcc197d4c59060aef0ffee8ee",
+    "dependencies": {
+      "train_improvements.py": "1214e4f4f841c8c427d001d89f6c7e8abd32f1064ee780b1d451c44830e55f4e",
+      "train_followups.py": "1c353a6135512fd8347d574dc4d60342db94fb73718d59e1b376883828a080ba",
+      "run_step5_short.py": "62237efbc175ac3496e0ea6322a46763f8ec8c59b023912ee5b3db7472764a3b",
+      "run_step5_boundary.py": "28a3def6f337b5d709a4c826ddbf8adc273f519e4ba9a1ba1935e9ea08e46eb9",
+      "run_step5_controls.py": "0a90b47c165ef1de8cdf3e64fd732f7097ceab30c8b1ca770ac740e98264e0ac",
+      "audit_step6_cache.py": "a7e06c42f8b7304c383bd3041519ea653d886809ade29e743c57d3b90635f82d",
+      "prompt_pair.py": "bb8a3a7afbed40e01cdbe7dbf00d2a202fa1ba2fe0f6a88a8ab3f6d31b4c988e",
+      "improvement_data.py": "404b211ccaee5a667b102a954a40c6e056898097a772bcc1825a6657c1642501"
+    }
+  },
+  "models": {
+    "200": "322bdcdb3c2617e1a3b8924e4ef68d465601ed7830ddd33ae3e651e09f7eeb82",
+    "1000": "232d03b2d7d59704a3d78ff0c0d1966c2c16860709b5cfdf53182102862b678d",
+    "3000": "c9517bd72084718b3637d6fec849b3b96f92dab954b7a40b3ea1406ff61e9c7f"
+  },
+  "changed": 392875,
+  "examples": 768000,
+  "losses": [
+    0.8759905821084977,
+    0.7598628607392311,
+    0.7490437659621239,
+    0.7503345674276352,
+    0.7494095930457115,
+    0.7461506488919258,
+    0.748729008436203,
+    0.7477288922667503,
+    0.7489235442876816,
+    0.7481091326475143,
+    0.7493460294604302,
+    0.7485740560293198,
+    0.7475949877500534,
+    0.7484440100193024,
+    0.7500464478135109
+  ],
+  "elapsed": 26.42200000025332
+}

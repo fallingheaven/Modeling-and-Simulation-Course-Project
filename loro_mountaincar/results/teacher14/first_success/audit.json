@@ -1,0 +1,23 @@
+{
+  "first": 180,
+  "seed": 42073,
+  "arm": "C",
+  "blocks": [
+    100,
+    180,
+    200,
+    290
+  ],
+  "panel": "744c81a223c6d1b2fb4be48be9324b601002ca88f282c25c7199d6ec984660f1",
+  "snapshots": "cb523fb668ed0ee4d88b8e3097ecaf1e425fa0c40340099dc594a115268de3fa",
+  "events": "d0e481279697685be8c70466de874a32b6c69a9ed63be65a702013a171082e2e",
+  "sources": {
+    "probe_teacher14_crossing.py": "3d5446d315aa6805192f5e64c9fea23744ea846a8d1121b9c6f433be70aa07ba",
+    "analyze_teacher14_actions.py": "8032c112767ebf6c2f2684a514d808f3094d1a87e1d556a27d53547febd4ad8a"
+  },
+  "files": {
+    "choices.csv": "7e0b13e5d828b13bfd51a26ec180caeb32fae5b2a3ed3274768488012c3e265f",
+    "episodes.csv": "6b3f3cc284f3d8132bea432a8fa2634a1c3e7dcd8e6b74204a30830c660cc5f4",
+    "summary.csv": "afacf7f01812229e6d8bb1d7c8d0a1a9f594adc2d396c6279eaf0125477735d9"
+  }
+}

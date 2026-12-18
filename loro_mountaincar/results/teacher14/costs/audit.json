@@ -1,0 +1,10 @@
+{
+  "total": 290,
+  "script": "029c21a8cca9dd32f1847280f032082bba5583d328b34069525b5d16e4178795",
+  "files": {
+    "above_floor.csv": "da353bc3343912f8e7f442c0ef763ce120838da09d6e94aa8e9753b135858a77",
+    "inference.csv": "4cab0889caae7cbe75d88ad7a2fd7e534bb8a6d25bac7b8405a41a77fe4ce688",
+    "training.csv": "773739fe4f424008a070217e586577040c4e19b50c484d300f14aa6680d2283e"
+  },
+  "early": 3
+}

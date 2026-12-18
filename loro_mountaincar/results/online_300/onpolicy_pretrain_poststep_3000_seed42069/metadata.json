@@ -1,0 +1,56 @@
+{
+  "config": {
+    "method": "on-policy-pretrain",
+    "env_id": "MountainCar-v0",
+    "episodes": 300,
+    "pretrain_episodes": 10,
+    "pretrain_steps": 3000,
+    "pretrain_steps_per_epoch": 200,
+    "max_episode_len": 200,
+    "batch_size": 256,
+    "buffer_size": 100000,
+    "epsilon": 0.1,
+    "gamma": 0.99,
+    "learning_rate": 5e-05,
+    "pretrain_target_update_interval": 200,
+    "online_target_update_interval": 1000,
+    "evaluation_trials": 1,
+    "seed": 42069,
+    "runs": 5,
+    "independent_seeds": false,
+    "protocol": "author",
+    "device": "cpu",
+    "data_path": "data/MountainCar_Qwen2.5-7B-Instruct_Neps_30_20250415095844.pkl",
+    "pretrained_model": null,
+    "output_dir": "results/online_300/onpolicy_pretrain_poststep_3000_seed42069"
+  },
+  "fingerprint": {
+    "files": {
+      "train.py": "c76ac23d4c6b318d6052ad848784238cb56a9def19d6aab83e8f20bf6f4b1ee4",
+      "experiment_state.py": "aae0425be901841ef4b9b37fa0228cd052443e8f5a355eea0285e665402cec2e",
+      "dataset_utils.py": "0503570370b627618bfc2f2d598540f014d50034e0306946d7cabee83deafddf",
+      "mountaincar_core.py": "8752838226081ad793f470971e49bd3e9dbcdb9812304d7868c7ef863b35dd6a"
+    },
+    "versions": {
+      "torch": "2.5.1+cu121",
+      "d3rlpy": "2.6.1",
+      "gymnasium": "0.29.1",
+      "numpy": "2.2.6"
+    },
+    "torch_threads": 1,
+    "resolved_device": "cpu"
+  },
+  "completed_runs": 5,
+  "status": "complete",
+  "evaluation_protocol": "author",
+  "model_initialization": "trained_in_run",
+  "seed_semantics": "seed + run index; independent models",
+  "summary": [
+    {
+      "method": "on-policy-pretrain",
+      "n_runs": 5,
+      "cumulative_reward_mean": -59997.8,
+      "final_10_episode_mean": -199.82
+    }
+  ]
+}

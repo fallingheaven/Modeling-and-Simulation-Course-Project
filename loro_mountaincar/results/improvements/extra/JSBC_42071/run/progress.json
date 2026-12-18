@@ -1,0 +1,15 @@
+{
+  "arm": "JSBC",
+  "seed": 42071,
+  "online_seed": 52071,
+  "online_blocks": 290,
+  "target_update_interval": 200,
+  "status": "complete",
+  "completed": 290,
+  "grad_step": 60742,
+  "first_online": -180.0,
+  "checkpoint_sha256": "ac8b63043f0e34a7522f74f25d775a9d99df655de03b0504a67a648c8b1e03af",
+  "curve_sha256": "06a0cf144bae9ba4b6d910fd0959eec10adbe2b6cda0dcd79998baf7e23d01f0",
+  "score": -44659.0,
+  "model_sha256": "a53c654cdc21541a027bf5f737fd28d8c0e378f01bbe2cd1d5921f0b396e35ae"
+}

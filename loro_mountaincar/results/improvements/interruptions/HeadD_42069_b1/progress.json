@@ -1,0 +1,11 @@
+{
+  "arm": "HeadD",
+  "seed": 42069,
+  "online_seed": 52069,
+  "online_blocks": 290,
+  "target_update_interval": 200,
+  "status": "running",
+  "completed": 1,
+  "grad_step": 0,
+  "first_online": -200.0
+}

@@ -1,0 +1,10 @@
+{
+  "code": "ff854bbb1b4f990228e2444a2ae3a87649dfe743b964daa4914e0279c4d25125",
+  "kind": "keep",
+  "arm": "RBC",
+  "seed": 42074,
+  "block": 3,
+  "model": "results/improvements/archive32/RBC_42074/run/models/b3.d3",
+  "sha256": "f3f7bc1907d5d9c7ede8408c29592e093802c253d9d43f4d009e0ec4eaf05b5d",
+  "table": "ff30997363e2db190e8ffe02d789d79bd5f5e00dc696c6806cc1b5cecd0f324b"
+}

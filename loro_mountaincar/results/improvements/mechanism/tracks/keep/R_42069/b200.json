@@ -1,0 +1,10 @@
+{
+  "code": "ff854bbb1b4f990228e2444a2ae3a87649dfe743b964daa4914e0279c4d25125",
+  "kind": "keep",
+  "arm": "R",
+  "seed": 42069,
+  "block": 200,
+  "model": "results/step6_gpu251/local/32b_30_3000/r1_main/models/b200.d3",
+  "sha256": "4c55c68aa2aa8df0b60d786f9b458422cb47f7585ed82fb9126d3d25a631bffc",
+  "table": "ca9f71877c25e00e20a414ad9efc78e5a5ebcb6eaa46e50365b2652bd1842a8c"
+}

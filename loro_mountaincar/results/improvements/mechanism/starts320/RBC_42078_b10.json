@@ -1,0 +1,12 @@
+{
+  "arm": "RBC",
+  "seed": 42078,
+  "block": 10,
+  "model": "1cc137a09efb93b94fad828964815ea0b42a94f97332a9ff801f432368a69665",
+  "code": "1700e8befc59bd3f448b3f0ec6b4c065b9510ba04a02c4dc54617731eaec6b4f",
+  "reference": "e1033417e751fe4bedaf9b6d8abe7d8a8c9f96a7eee370ba0d41b52d9d27dd90",
+  "reader": "1700e8befc59bd3f448b3f0ec6b4c065b9510ba04a02c4dc54617731eaec6b4f",
+  "script": "eca17166b163067a5a76b0ce1bbca623e10ae58b25ba4655214e23d6781d4420",
+  "design": "aaf35e9cf8a29f0b5b84050ba08846ebc799b1564a1f2fc3e0a597ffe0800e9f",
+  "table": "4c609adc8a9de22b16189aa32aad96a0bbc4508c86cc9a9ec389caec3222e1d8"
+}

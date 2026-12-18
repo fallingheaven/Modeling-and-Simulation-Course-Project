@@ -1,0 +1,10 @@
+{
+  "path": "results\\device_control\\pretrain_cuda_seed42069\\model.d3",
+  "metadata_path": "results\\device_control\\pretrain_cuda_seed42069\\metadata.json",
+  "sha256": "b7a6f142d5e13f6f96e43efe6aee711a2a90159a351160343235df5724d578fd",
+  "data_sha256": "1f7cf717b310655fa697fb4194a259e49559402a95f9271d13c98c4c22e8c2f2",
+  "pretrain_seed": 42069,
+  "pretrain_episodes": 10,
+  "pretrain_steps": 3000,
+  "pretrain_device": "cuda:0"
+}

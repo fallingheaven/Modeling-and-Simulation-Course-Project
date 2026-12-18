@@ -1,0 +1,8 @@
+arm,seed,block,scheduled,first_event,rolling_event,sha256,path,updates
+R,42070,0,1,0,0,31886d68f1dd3b7b3bd7819e58f46e6a1339ed9dfef8fbb1daf8c4e2e76b4c3b,results/improvements/train/R_42070/b270/models/b0.d3,3000
+R,42070,1,1,0,0,31886d68f1dd3b7b3bd7819e58f46e6a1339ed9dfef8fbb1daf8c4e2e76b4c3b,results/improvements/train/R_42070/b270/models/b1.d3,3000
+R,42070,10,1,0,0,272e257840ffbe017d63cd9669ad924903957ecb4e6ab9b5ef65d63e84a58493,results/improvements/train/R_42070/b270/models/b10.d3,4742
+R,42070,50,1,0,0,e07085c6910039631f99dcf316b75df90ac060ed02d17d10980af9952d643569,results/improvements/train/R_42070/b270/models/b50.d3,12742
+R,42070,100,1,0,0,e3c688d62e8866661ba50e16294acd8699e4808d0e641b0e978298145d4d8665,results/improvements/train/R_42070/b270/models/b100.d3,22742
+R,42070,200,1,0,0,9c50c91b59e478c41b77dbab13a34876d124cbf23de0bb9052b186b9b2cbdaf2,results/improvements/train/R_42070/b270/models/b200.d3,42742
+R,42070,270,1,0,0,31e3fdf779b956ab02b0c2b8bf1342aadaa2dc8343b6f6ea6c4a0b1a1a298c2d,results/improvements/train/R_42070/b270/models/b270.d3,56742

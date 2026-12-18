@@ -1,0 +1,10 @@
+{
+  "status": "ok",
+  "source_model_sha256": "b7a6f142d5e13f6f96e43efe6aee711a2a90159a351160343235df5724d578fd",
+  "initial_model_parameter_max_abs_diff": 0.0,
+  "initial_model_parameter_mean_abs_diff": 0.0,
+  "initial_model_action_agreement": 1.0,
+  "curve_rows": 24,
+  "continuous_equals_resumed": true,
+  "model_optimizer_and_rng_equal": true
+}

@@ -1,0 +1,4 @@
+condition,seeds,reached_-170,reached_-150_stable,median_censored_time_to_-170,median_censored_time_to_-150,mean_learning_curve_area,learning_curve_area_sample_std,last_500_mean
+LLM pretrain,3.0,1.0,1.0,5990.0,5990.0,128895.66666666667,223220.93538540092,-175.742
+Random pretrain,3.0,2.0,2.0,1734.0,1929.0,210876.33333333334,183534.60000864507,-157.734
+On-policy pretrain,3.0,2.0,2.0,731.0,986.0,241557.0,209297.21121171204,-156.232

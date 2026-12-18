@@ -1,0 +1,5 @@
+candidate,control,cumulative_difference,area_difference,time_to_-170_difference,fixed_start_success_difference
+LLM pretrain,LORO-mix,254684.0,254684.0,-3615.0,64.0
+LLM pretrain,On-policy baseline,49004.0,49004.0,-29.0,8.0
+Random pretrain,On-policy baseline,135866.0,135866.0,-1408.0,8.0
+On-policy pretrain,On-policy baseline,-205680.0,-205680.0,3586.0,-56.0

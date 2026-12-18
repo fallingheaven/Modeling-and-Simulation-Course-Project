@@ -1,0 +1,15 @@
+arm,seed,block,scheduled,first_event,rolling_event,sha256,path,updates
+D,42072,0,1,0,0,c73db84bfacdbf5bec06878bb3d8c4dd54ac6f0b1d88d651e552723f8ca303ae,results/improvements/train/D_42072/b290/models/b0.d3,3000
+D,42072,1,1,0,0,c73db84bfacdbf5bec06878bb3d8c4dd54ac6f0b1d88d651e552723f8ca303ae,results/improvements/train/D_42072/b290/models/b1.d3,3000
+D,42072,2,0,0,0,ef43d69bc44c066d8f46a284a46037c250eeaac1d2b714e4f083add1de0b1ae0,results/improvements/train/D_42072/b290/models/b2.d3,3142
+D,42072,3,0,0,0,84fd7e2fc5066dfb6a9a3a03f7fca8efb6756c38552d2b8a5211e7a86024fbad,results/improvements/train/D_42072/b290/models/b3.d3,3342
+D,42072,5,0,0,0,82c3a7652c6752afe9cfb297615fc76907d6dfd9035abeee3cb735fb301649a6,results/improvements/train/D_42072/b290/models/b5.d3,3742
+D,42072,10,1,0,0,0a7cf380fa6444a9727f77e234559c668dd75fc01988f58da02948c1cde4a8e4,results/improvements/train/D_42072/b290/models/b10.d3,4742
+D,42072,20,0,0,0,783db8d6e20d932597a2bbf1cee29dc0cbcee60635525ae41b639504fa50d71c,results/improvements/train/D_42072/b290/models/b20.d3,6742
+D,42072,50,1,0,0,fca75a9247b6233e7743d2620bb1f6561a82198b99b27dedefeb3a89e2daa77b,results/improvements/train/D_42072/b290/models/b50.d3,12742
+D,42072,100,1,0,0,d0383604d1505f18e190355e59a017a9128a25af4986b676264af1ef2be3427d,results/improvements/train/D_42072/b290/models/b100.d3,22742
+D,42072,150,0,0,0,c60b466ee63ba3773c238323759cdb54ac46ff497bf0de0383f816d6f72745ba,results/improvements/train/D_42072/b290/models/b150.d3,32742
+D,42072,200,1,0,0,641d8d4fa4804b7b550dbc7ee1b61d421414e03b98218959c877054ca0866f54,results/improvements/train/D_42072/b290/models/b200.d3,42742
+D,42072,244,0,1,0,eefb94099c86d7db50e69d01e776f7d43ae475b1f5b5066811b0ac4d4d0c3b4b,results/improvements/train/D_42072/b290/models/b244.d3,51542
+D,42072,250,0,0,0,129cd23ea0fa52899861862bcdfd3d4ac6e7708eeb701a6e3cd069ebca8c39f2,results/improvements/train/D_42072/b290/models/b250.d3,52742
+D,42072,290,1,0,0,2e56495a4b35c35707ffe83774e3dbf8c86211c4fe7706c7cdd735a6c298bab4,results/improvements/train/D_42072/b290/models/b290.d3,60742

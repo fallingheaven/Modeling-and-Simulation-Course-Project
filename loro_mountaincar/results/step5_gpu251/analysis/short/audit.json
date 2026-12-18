@@ -1,0 +1,11 @@
+{
+  "extra": true,
+  "windows": 190,
+  "matched": 15,
+  "main": 175,
+  "tests": 12160,
+  "raw_episodes": 260,
+  "round_pairs": 150,
+  "script_sha256": "7bff679db49714b87b875dff6dd93d4c663aa94aa2dadc890375e8f38f4c7c2e",
+  "source_sha256": "88842930850f68f77a0b5230b42a73827d99b17a0aa0c1305a38353f26d0dde1"
+}

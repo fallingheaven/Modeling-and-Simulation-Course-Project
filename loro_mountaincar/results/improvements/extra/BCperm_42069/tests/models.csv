@@ -1,0 +1,8 @@
+arm,seed,block,scheduled,first_event,rolling_event,sha256,path,updates
+BCperm,42069,0,1,0,0,0e76c30d99726860e86a878919f82003248ae550d5a90c65e82ddc43581de518,results/improvements/extra/BCperm_42069/run/models/b0.d3,3000
+BCperm,42069,1,1,0,0,0e76c30d99726860e86a878919f82003248ae550d5a90c65e82ddc43581de518,results/improvements/extra/BCperm_42069/run/models/b1.d3,3000
+BCperm,42069,10,1,0,0,9f0cb0fcaeae1114006d6812ba164f256eefc58f983b95fde2041d28b4f9342b,results/improvements/extra/BCperm_42069/run/models/b10.d3,4742
+BCperm,42069,50,1,0,0,a939fc40bc4d75f7da6b278ff91fdb373169eebd6e0fb29785dc9e4db24fa643,results/improvements/extra/BCperm_42069/run/models/b50.d3,12742
+BCperm,42069,100,1,0,0,163f58238446a7bc7b3d8a6d888c33740197763a2f26aee9a2fcb22b3b6d4e61,results/improvements/extra/BCperm_42069/run/models/b100.d3,22742
+BCperm,42069,200,1,0,0,02ce02b90b66def5f7e1c7087642cb1c664e5c99c39eca55e99615b0534a382e,results/improvements/extra/BCperm_42069/run/models/b200.d3,42742
+BCperm,42069,290,1,0,0,a6da08fef6ee415dda59827a81d318591c6b16b1ebbd396836293acf57214642,results/improvements/extra/BCperm_42069/run/models/b290.d3,60742

@@ -1,0 +1,94 @@
+{
+  "commit": "5b1e313d10b9a0cea6c4e41c1cfbd67db5248b80",
+  "source": "https://github.com/Bring-AI/jev-rl/tree/5b1e313d10b9a0cea6c4e41c1cfbd67db5248b80",
+  "file": "experiments/jevrl-v1/judgments/mountaincar.json",
+  "sha256": "fb7f04fe22b83aa47c7bff34cdebc9be979ad98a84dbc7b1185a42362251fac1",
+  "rubric_sha256": "f7fba6c8eec3891fe654ff8ea890a7967f68724d417fcf3b3046c53ba5afddee",
+  "source_code": "54e79870c126df49288584ab304ec480d8a828a8e0ca0b9c99433ab73d74e67e",
+  "rules_exact": 50,
+  "n_preview": 11103,
+  "native_actions": 3701,
+  "groups": [
+    {
+      "batch": 0,
+      "sha256": "e50b7885df541f95f5ece26f130d1cb8d01cf9bf40bd0e4d33fa2667fa69ec17",
+      "lengths": [
+        157,
+        154,
+        158,
+        190,
+        90,
+        95,
+        97,
+        176,
+        164,
+        91
+      ],
+      "n": 1372,
+      "solved": 10,
+      "ties": 174,
+      "actions": [
+        629,
+        6,
+        737
+      ]
+    },
+    {
+      "batch": 1,
+      "sha256": "a098ddcad76e996c153cce460e68feb93f1f5bf719caa07af25910918c464194",
+      "lengths": [
+        158,
+        96,
+        94,
+        92,
+        92,
+        161,
+        158,
+        122,
+        102,
+        97
+      ],
+      "n": 1172,
+      "solved": 10,
+      "ties": 192,
+      "actions": [
+        521,
+        0,
+        651
+      ]
+    },
+    {
+      "batch": 2,
+      "sha256": "64be880a5421f708dd7b0b7ade886d5d3f94b353bc1079a2b702549100a208ee",
+      "lengths": [
+        123,
+        86,
+        90,
+        90,
+        155,
+        91,
+        153,
+        115,
+        98,
+        156
+      ],
+      "n": 1157,
+      "solved": 10,
+      "ties": 150,
+      "actions": [
+        521,
+        10,
+        626
+      ]
+    }
+  ],
+  "offline_scores": {
+    "-0.06": 18,
+    "-0.03": 819,
+    "-0.01": 31,
+    "0.02": 1096,
+    "0.05": 36,
+    "1.0": 0
+  },
+  "decisions": "fd761f5c61298515039868f50a8376c9b675668aa24d5ef7d0b809cf9f5213e8"
+}

@@ -1,0 +1,9 @@
+{
+  "status": "complete",
+  "method": "loro-mix",
+  "seed": 42073,
+  "completed_blocks": 5990,
+  "target_blocks": 5990,
+  "total_blocks": 5990,
+  "resolved_device": "cuda:0"
+}

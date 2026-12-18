@@ -1,0 +1,8 @@
+arm,seed,block,scheduled,first_event,rolling_event,path,sha256,updates
+HeadRD,42069,0,1,0,0,results/improvements/archive32/HeadRD_42069/run/models/b0.d3,349eca8baae9c43ad8525b5accc0134a52e644d3ada3f18d3614b0fcf0b4429c,0
+HeadRD,42069,1,1,0,0,results/improvements/archive32/HeadRD_42069/run/models/b1.d3,349eca8baae9c43ad8525b5accc0134a52e644d3ada3f18d3614b0fcf0b4429c,0
+HeadRD,42069,10,1,0,0,results/improvements/archive32/HeadRD_42069/run/models/b10.d3,10605db19e368c0efbb7e43edfdab0a13e19ab1762c3386a1d950816ee69ac93,1742
+HeadRD,42069,50,1,0,0,results/improvements/archive32/HeadRD_42069/run/models/b50.d3,e5e6a0726fb1595c2d21715cf8da6f459824defc4a2739922c533b3a85696c7c,9742
+HeadRD,42069,100,1,0,0,results/improvements/archive32/HeadRD_42069/run/models/b100.d3,a49a8a68c1741672b70526f3c9689b7a7973c021623b0e9a151b8abd3e83ecf3,19742
+HeadRD,42069,200,1,0,0,results/improvements/archive32/HeadRD_42069/run/models/b200.d3,ea9030656af1c98f9b88551925072fb385262d21b4e4ad32f596a84a697ef64c,39742
+HeadRD,42069,270,1,0,0,results/improvements/archive32/HeadRD_42069/run/models/b270.d3,8d99b546cff37c3632cdb4149d578bbb365a0b0f5f88a18eb6012b40d45754c9,53742

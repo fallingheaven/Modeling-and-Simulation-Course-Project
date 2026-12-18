@@ -1,0 +1,16 @@
+{
+  "arm": "llm",
+  "seed": 42069,
+  "segment": 2,
+  "mode": "reset",
+  "blocks": 290,
+  "completed": 290,
+  "status": "complete",
+  "grad_step": 60742,
+  "first_online": -200.0,
+  "last100": -200.0,
+  "paper_300": -60000.0,
+  "model_sha256": "8c6e459c226dbaeeba58d2814af7654b0b5b03a9081d69a16b29e21f5bb0a0bc",
+  "checkpoint_sha256": "6534fb523cfccfc91fb485e5c185707a6f07c0b93cee2a056937f74a3c8dd764",
+  "curve_sha256": "97f25cb239cae4e13fac1dca063690084aa893752871b8ffacfdee020ac1add0"
+}

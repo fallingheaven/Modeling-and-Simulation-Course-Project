@@ -1,0 +1,10 @@
+{
+  "path": "results\\device_control_cpu_seeds\\pretrain_cpu_seed42071\\model.d3",
+  "metadata_path": "results\\device_control_cpu_seeds\\pretrain_cpu_seed42071\\metadata.json",
+  "sha256": "974dccf9be66d51dca975da3a451a2fde64bf4d13c178aaf252573af8385eb2d",
+  "data_sha256": "1f7cf717b310655fa697fb4194a259e49559402a95f9271d13c98c4c22e8c2f2",
+  "pretrain_seed": 42071,
+  "pretrain_episodes": 10,
+  "pretrain_steps": 3000,
+  "pretrain_device": "cpu"
+}

@@ -1,0 +1,10 @@
+{
+  "code": "ff854bbb1b4f990228e2444a2ae3a87649dfe743b964daa4914e0279c4d25125",
+  "kind": "reset",
+  "arm": "M7BC",
+  "seed": 42070,
+  "block": 270,
+  "model": "results/improvements/mechanism/reset/M7BC_42070/models/b270.d3",
+  "sha256": "dd9060181c3bdfb3312f21e40c443c9826a6e2dca4532079e0bcd967e97b42b3",
+  "table": "55ff48ce6b24ac559d0635d43f0d7addc110bd753d807c2982cfac5e0d096ded"
+}

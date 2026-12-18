@@ -1,0 +1,8 @@
+arm,seed,block,scheduled,first_event,rolling_event,sha256,path,updates
+JSeq,42070,0,1,0,0,23a7e265d784f5264113a6fd3c693b0876d373869360bf948b1c8befcc9dc853,results/improvements/extra/JSeq_42070/run/models/b0.d3,3000
+JSeq,42070,1,1,0,0,23a7e265d784f5264113a6fd3c693b0876d373869360bf948b1c8befcc9dc853,results/improvements/extra/JSeq_42070/run/models/b1.d3,3000
+JSeq,42070,10,1,0,0,f536d981d951d9403a770e4e70e651434ba4293f7a66cb49ab6215dff2ff2365,results/improvements/extra/JSeq_42070/run/models/b10.d3,4742
+JSeq,42070,50,1,0,0,1616a270f3ec6be493d66ccc04d05e101c5ec26ec1f6727a8cc4807775fe9540,results/improvements/extra/JSeq_42070/run/models/b50.d3,12742
+JSeq,42070,100,1,0,0,ef29567277a8d488e0176c16572191e843a19316dbde59e2b24e00c9f9d24f8a,results/improvements/extra/JSeq_42070/run/models/b100.d3,22742
+JSeq,42070,200,1,0,0,b988be18e5c4eba591214da3ec424d061de893eb9e7bbc290047a28cd2edef3f,results/improvements/extra/JSeq_42070/run/models/b200.d3,42742
+JSeq,42070,290,1,0,0,5a4e20188da0c702c746b17fbdb8e9747a492a98ab044f42d8179e2a7920f992,results/improvements/extra/JSeq_42070/run/models/b290.d3,60742

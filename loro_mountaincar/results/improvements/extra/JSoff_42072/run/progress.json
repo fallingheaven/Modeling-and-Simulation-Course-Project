@@ -1,0 +1,15 @@
+{
+  "arm": "JSoff",
+  "seed": 42072,
+  "online_seed": 52072,
+  "online_blocks": 290,
+  "target_update_interval": 200,
+  "status": "complete",
+  "completed": 290,
+  "grad_step": 60742,
+  "first_online": -165.0,
+  "checkpoint_sha256": "fb2483fa86f37a52d1c038e43d8eeee0b78fd168b39972d7dd5ead51dd9bd6f7",
+  "curve_sha256": "1fcddee2f081bc1179f61a38609e959532226a07bd46efdc61fc3a4d1910bc48",
+  "score": -57307.0,
+  "model_sha256": "7765007996b36e9cedc158551bda5a30678256c524e14c9c73f66b7d24f164f4"
+}

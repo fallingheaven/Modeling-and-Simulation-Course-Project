@@ -1,0 +1,74 @@
+{
+  "size": "32b",
+  "episodes": 30,
+  "seed": 42069,
+  "models": {
+    "1000": {
+      "path": "results/step6_gpu251/pretraining/32b_30/model_1000.d3",
+      "sha256": "b036554d7a0b1df39c10491e65f27091700527095c709a6737cf26c00d8221b7"
+    },
+    "3000": {
+      "path": "results/step6_gpu251/pretraining/32b_30/model_3000.d3",
+      "sha256": "5b211e60d54bf87b8630fbe0985516ff2f4cab0c007db6e851a6a280272734ac"
+    }
+  },
+  "reused": false,
+  "fingerprint": {
+    "files": {
+      "train.py": "6e1a4f80dcd305b3bb42568d6c05a902e059222327cc529ec5845fe3ae271e41",
+      "experiment_state.py": "aae0425be901841ef4b9b37fa0228cd052443e8f5a355eea0285e665402cec2e",
+      "dataset_utils.py": "2b3768da4ce516ba9f071b1c12d706f311113fa9cb00fa1c36df35b90b44f132",
+      "mountaincar_core.py": "8752838226081ad793f470971e49bd3e9dbcdb9812304d7868c7ef863b35dd6a"
+    },
+    "versions": {
+      "torch": "2.5.1+cu121",
+      "d3rlpy": "2.6.1",
+      "gymnasium": "0.29.1",
+      "numpy": "2.2.6"
+    },
+    "torch_threads": 16,
+    "runner": "3ac59a8932c2f49574a49609aa892eca98098caa123a75e90bdd522632682eaf",
+    "resolved_device": "cuda:0",
+    "transition_format": "author_shift",
+    "transition_corpus_sha256": "15ddf38d36eb6264634a36a02051d8452c67e6673d8c8fdf45586ac9fdc4e903",
+    "data_source": "a7e06c42f8b7304c383bd3041519ea653d886809ade29e743c57d3b90635f82d"
+  },
+  "transitions": 3000,
+  "returns": [
+    -100.0,
+    -100.0,
+    -100.0,
+    -100.0,
+    -100.0,
+    -100.0,
+    -100.0,
+    -100.0,
+    -100.0,
+    -100.0,
+    -100.0,
+    -100.0,
+    -100.0,
+    -100.0,
+    -100.0,
+    -100.0,
+    -100.0,
+    -100.0,
+    -100.0,
+    -100.0,
+    -100.0,
+    -100.0,
+    -100.0,
+    -100.0,
+    -100.0,
+    -100.0,
+    -100.0,
+    -100.0,
+    -100.0,
+    -100.0
+  ],
+  "interval": 200,
+  "batch": 256,
+  "gamma": 0.99,
+  "lr": 5e-05,
+  "pretrain_seed_reset_after_data_construction": true
+}

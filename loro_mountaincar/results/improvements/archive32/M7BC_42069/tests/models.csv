@@ -1,0 +1,9 @@
+arm,seed,block,scheduled,first_event,rolling_event,path,sha256,updates
+M7BC,42069,0,1,0,0,results/improvements/archive32/M7BC_42069/run/models/b0.d3,a8f2da571a6e98f58e0a075bda1fada6ccc0bfa81d33b05ce4573f384501da20,3000
+M7BC,42069,1,1,0,0,results/improvements/archive32/M7BC_42069/run/models/b1.d3,a8f2da571a6e98f58e0a075bda1fada6ccc0bfa81d33b05ce4573f384501da20,3000
+M7BC,42069,10,1,0,0,results/improvements/archive32/M7BC_42069/run/models/b10.d3,5e6f49db6994d6780eeced39ca7e8c794d6c775e5772646d2c3f34a99212179f,4742
+M7BC,42069,50,1,0,0,results/improvements/archive32/M7BC_42069/run/models/b50.d3,0d7d08280ba0eb2d26e7dc888b80f3c83d45de33df58ec91b43075d8a4d763b6,12742
+M7BC,42069,89,0,1,0,results/improvements/archive32/M7BC_42069/run/models/b89.d3,47f6cc18bd1a66c5a9f54e5fd0caff851820259f3457240b55fed85f793f1e39,20542
+M7BC,42069,100,1,0,0,results/improvements/archive32/M7BC_42069/run/models/b100.d3,4bcc78c9c9403462433c193dc8221f216065188f7448043a58e01876255bdffc,22742
+M7BC,42069,200,1,0,0,results/improvements/archive32/M7BC_42069/run/models/b200.d3,c51d2bffc31144ad2a5d035a7862539afbf1437d8a8a16a6653b7b02097d3853,42742
+M7BC,42069,270,1,0,0,results/improvements/archive32/M7BC_42069/run/models/b270.d3,b668fcc9f9d8bc46cdff6f4377c2cb9ea637b072fe10c295ab303b3319edca46,56742

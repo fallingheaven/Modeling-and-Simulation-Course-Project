@@ -1,0 +1,10 @@
+{
+  "code": "ff854bbb1b4f990228e2444a2ae3a87649dfe743b964daa4914e0279c4d25125",
+  "kind": "keep",
+  "arm": "R",
+  "seed": 42072,
+  "block": 270,
+  "model": "results/improvements/train/R_42072/b270/models/b270.d3",
+  "sha256": "10bd7ac00e7b52f1547c9aa4625c3bbfb9bb5ac5e826b7b6a0e7831613a6db2f",
+  "table": "b79cf0916c52c5465abae8b071fd03b53d3591a30634efe4371200f66e624838"
+}

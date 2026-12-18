@@ -1,0 +1,3 @@
+arm,training,unique_full_train,unique_text_train,held,unique_text_held,same_raw,same_text,new_text,new_left,new_coast,new_right,always_right
+A,2000,2000,1791,4000,3167,0,636,3364,117,142,3105,0.9230083234244947
+B,2000,2000,1931,4000,3654,0,367,3633,204,136,3293,0.9064134324249932

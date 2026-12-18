@@ -1,0 +1,9 @@
+{
+  "status": "complete",
+  "completed_blocks": 29950,
+  "target_blocks": 29950,
+  "completed_rounds": 5,
+  "training_steps": 5990000,
+  "floor_window": 1000,
+  "last_100_mean": -127.15
+}

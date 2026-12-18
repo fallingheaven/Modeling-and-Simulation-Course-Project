@@ -1,0 +1,7 @@
+candidate,control,return_delta,area_delta,time_to_170_delta,same_target_interval
+LLM,Random,254684.0,254684.0,,True
+LLM,On-policy pretrain,46335.0,46335.0,-686.0,True
+LLM,Online,49004.0,49004.0,-29.0,False
+LLM,LORO-mix,254684.0,254684.0,,False
+Random,Online,-205680.0,-205680.0,,False
+On-policy pretrain,Online,2669.0,2669.0,657.0,False

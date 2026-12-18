@@ -1,0 +1,6 @@
+source,source_index,source_run,global_run,seed,method,cumulative_return,final_10_mean,pretrained_model_sha256
+author_protocol_3000_cpu,0,0,0,42069,loro,-60000.0,-200.0,
+author_protocol_3000_cpu,0,1,1,42069,loro,-60000.0,-200.0,
+author_protocol_3000_cpu,0,2,2,42069,loro,-60000.0,-200.0,
+author_protocol_3000_cpu,0,3,3,42069,loro,-60000.0,-200.0,
+author_protocol_3000_cpu,0,4,4,42069,loro,-59947.0,-200.0,

@@ -1,0 +1,26 @@
+{
+  "arm": "B",
+  "group": 0,
+  "protocol": "332e2e6db22ee0c12cd58c497bda99006c09f3f18b1a3e0971d2eb52330effe2",
+  "lengths": [
+    200,
+    200,
+    200,
+    200,
+    200,
+    200,
+    200,
+    200,
+    200,
+    200
+  ],
+  "successes": 0,
+  "actions": [
+    120,
+    70,
+    1810
+  ],
+  "data_sha256": "2eb915416cf5827f839aa95c7c0fc9477974be113f49bda4795e529104b8a596",
+  "steps_sha256": "5b67fd350324974549ca8da9613bd117a61d12e3baff3fafa7cb34645b2d4685",
+  "calls_sha256": "c1e6218acea061fa751e1ce80a16d70f2b4977b7734b02c54caf033a50bfec1d"
+}

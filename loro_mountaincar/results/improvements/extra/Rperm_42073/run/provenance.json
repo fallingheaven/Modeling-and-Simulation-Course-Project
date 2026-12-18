@@ -1,0 +1,81 @@
+{
+  "config": {
+    "arm": "Rperm",
+    "seed": 42073,
+    "online_seed": 52073,
+    "online_blocks": 270,
+    "target_update_interval": 200
+  },
+  "fingerprint": {
+    "files": {
+      "train.py": "6e1a4f80dcd305b3bb42568d6c05a902e059222327cc529ec5845fe3ae271e41",
+      "experiment_state.py": "aae0425be901841ef4b9b37fa0228cd052443e8f5a355eea0285e665402cec2e",
+      "dataset_utils.py": "2b3768da4ce516ba9f071b1c12d706f311113fa9cb00fa1c36df35b90b44f132",
+      "mountaincar_core.py": "8752838226081ad793f470971e49bd3e9dbcdb9812304d7868c7ef863b35dd6a"
+    },
+    "versions": {
+      "torch": "2.5.1+cu121",
+      "d3rlpy": "2.6.1",
+      "gymnasium": "0.29.1",
+      "numpy": "2.2.6"
+    },
+    "torch_threads": 16,
+    "runner": "1c353a6135512fd8347d574dc4d60342db94fb73718d59e1b376883828a080ba",
+    "dependencies": {
+      "train_improvements.py": "1214e4f4f841c8c427d001d89f6c7e8abd32f1064ee780b1d451c44830e55f4e",
+      "improvement_data.py": "404b211ccaee5a667b102a954a40c6e056898097a772bcc1825a6657c1642501",
+      "mountaincar_jev_score.py": "54e79870c126df49288584ab304ec480d8a828a8e0ca0b9c99433ab73d74e67e",
+      "prompt_pair.py": "bb8a3a7afbed40e01cdbe7dbf00d2a202fa1ba2fe0f6a88a8ab3f6d31b4c988e",
+      "run_step5_boundary.py": "28a3def6f337b5d709a4c826ddbf8adc273f519e4ba9a1ba1935e9ea08e46eb9",
+      "run_step5_short.py": "62237efbc175ac3496e0ea6322a46763f8ec8c59b023912ee5b3db7472764a3b",
+      "run_step5_controls.py": "0a90b47c165ef1de8cdf3e64fd732f7097ceab30c8b1ca770ac740e98264e0ac"
+    },
+    "arm": "Rperm",
+    "seed": 42073,
+    "corpus": "15ddf38d36eb6264634a36a02051d8452c67e6673d8c8fdf45586ac9fdc4e903",
+    "objective": "perm_margin",
+    "fmt": "author_shift",
+    "transitions": 3000,
+    "cache": null,
+    "initial_sha256": "6f67a0cbecbc5f3afacbf8f4717968027f4f15ad5094dd64b358268c3ad17a1d"
+  },
+  "start_step": 3000,
+  "start_rng": "af24b3a88cbe20d8b17e4e07d61327c614d90d5e582dfc0f514b868ef4267063",
+  "ready_rng": "0687badcaa1de5d9c048d788a94eb39c0834331307b8d151cdc88f5516ec2349",
+  "initial_returns": [
+    -100.0,
+    -100.0,
+    -100.0,
+    -100.0,
+    -100.0,
+    -100.0,
+    -100.0,
+    -100.0,
+    -100.0,
+    -100.0,
+    -100.0,
+    -100.0,
+    -100.0,
+    -100.0,
+    -100.0,
+    -100.0,
+    -100.0,
+    -100.0,
+    -100.0,
+    -100.0,
+    -100.0,
+    -100.0,
+    -100.0,
+    -100.0,
+    -100.0,
+    -100.0,
+    -100.0,
+    -100.0,
+    -100.0,
+    -100.0
+  ],
+  "start_model_sha256": "6f67a0cbecbc5f3afacbf8f4717968027f4f15ad5094dd64b358268c3ad17a1d",
+  "buffer_count": 0,
+  "head_sha256": "f7dfb177875fdfd65d4776ada98fc48906f03be71fbf34ea09427622811c5285",
+  "encoder_sha256": "a4358bfad6e9b3de16ed70060ab8f62ba411c899f7f15f32e1a84436cad286a5"
+}

@@ -1,0 +1,10 @@
+arm,seed,block,scheduled,first_event,rolling_event,sha256,path,updates
+BC,42077,0,1,0,0,58332a34ce40f5a3fcd1b15ee1aa92d70c4493b6fe4551d969290be6f978c17d,results/improvements/extra/BC_42077/run/models/b0.d3,3000
+BC,42077,1,1,0,0,58332a34ce40f5a3fcd1b15ee1aa92d70c4493b6fe4551d969290be6f978c17d,results/improvements/extra/BC_42077/run/models/b1.d3,3000
+BC,42077,10,1,0,0,de9dad3bea29b9f346460520fbd68aca0e523a8009eb13f0bb9899dacdb09733,results/improvements/extra/BC_42077/run/models/b10.d3,4742
+BC,42077,50,1,0,0,0f4ad16469604f9f7a6421b4c9bd0816942dd9382377d4a5a140dd1cd81bed31,results/improvements/extra/BC_42077/run/models/b50.d3,12742
+BC,42077,76,0,1,0,c7cfe928f47999f1cfb9d1793e9ea0bf596eaf4eeddecf123b625537988392a7,results/improvements/extra/BC_42077/run/models/b76.d3,17942
+BC,42077,100,1,0,0,81c4611bec19b0367efcfce772ddd231ba781ec9df6717cd4de272bb89cb7cbb,results/improvements/extra/BC_42077/run/models/b100.d3,22742
+BC,42077,200,1,0,0,b0c211f0faa5f7c059657adb1cabc2318b1b68483306034545e441a9671d5ae9,results/improvements/extra/BC_42077/run/models/b200.d3,42742
+BC,42077,263,0,0,1,aa426fbb9dd1072dcc58e029a7cdcbb5ca49be3d70913fa2609e74c99b6cb745,results/improvements/extra/BC_42077/run/models/b263.d3,55342
+BC,42077,290,1,0,0,74e5ed69be73a6ad859c175622e7da5fffaade3b44bb04598deab03619aaa5fe,results/improvements/extra/BC_42077/run/models/b290.d3,60742

@@ -1,0 +1,10 @@
+{
+  "code": "ff854bbb1b4f990228e2444a2ae3a87649dfe743b964daa4914e0279c4d25125",
+  "kind": "keep",
+  "arm": "RD",
+  "seed": 42078,
+  "block": 5,
+  "model": "results/improvements/archive32/RD_42078/run/models/b5.d3",
+  "sha256": "33490b2f7afa6a6bad5ff19ab2d197d9f53e27dbc294746126f0f2897052b91a",
+  "table": "379e8aadf416042ad0edd2cb415793f7077d6d50f2aa5c274c5d03c55e638d86"
+}

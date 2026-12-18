@@ -1,0 +1,9 @@
+{
+  "script": "b90d759cfa2852cae4069e9ee062a2560141c0f67f51d92f4d493e8ce00aa5bf",
+  "protocol": "332e2e6db22ee0c12cd58c497bda99006c09f3f18b1a3e0971d2eb52330effe2",
+  "selection": "3a48d6304f625f431435ac381cf703ac3f4f63c5b56051e04a9892d922b4b14d",
+  "first": "2e8da1740ef6c08b0ebfe6d5c2de70674dd0c63748c526838d8d46d0d4f2b030",
+  "streams": 5,
+  "batches": 20,
+  "initial_batch": 20
+}

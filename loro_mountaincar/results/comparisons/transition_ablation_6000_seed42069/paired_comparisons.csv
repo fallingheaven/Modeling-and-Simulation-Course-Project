@@ -1,0 +1,5 @@
+comparison,candidate,control,cumulative_return_difference,learning_area_difference,time_to_-170_difference,fixed_start_success_difference
+LLM standard effect,LLM-standard,LLM-author-shift,201570.0,201570.0,-3010,0
+Random standard effect,Random-standard,Random-author-shift,-341546.0,-341546.0,4994,-64
+LLM-random under standard,LLM-standard,Random-standard,382762.0,382762.0,-5536,64
+LLM-random under author-shift,LLM-author-shift,Random-author-shift,-160354.0,-160354.0,2468,0

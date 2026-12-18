@@ -1,0 +1,31 @@
+{
+  "episodes_held_out": 20,
+  "blocks": 290,
+  "runs": 10,
+  "snapshots": 70,
+  "test_episodes": 3840,
+  "counts": {
+    "A": 2000,
+    "B": 2000
+  },
+  "matched": false,
+  "files": {
+    "actions.csv": "f8f766eb6f5aee5160b04ad93b03bb1ee78c818659693e972cb8fefb483544e6",
+    "by_seed.csv": "b48bc63ff923625ebcd0df479a2b4cd0929cce08f2b5b25a576e562bf892e8f9",
+    "features.csv": "24114bba32b71415c2222b42e5c71e499e56185703233f679da2ab3d85637616",
+    "fixed.csv": "fe95200ec7fc47d8745d50be0d8cb5b9bd9c3b32b3dd964a1278fa50fb8a521b",
+    "fixed_by_model.csv": "287973254ba7b889e33f3fe31521f4c5b5fb5054fdc58a0b7fbf2fa5a3d63001",
+    "models.csv": "ecca74a14385fe44dca5ceffda42b4975fcef04af47eb001130b119b11070d81",
+    "online.csv": "a1dc336e7207bb985e8c58e9900830bb01e606b7be01ed5be84326306712dffb",
+    "paired.csv": "18e0f0ab9e8c65bdfd5d078a87a5bb1632725b92823846f5c43dfd90a2a6149f",
+    "teacher_controls.csv": "f78d06dd143404cb7a67695c42f17921be8ca41bce9067e8e4365e489ed3b68a"
+  },
+  "sources": {
+    "analyze_prompt_runs.py": "c6ef41e260d8c9ffa322a9bfff9a4bcb57b781e247a3ba5efd75d3544d49b835",
+    "analyze_prompt_data.py": "e6e67885ad36af208b24bc730b95ede2f0da11b984dbd17e5386d41cfcbafe29",
+    "train_prompt_pair.py": "9128f4441e0b19be8f7e1096b09e44e298bcfc890a857cbee6e43fd5c25ac4ac",
+    "step5_probes.py": "515f5c57fadf95eeab25d88838d1e1a928a3fe977e593fa18e9b187568a64763",
+    "compare_pretrain_repeats.py": "3e8ac4057b1438f7f51426fb283a82f9b101c0801c7e3a32cb13a283e679398f",
+    "prompt_pair.py": "bb8a3a7afbed40e01cdbe7dbf00d2a202fa1ba2fe0f6a88a8ab3f6d31b4c988e"
+  }
+}

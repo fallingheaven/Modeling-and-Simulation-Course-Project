@@ -1,0 +1,42 @@
+{
+  "config": {
+    "arm": "mix_right",
+    "seed": 42069,
+    "blocks": 1000,
+    "target_update_interval": 200,
+    "transition_format": "author_shift",
+    "pretrain_steps": 0,
+    "permutation_seed": null
+  },
+  "fingerprint": {
+    "files": {
+      "train.py": "6e1a4f80dcd305b3bb42568d6c05a902e059222327cc529ec5845fe3ae271e41",
+      "experiment_state.py": "aae0425be901841ef4b9b37fa0228cd052443e8f5a355eea0285e665402cec2e",
+      "dataset_utils.py": "2b3768da4ce516ba9f071b1c12d706f311113fa9cb00fa1c36df35b90b44f132",
+      "mountaincar_core.py": "8752838226081ad793f470971e49bd3e9dbcdb9812304d7868c7ef863b35dd6a",
+      "dataset": "1f7cf717b310655fa697fb4194a259e49559402a95f9271d13c98c4c22e8c2f2"
+    },
+    "versions": {
+      "torch": "2.5.1+cu121",
+      "d3rlpy": "2.6.1",
+      "gymnasium": "0.29.1",
+      "numpy": "2.2.6"
+    },
+    "torch_threads": 16,
+    "runner": "7bcc67a26d11fe0962ace18a2f37f7ca9ad6c8ef5bbb56e9d0b0f38a76ddf478",
+    "resolved_device": "cuda:0",
+    "boundary_lib": "28a3def6f337b5d709a4c826ddbf8adc273f519e4ba9a1ba1935e9ea08e46eb9",
+    "short_lib": "62237efbc175ac3496e0ea6322a46763f8ec8c59b023912ee5b3db7472764a3b",
+    "mix_lib": "0a90b47c165ef1de8cdf3e64fd732f7097ceab30c8b1ca770ac740e98264e0ac",
+    "corpus_sha256": "723dfecb8b39aa1d6d541f1d02ceabaff3499bfb276d0a9fb099538d8ade35e8",
+    "replay_sha256": "c5196334a4fbcaeae8eeea3eaaf5f5dda447b801b84c16cf3a6f3b960551eb75",
+    "reference": "225e4777f21dfffce2270a5fc75c76a555fae4d904f691e70aebcebd6fd901ca",
+    "dataset_sha256": "1f7cf717b310655fa697fb4194a259e49559402a95f9271d13c98c4c22e8c2f2"
+  },
+  "start_step": 0,
+  "initial_model_sha256": "120a726d556626be7f7786225d770dbc16d151df2f2e549e26d78d63a5395e06",
+  "initial_rng_sha256": "b105de3e06aa018acf9ced188c3a067387d5c4952fda88954e7bca9989233ea7",
+  "buffer_count": 2000,
+  "reference_model_sha256": "120a726d556626be7f7786225d770dbc16d151df2f2e549e26d78d63a5395e06",
+  "optimizer_empty": true
+}

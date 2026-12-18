@@ -1,0 +1,4 @@
+group,cumulative_reward_mean,cumulative_reward_std,final_10_mean,points_above_minus200
+LORO shared,-59989.4,23.702320561498176,-200.0,2
+LORO independent,-59385.4,1334.4024130673629,-189.62,56
+DDQN independent,-59996.4,8.04984471899965,-200.0,3

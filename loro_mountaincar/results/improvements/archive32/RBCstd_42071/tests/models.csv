@@ -1,0 +1,9 @@
+arm,seed,block,scheduled,first_event,rolling_event,path,sha256,updates
+RBCstd,42071,0,1,0,0,results/improvements/archive32/RBCstd_42071/run/models/b0.d3,b8e88bf0f8f2fc937ef6893de946015c84dd79280544493a6e48ca392a941521,3000
+RBCstd,42071,1,1,0,0,results/improvements/archive32/RBCstd_42071/run/models/b1.d3,b8e88bf0f8f2fc937ef6893de946015c84dd79280544493a6e48ca392a941521,3000
+RBCstd,42071,5,0,1,0,results/improvements/archive32/RBCstd_42071/run/models/b5.d3,c6fad65d4bcad828321e435e0984a2f18c3ede488721b79c86e4213ea906307a,3742
+RBCstd,42071,10,1,0,1,results/improvements/archive32/RBCstd_42071/run/models/b10.d3,7c9cd38830f8fb5b2fcb44dca33586de50597d4e0b94c3a4888c460a05533380,4742
+RBCstd,42071,50,1,0,0,results/improvements/archive32/RBCstd_42071/run/models/b50.d3,071cee1ae216097ec849a10afe7cc23003f02808dfc859e970c3843506aadd23,12742
+RBCstd,42071,100,1,0,0,results/improvements/archive32/RBCstd_42071/run/models/b100.d3,1c1e7e748ce0bc962bff1db252e6e471f35316b3db260ba0f963be04df7fa2c2,22742
+RBCstd,42071,200,1,0,0,results/improvements/archive32/RBCstd_42071/run/models/b200.d3,38d4fc9f82d15115b186208f4d0d047aea2c2391557ac2d7d02adc84b6eafbc2,42742
+RBCstd,42071,270,1,0,0,results/improvements/archive32/RBCstd_42071/run/models/b270.d3,f325fb6aa3c2830d30060a169399a2d1a689f7863591e6aad38087e9f7bf3037,56742

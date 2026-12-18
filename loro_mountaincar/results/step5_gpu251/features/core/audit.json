@@ -1,0 +1,34 @@
+{
+  "stage": "core",
+  "targets": [
+    "position",
+    "velocity",
+    "energy",
+    "coast_dx30",
+    "swing_steps"
+  ],
+  "seeds": [
+    42069,
+    42070,
+    42071,
+    42072,
+    42073
+  ],
+  "model_count": 245,
+  "records": 16384,
+  "episodes": 256,
+  "ridge_grid": [
+    1e-08,
+    1e-06,
+    0.0001,
+    0.01,
+    1.0
+  ],
+  "bank_sha256": "59e0c8f944787e58055819e6c98eacf2e40129c7326fd1db94fbbbef4bcb08e0",
+  "archive_sha256": "4f0019fce155df33302316a7d06238bb91e837a7e3eb3b509dcf7dc49cdb14cc",
+  "fixed_evaluations": 2240,
+  "scripts": {
+    "analyze_step5_features.py": "21d415dca4f9bccdf64c6f90828b56fb4241de8ebe1c510b8a43c55cd6169b2b",
+    "step5_probes.py": "515f5c57fadf95eeab25d88838d1e1a928a3fe977e593fa18e9b187568a64763"
+  }
+}

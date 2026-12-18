@@ -1,0 +1,13 @@
+# The release manifest and historical experiment records use byte-level hashes.
+# Preserve the original LF or CRLF bytes on every platform.
+/loro_mountaincar/** -text
+/docs/*.md text eol=lf
+/README.md text eol=lf
+/.gitattributes text eol=lf
+/docs/*.html text eol=lf
+
+*.npz binary
+*.pkl binary
+*.gz binary
+*.png binary
+*.pdf binary

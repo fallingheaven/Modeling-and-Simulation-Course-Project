@@ -1,0 +1,77 @@
+{
+  "seed": 42069,
+  "llm": {
+    "episodes": 30,
+    "transitions": 6000,
+    "lengths": {
+      "200": 30
+    },
+    "returns": {
+      "-200.0": 30
+    },
+    "action_counts": {
+      "0": 205,
+      "1": 243,
+      "2": 5552
+    },
+    "terminated_episodes": 30,
+    "current_state": {
+      "shape_match": true,
+      "all_equal": false,
+      "matching_transitions": 0,
+      "total_transitions": 6000,
+      "max_abs_difference": 0.030152559280395508
+    },
+    "poststep_state": {
+      "shape_match": true,
+      "all_equal": true,
+      "matching_transitions": 6000,
+      "total_transitions": 6000,
+      "max_abs_difference": 0.0
+    }
+  },
+  "random": {
+    "episodes": 1,
+    "transitions": 30,
+    "episode_returns": [
+      -30.0
+    ],
+    "terminated_episodes": 1,
+    "current_state": {
+      "shape_match": true,
+      "all_equal": false,
+      "matching_transitions": 0,
+      "total_transitions": 30,
+      "max_abs_difference": 0.005937039852142334
+    },
+    "poststep_state": {
+      "shape_match": true,
+      "all_equal": true,
+      "matching_transitions": 30,
+      "total_transitions": 30,
+      "max_abs_difference": 0.0
+    }
+  },
+  "on_policy": {
+    "episodes": 1,
+    "transitions": 30,
+    "episode_returns": [
+      -30.0
+    ],
+    "terminated_episodes": 1,
+    "current_state": {
+      "shape_match": true,
+      "all_equal": true,
+      "matching_transitions": 30,
+      "total_transitions": 30,
+      "max_abs_difference": 0.0
+    },
+    "poststep_state": {
+      "shape_match": true,
+      "all_equal": false,
+      "matching_transitions": 0,
+      "total_transitions": 30,
+      "max_abs_difference": 0.009480178356170654
+    }
+  }
+}

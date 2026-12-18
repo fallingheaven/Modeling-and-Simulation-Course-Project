@@ -1,0 +1,10 @@
+arm,seed,block,scheduled,first_event,rolling_event,path,sha256,updates
+RBCperm,42072,0,1,0,0,results/improvements/archive32/RBCperm_42072/run/models/b0.d3,0fab00bdcb10c635ea781b90450ac6b0f189c2a105c1da3825b54e6d966ca521,3000
+RBCperm,42072,1,1,0,0,results/improvements/archive32/RBCperm_42072/run/models/b1.d3,0fab00bdcb10c635ea781b90450ac6b0f189c2a105c1da3825b54e6d966ca521,3000
+RBCperm,42072,10,1,0,0,results/improvements/archive32/RBCperm_42072/run/models/b10.d3,d3a8e83fffb711d1eb02827fe9f02a67f080e6b853fe9ddc496b1321b08399ce,4742
+RBCperm,42072,50,1,0,0,results/improvements/archive32/RBCperm_42072/run/models/b50.d3,0e194417b6fb7706bd1f83b95294dcc4c21de66a7dc58d3b08930e2bb7ac1735,12742
+RBCperm,42072,100,1,0,0,results/improvements/archive32/RBCperm_42072/run/models/b100.d3,564bbe58ab27476761b2cbfe2ef8de69f4682ff7e790c83f83facc196de39c1d,22742
+RBCperm,42072,200,1,0,0,results/improvements/archive32/RBCperm_42072/run/models/b200.d3,d385d9ceaa11c09771d58a96f618c8ed322d503502ac1552e4bc6cac42cff00a,42742
+RBCperm,42072,212,0,1,0,results/improvements/archive32/RBCperm_42072/run/models/b212.d3,96f011c1fb6835dabfcb72bfb6b061afe4b394810b6fd72b5b481f441343cc75,45142
+RBCperm,42072,257,0,0,1,results/improvements/archive32/RBCperm_42072/run/models/b257.d3,03f3d769d9f34950f899634fbcf39a5d9cf1d66de69ddbab254f08a720a4b3a7,54142
+RBCperm,42072,270,1,0,0,results/improvements/archive32/RBCperm_42072/run/models/b270.d3,9e474fa189714581163410c9a9f2fa715a6955908be5b71589354ae99b082cab,56742

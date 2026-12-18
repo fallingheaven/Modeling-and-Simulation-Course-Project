@@ -1,0 +1,10 @@
+{
+  "path": "baselines\\author_pretrain_exact_v1\\model\\MountainCar_ddqn_pretrain_7b_3000_steps_10.d3",
+  "metadata_path": "baselines\\author_pretrain_exact_v1\\model\\metadata.json",
+  "sha256": "e8a674f99d11ef549c87bcb1f70e04ec736c555f750a84d9f45788e167a248ef",
+  "data_sha256": "1f7cf717b310655fa697fb4194a259e49559402a95f9271d13c98c4c22e8c2f2",
+  "pretrain_seed": 42069,
+  "pretrain_episodes": 10,
+  "pretrain_steps": 3000,
+  "pretrain_device": "cuda:0"
+}

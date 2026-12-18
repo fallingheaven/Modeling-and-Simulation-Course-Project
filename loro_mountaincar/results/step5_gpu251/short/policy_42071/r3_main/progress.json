@@ -1,0 +1,17 @@
+{
+  "arm": "policy",
+  "seed": 42071,
+  "online_seed": 52071,
+  "segment": 3,
+  "mode": "main",
+  "online_blocks": 290,
+  "target_update_interval": 200,
+  "status": "complete",
+  "completed": 290,
+  "grad_step": 176226,
+  "first_online": -200.0,
+  "checkpoint_sha256": "aadfcecbdadebc4c6f9e21adce14c53852a9141e713da1ed3e61abd0c589c0be",
+  "curve_sha256": "307782206ab76e5df6eaa8b1af85c0d7365cccb659367f928f7e05d1c499bdc4",
+  "score": -59899.0,
+  "model_sha256": "37ca0083030897e0b818e9f856697dcabddcdb51dbbf5ee6701e20c85fbe2a29"
+}

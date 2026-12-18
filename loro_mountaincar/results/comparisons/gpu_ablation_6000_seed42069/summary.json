@@ -1,0 +1,121 @@
+{
+  "protocol": "v2.0 GPU-only",
+  "resolved_device": "cuda:0",
+  "seed": 42069,
+  "conditions": [
+    {
+      "condition": "LLM pretrain",
+      "online_blocks": 5990,
+      "online_cumulative_return": -943316.0,
+      "first_improved_online_block": 1115.0,
+      "improved_online_blocks": 3575,
+      "first_10avg_ge_-190": 2025,
+      "first_10avg_ge_-170": 2375,
+      "first_50avg_ge_-150": 2504,
+      "learning_curve_area": 254684.0,
+      "last_100_mean": -132.09,
+      "last_500_mean": -131.966,
+      "fixed_start_successes": 64,
+      "fixed_start_trials": 64,
+      "target_update_interval": 200
+    },
+    {
+      "condition": "Random pretrain",
+      "online_blocks": 5990,
+      "online_cumulative_return": -856454.0,
+      "first_improved_online_block": 331.0,
+      "improved_online_blocks": 4891,
+      "first_10avg_ge_-190": 911,
+      "first_10avg_ge_-170": 996,
+      "first_50avg_ge_-150": 1206,
+      "learning_curve_area": 341546.0,
+      "last_100_mean": -135.9,
+      "last_500_mean": -133.142,
+      "fixed_start_successes": 64,
+      "fixed_start_trials": 64,
+      "target_update_interval": 200
+    },
+    {
+      "condition": "On-policy pretrain",
+      "online_blocks": 5990,
+      "online_cumulative_return": -1198000.0,
+      "first_improved_online_block": NaN,
+      "improved_online_blocks": 0,
+      "first_10avg_ge_-190": 5990,
+      "first_10avg_ge_-170": 5990,
+      "first_50avg_ge_-150": 5990,
+      "learning_curve_area": 0.0,
+      "last_100_mean": -200.0,
+      "last_500_mean": -200.0,
+      "fixed_start_successes": 0,
+      "fixed_start_trials": 64,
+      "target_update_interval": 200
+    },
+    {
+      "condition": "On-policy baseline",
+      "online_blocks": 5990,
+      "online_cumulative_return": -992320.0,
+      "first_improved_online_block": 2006.0,
+      "improved_online_blocks": 3288,
+      "first_10avg_ge_-190": 2130,
+      "first_10avg_ge_-170": 2404,
+      "first_50avg_ge_-150": 2802,
+      "learning_curve_area": 205680.0,
+      "last_100_mean": -156.09,
+      "last_500_mean": -147.086,
+      "fixed_start_successes": 56,
+      "fixed_start_trials": 64,
+      "target_update_interval": 1000
+    },
+    {
+      "condition": "LORO-mix",
+      "online_blocks": 5990,
+      "online_cumulative_return": -1198000.0,
+      "first_improved_online_block": NaN,
+      "improved_online_blocks": 0,
+      "first_10avg_ge_-190": 5990,
+      "first_10avg_ge_-170": 5990,
+      "first_50avg_ge_-150": 5990,
+      "learning_curve_area": 0.0,
+      "last_100_mean": -200.0,
+      "last_500_mean": -200.0,
+      "fixed_start_successes": 0,
+      "fixed_start_trials": 64,
+      "target_update_interval": 1000
+    }
+  ],
+  "paired_comparisons": [
+    {
+      "candidate": "LLM pretrain",
+      "control": "LORO-mix",
+      "cumulative_difference": 254684.0,
+      "area_difference": 254684.0,
+      "time_to_-170_difference": -3615.0,
+      "fixed_start_success_difference": 64.0
+    },
+    {
+      "candidate": "LLM pretrain",
+      "control": "On-policy baseline",
+      "cumulative_difference": 49004.0,
+      "area_difference": 49004.0,
+      "time_to_-170_difference": -29.0,
+      "fixed_start_success_difference": 8.0
+    },
+    {
+      "candidate": "Random pretrain",
+      "control": "On-policy baseline",
+      "cumulative_difference": 135866.0,
+      "area_difference": 135866.0,
+      "time_to_-170_difference": -1408.0,
+      "fixed_start_success_difference": 8.0
+    },
+    {
+      "candidate": "On-policy pretrain",
+      "control": "On-policy baseline",
+      "cumulative_difference": -205680.0,
+      "area_difference": -205680.0,
+      "time_to_-170_difference": 3586.0,
+      "fixed_start_success_difference": -56.0
+    }
+  ]
+}

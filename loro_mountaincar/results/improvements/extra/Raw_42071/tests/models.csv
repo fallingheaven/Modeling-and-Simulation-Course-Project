@@ -1,0 +1,8 @@
+arm,seed,block,scheduled,first_event,rolling_event,sha256,path,updates
+Raw,42071,0,1,0,0,357e3ae6a958ddd8f47bdafc7ad25774f7a86be627d4cf98754292bb1446c835,results/improvements/extra/Raw_42071/run/models/b0.d3,0
+Raw,42071,1,1,0,0,357e3ae6a958ddd8f47bdafc7ad25774f7a86be627d4cf98754292bb1446c835,results/improvements/extra/Raw_42071/run/models/b1.d3,0
+Raw,42071,10,1,0,0,261da3ca38094cd27cbd0f9830fbe662c7a4cb70ec27e5333de6b2efb867227c,results/improvements/extra/Raw_42071/run/models/b10.d3,1742
+Raw,42071,50,1,0,0,dbfdd281d79038dd27fcb9c9a8167ca66e9638c92cfaeef41bc069f7e0302084,results/improvements/extra/Raw_42071/run/models/b50.d3,9742
+Raw,42071,100,1,0,0,e9a4e534ef1e1ef71d4955036b1fd0e3bfa7abcc1cfa032deb9b5f8703e2a3fe,results/improvements/extra/Raw_42071/run/models/b100.d3,19742
+Raw,42071,200,1,1,0,f08d1a81688117a5cae02978c6daa0ce71a9ab7d510fbac2e6ab35f8ae8494a9,results/improvements/extra/Raw_42071/run/models/b200.d3,39742
+Raw,42071,290,1,0,0,0173d57531f59bdfa7e73eedcf64b0186fa32dfd8cb91ee483f5077e4ab9d941,results/improvements/extra/Raw_42071/run/models/b290.d3,57742

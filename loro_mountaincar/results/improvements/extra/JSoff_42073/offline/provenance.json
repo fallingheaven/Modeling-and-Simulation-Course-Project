@@ -1,0 +1,72 @@
+{
+  "fingerprint": {
+    "files": {
+      "train.py": "6e1a4f80dcd305b3bb42568d6c05a902e059222327cc529ec5845fe3ae271e41",
+      "experiment_state.py": "aae0425be901841ef4b9b37fa0228cd052443e8f5a355eea0285e665402cec2e",
+      "dataset_utils.py": "2b3768da4ce516ba9f071b1c12d706f311113fa9cb00fa1c36df35b90b44f132",
+      "mountaincar_core.py": "8752838226081ad793f470971e49bd3e9dbcdb9812304d7868c7ef863b35dd6a"
+    },
+    "versions": {
+      "torch": "2.5.1+cu121",
+      "d3rlpy": "2.6.1",
+      "gymnasium": "0.29.1",
+      "numpy": "2.2.6"
+    },
+    "torch_threads": 16,
+    "runner": "1c353a6135512fd8347d574dc4d60342db94fb73718d59e1b376883828a080ba",
+    "dependencies": {
+      "train_improvements.py": "1214e4f4f841c8c427d001d89f6c7e8abd32f1064ee780b1d451c44830e55f4e",
+      "improvement_data.py": "404b211ccaee5a667b102a954a40c6e056898097a772bcc1825a6657c1642501",
+      "mountaincar_jev_score.py": "54e79870c126df49288584ab304ec480d8a828a8e0ca0b9c99433ab73d74e67e",
+      "prompt_pair.py": "bb8a3a7afbed40e01cdbe7dbf00d2a202fa1ba2fe0f6a88a8ab3f6d31b4c988e",
+      "run_step5_boundary.py": "28a3def6f337b5d709a4c826ddbf8adc273f519e4ba9a1ba1935e9ea08e46eb9",
+      "run_step5_short.py": "62237efbc175ac3496e0ea6322a46763f8ec8c59b023912ee5b3db7472764a3b",
+      "run_step5_controls.py": "0a90b47c165ef1de8cdf3e64fd732f7097ceab30c8b1ca770ac740e98264e0ac"
+    },
+    "arm": "JSoff",
+    "seed": 42073,
+    "corpus": "c1327811632e995fc806699519c26d2202729c115c9373372ead235b3399a8f4",
+    "objective": "td",
+    "fmt": "author_shift",
+    "transitions": 2000,
+    "cache": "fb7f04fe22b83aa47c7bff34cdebc9be979ad98a84dbc7b1185a42362251fac1"
+  },
+  "models": {
+    "200": "112aee36da74b67ac69c2882a3171e49d5d018029a2d41b1861ee931c9940f15",
+    "1000": "f14d6f928f14ea2abefcfce4fccda1562828f19dd90cc2dac0669ce498129bab",
+    "3000": "62a082a6f0b1b4309b3b5dc5c4b86cc160644082b6302a5e25e559db28c72c27"
+  },
+  "returns": [
+    -200.0,
+    -200.0,
+    -200.0,
+    -200.0,
+    -200.0,
+    -200.0,
+    -200.0,
+    -200.0,
+    -200.0,
+    -200.0
+  ],
+  "seed": 42073,
+  "seconds": 29.95299999974668,
+  "losses": [
+    0.00041494364151731136,
+    0.0002932057763973717,
+    0.00026514744451560545,
+    0.00023640327854081988,
+    0.00020366733035189098,
+    0.00017380289893480948,
+    0.00015115020669327351,
+    0.00014170832630043152,
+    0.00012763399969117017,
+    0.00013206916562921833,
+    0.0001311093162439647,
+    0.00013846490521245868,
+    0.00014733364263520344,
+    0.0001558154406302492,
+    0.00016003638371330452
+  ],
+  "changed": 0,
+  "examples": 768000
+}

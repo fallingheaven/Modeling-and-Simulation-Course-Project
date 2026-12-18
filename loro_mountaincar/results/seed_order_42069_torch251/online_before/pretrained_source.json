@@ -1,0 +1,10 @@
+{
+  "path": "results\\seed_order_42069_torch251\\before\\model.d3",
+  "metadata_path": "results\\seed_order_42069_torch251\\before\\metadata.json",
+  "sha256": "ca761ae4c44c45b19e803420625a26f000fe61098537b36cfd88a75214ec8ab6",
+  "data_sha256": "1f7cf717b310655fa697fb4194a259e49559402a95f9271d13c98c4c22e8c2f2",
+  "pretrain_seed": 42069,
+  "pretrain_episodes": 10,
+  "pretrain_steps": 3000,
+  "pretrain_device": "cuda:0"
+}

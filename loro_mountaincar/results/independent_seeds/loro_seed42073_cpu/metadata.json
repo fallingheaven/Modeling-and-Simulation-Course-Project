@@ -1,0 +1,37 @@
+{
+  "config": {
+    "method": "loro",
+    "env_id": "MountainCar-v0",
+    "episodes": 300,
+    "pretrain_episodes": 10,
+    "pretrain_steps": 1000,
+    "pretrain_steps_per_epoch": 200,
+    "max_episode_len": 200,
+    "batch_size": 256,
+    "buffer_size": 100000,
+    "epsilon": 0.1,
+    "gamma": 0.99,
+    "learning_rate": 5e-05,
+    "pretrain_target_update_interval": 200,
+    "online_target_update_interval": 1000,
+    "evaluation_trials": 1,
+    "seed": 42073,
+    "runs": 1,
+    "device": "cpu",
+    "data_path": "data/MountainCar_Qwen2.5-7B-Instruct_Neps_30_20250415095844.pkl",
+    "output_dir": ".\\results\\loro_seed42073_cpu"
+  },
+  "paper_reference": {
+    "algorithm": "LORO",
+    "llm": "Qwen/Qwen2.5-7B-Instruct",
+    "rl": "Double DQN (d3rlpy)"
+  },
+  "summary": [
+    {
+      "method": "loro",
+      "n_runs": 1,
+      "cumulative_reward_mean": -60000.0,
+      "final_10_episode_mean": -200.0
+    }
+  ]
+}

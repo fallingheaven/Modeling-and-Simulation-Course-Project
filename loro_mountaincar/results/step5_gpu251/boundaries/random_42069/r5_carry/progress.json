@@ -1,0 +1,16 @@
+{
+  "arm": "random",
+  "seed": 42069,
+  "segment": 5,
+  "mode": "carry",
+  "blocks": 5990,
+  "completed": 5990,
+  "status": "complete",
+  "grad_step": 5991710,
+  "first_online": -200.0,
+  "last100": -200.0,
+  "paper_300": -60000.0,
+  "model_sha256": "126534e8679d51ce0fd983e05bb9745aa0b3af7b38067665e25373b66cf4036b",
+  "checkpoint_sha256": "bf991f52ed70ab3c9242f0086a2dc28f29bc4b4b36571c712b4b86ff5e83078f",
+  "curve_sha256": "4f5f23455fee44a9a60ffee2fd421f1286c1edd29af12b5a4c04d5792a42a2d8"
+}

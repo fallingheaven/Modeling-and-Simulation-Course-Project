@@ -1,0 +1,4 @@
+label,model_path,sha256,bytes,seed,pretrain_steps,device,created_at
+seed42069-run1,results\pretrain_gpu_repeat\seed42069-run1\model.d3,b7a6f142d5e13f6f96e43efe6aee711a2a90159a351160343235df5724d578fd,1087449,42069,3000,cuda:0,2026-11-22T03:47:13.430210+00:00
+seed42069-run2,results\pretrain_gpu_repeat\seed42069-run2\model.d3,b7a6f142d5e13f6f96e43efe6aee711a2a90159a351160343235df5724d578fd,1087449,42069,3000,cuda:0,2026-11-22T03:47:33.627424+00:00
+seed42069-run3,results\pretrain_gpu_repeat\seed42069-run3\model.d3,b7a6f142d5e13f6f96e43efe6aee711a2a90159a351160343235df5724d578fd,1087449,42069,3000,cuda:0,2026-11-22T03:47:51.522207+00:00

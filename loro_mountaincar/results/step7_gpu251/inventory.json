@@ -1,0 +1,42 @@
+{
+  "jobs": {
+    "boundaries": 48,
+    "short": 190,
+    "controls": 45,
+    "mix_sources": 10,
+    "mix_actions": 10,
+    "matrix": 65,
+    "confirmation": 110
+  },
+  "blocks": {
+    "boundaries": 82320,
+    "short": 55350,
+    "controls": 94900,
+    "mix_sources": 10000,
+    "mix_actions": 10000,
+    "matrix": 18250,
+    "confirmation": 31250
+  },
+  "total_jobs": 478,
+  "online_blocks": 302070,
+  "split_bootstrap_blocks": 250,
+  "offline_models": 40,
+  "reused_offline_models": 15,
+  "model_snapshots": 3741,
+  "analysis_files": {
+    "source": 52,
+    "analysis": 214
+  },
+  "verifier_sha256": "9bb71f39b03d2be12877e0487a3eecb1a78659ef9e566cc81773c4895c8bd4f1",
+  "device": "cuda:0",
+  "versions": {
+    "torch": "2.5.1+cu121",
+    "d3rlpy": "2.6.1",
+    "gymnasium": "0.29.1",
+    "numpy": "2.2.6"
+  },
+  "offline_sha256": "539d6445389c6c18d09131d19f8f76a1f6f0db19d26288b9a2668aba4bc6301b",
+  "manifest_sha256": "a5c034d384f5b2a9a582f2eb553094f00d56ee408d757f274c70f8b028438a84",
+  "model_snapshots_sha256": "133a989343e6dd0ea4f849a7fc959b449ea3a0c2e73885698ac1e36645ad2e52",
+  "analysis_files_sha256": "f643c693a99b754b2f05cc6ef8d5c837798f50e0aa83365e45748b3d92249c0d"
+}

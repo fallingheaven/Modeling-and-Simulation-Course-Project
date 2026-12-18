@@ -1,0 +1,5 @@
+source,source_index,source_run,global_run,seed,method,cumulative_return,final_10_mean,pretrained_model_sha256
+wp1_smoke_external_continuous_v2,0,0,0,42069,loro,-2400.0,-200.0,b7a6f142d5e13f6f96e43efe6aee711a2a90159a351160343235df5724d578fd
+wp1_smoke_external_continuous_v2,0,1,1,42069,loro,-2400.0,-200.0,b7a6f142d5e13f6f96e43efe6aee711a2a90159a351160343235df5724d578fd
+wp1_smoke_external_cpuweight,1,0,2,42069,loro,-2400.0,-200.0,1dc4e88a3d8723bf3dafc21ea67166f74e90bcb64d7cd511262bb0943df142d2
+wp1_smoke_external_cpuweight,1,1,3,42069,loro,-2400.0,-200.0,1dc4e88a3d8723bf3dafc21ea67166f74e90bcb64d7cd511262bb0943df142d2

@@ -1,0 +1,4 @@
+first_seed,second_seed,cumulative_return_second_minus_first,first_improved_block_second_minus_first,improved_blocks_second_minus_first,last_100_second_minus_first,fixed_start_success_second_minus_first
+42069,42070,73680.0,-335,1349,-5.039999999999992,0
+42069,42071,-13382.0,-264,-317,5.299999999999997,0
+42070,42071,-87062.0,71,-1666,10.33999999999999,0

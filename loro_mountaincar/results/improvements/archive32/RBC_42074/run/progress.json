@@ -1,0 +1,15 @@
+{
+  "arm": "RBC",
+  "seed": 42074,
+  "online_seed": 52074,
+  "online_blocks": 270,
+  "target_update_interval": 200,
+  "status": "complete",
+  "completed": 270,
+  "grad_step": 56742,
+  "first_online": -200.0,
+  "checkpoint_sha256": "80a0de375a35b42a58a1d058ae1586a38a12c1bc670cf023dac296a05970d8f2",
+  "curve_sha256": "146f7d363d713f768697a165bdae4845e93bd2f021f1d5452008a4e867899149",
+  "score": -42956.0,
+  "model_sha256": "d51766984c8171c75cf7595ed4e7333739b30b0673310c3440cb429e8d63859d"
+}

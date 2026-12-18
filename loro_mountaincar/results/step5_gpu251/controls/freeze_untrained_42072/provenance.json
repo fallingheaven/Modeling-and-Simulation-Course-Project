@@ -1,0 +1,38 @@
+{
+  "config": {
+    "arm": "freeze_untrained",
+    "seed": 42072,
+    "blocks": 1000,
+    "target_update_interval": 200,
+    "frozen": true,
+    "interval_control": false
+  },
+  "fingerprint": {
+    "files": {
+      "train.py": "6e1a4f80dcd305b3bb42568d6c05a902e059222327cc529ec5845fe3ae271e41",
+      "experiment_state.py": "aae0425be901841ef4b9b37fa0228cd052443e8f5a355eea0285e665402cec2e",
+      "dataset_utils.py": "2b3768da4ce516ba9f071b1c12d706f311113fa9cb00fa1c36df35b90b44f132",
+      "mountaincar_core.py": "8752838226081ad793f470971e49bd3e9dbcdb9812304d7868c7ef863b35dd6a"
+    },
+    "versions": {
+      "torch": "2.5.1+cu121",
+      "d3rlpy": "2.6.1",
+      "gymnasium": "0.29.1",
+      "numpy": "2.2.6"
+    },
+    "torch_threads": 16,
+    "runner": "0a90b47c165ef1de8cdf3e64fd732f7097ceab30c8b1ca770ac740e98264e0ac",
+    "boundary_lib": "28a3def6f337b5d709a4c826ddbf8adc273f519e4ba9a1ba1935e9ea08e46eb9",
+    "short_lib": "62237efbc175ac3496e0ea6322a46763f8ec8c59b023912ee5b3db7472764a3b",
+    "resolved_device": "cuda:0"
+  },
+  "buffer_count": 0,
+  "initial_rng_sha256": "2c3e5faaa79c6ebe52826b5b2552383ea680a669fc8eedec01b8d2ef090f244f",
+  "raw_network_sha256": "bb6398258a7f124b76dcc6efba640b18082fc95dcb21df10f69a372df796b316",
+  "head_sha256": "e98882a01c8a62204767d30cc1c8e6e05bd31011e8efbb206fc57a99ac8ab55c",
+  "encoder_sha256": "3e4179e7f4d76a16df9740dacd9eb43a0b333d03731a7aba69617c34bc4302c1",
+  "initial_model_sha256": "80bc543e5d30948ddfdf2d91e57eb1858da715819552fa5e4a95b412b7949fda",
+  "start_step": 0,
+  "optimizer_empty": true,
+  "matched_archive": "results/gpu_ablation_6000_resumable/onpolicy__seed42072/models/initial.d3"
+}

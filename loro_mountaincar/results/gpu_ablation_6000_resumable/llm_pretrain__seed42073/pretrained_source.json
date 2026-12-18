@@ -1,0 +1,10 @@
+{
+  "path": "results\\gpu_ablation_6000\\pretrain_llm__seed42073\\model.d3",
+  "metadata_path": "results\\gpu_ablation_6000\\pretrain_llm__seed42073\\metadata.json",
+  "sha256": "ba10a46680ffce174e3717cf3e8bde164c896e530860fc792b930b9daa15d44a",
+  "data_sha256": "1f7cf717b310655fa697fb4194a259e49559402a95f9271d13c98c4c22e8c2f2",
+  "pretrain_seed": 42073,
+  "pretrain_episodes": 10,
+  "pretrain_steps": 3000,
+  "pretrain_device": "cuda:0"
+}

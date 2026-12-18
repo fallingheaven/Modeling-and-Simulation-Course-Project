@@ -1,0 +1,16 @@
+{
+  "arm": "M7BC",
+  "seed": 42071,
+  "online_seed": 52071,
+  "online_blocks": 270,
+  "target_update_interval": 200,
+  "variant": "reset_adam",
+  "status": "complete",
+  "completed": 270,
+  "grad_step": 56742,
+  "first_online": -200.0,
+  "checkpoint_sha256": "363a5b180fc84ae5e4716b8bd3b180511eba9e1c64d6fd1a49a9c5ea5afda4a3",
+  "curve_sha256": "c0fd34b3ead0d0b8728a5fdde6e655dbc30308c7511ccd7cd60db9d7ddb4109c",
+  "score": -51238.0,
+  "model_sha256": "1925fe75345ed2244ca3190076c0a2fcc41dff7620e9086f7d3d326f6c50e172"
+}

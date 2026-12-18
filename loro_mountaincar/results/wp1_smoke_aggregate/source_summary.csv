@@ -1,0 +1,2 @@
+source_index,source,seed,rounds,cumulative_return_mean,cumulative_return_sample_std,final_10_mean,pretrained_model_sha256
+0,wp1_smoke_external_continuous_v2,42069,2,-2400.0,0.0,-200.0,b7a6f142d5e13f6f96e43efe6aee711a2a90159a351160343235df5724d578fd

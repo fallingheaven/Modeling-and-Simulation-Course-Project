@@ -1,0 +1,16 @@
+name: loro-mountaincar-gpu251
+channels:
+  - defaults
+dependencies:
+  - python=3.10.19
+  - pip
+  - pip:
+      - --extra-index-url https://download.pytorch.org/whl/cu121
+      - numpy==2.2.6
+      - gymnasium==0.29.1
+      - d3rlpy==2.6.1
+      - torch==2.5.1+cu121
+      - pandas==2.3.3
+      - matplotlib==3.10.7
+      - tqdm==4.70.1
+      - pytest==8.3.5

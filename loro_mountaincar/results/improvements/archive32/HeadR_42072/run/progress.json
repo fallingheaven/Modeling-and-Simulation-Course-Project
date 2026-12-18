@@ -1,0 +1,15 @@
+{
+  "arm": "HeadR",
+  "seed": 42072,
+  "online_seed": 52072,
+  "online_blocks": 270,
+  "target_update_interval": 200,
+  "status": "complete",
+  "completed": 270,
+  "grad_step": 53742,
+  "first_online": -200.0,
+  "checkpoint_sha256": "832a726bc96c9be3260789a449cece0ed75a0c7ffffcc4dd057393aa0644aa0a",
+  "curve_sha256": "a2a97309521e64af1eed6c4790a94085baaf34fc760cf89a79ceab02e983bc0f",
+  "score": -52341.0,
+  "model_sha256": "d16f8c27c8106a02c74c2f7b73df376c4e5dd893f15b3cc7bfb389d3b638814c"
+}

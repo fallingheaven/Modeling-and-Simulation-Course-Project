@@ -1,0 +1,8 @@
+arm,seed,block,scheduled,first_event,rolling_event,path,sha256,updates
+R,42075,0,1,0,0,results/improvements/archive32/R_42075/run/models/b0.d3,590d31be3df816c1511bb3cd127d616b4b9ad2ea72fcab2acfcabe8cd7be35ec,3000
+R,42075,1,1,0,0,results/improvements/archive32/R_42075/run/models/b1.d3,590d31be3df816c1511bb3cd127d616b4b9ad2ea72fcab2acfcabe8cd7be35ec,3000
+R,42075,10,1,0,0,results/improvements/archive32/R_42075/run/models/b10.d3,998d26f3b7fda76f2c2defc2b18f52efe4e44a13a0d9bc62cc85b1200da0f330,4742
+R,42075,50,1,0,0,results/improvements/archive32/R_42075/run/models/b50.d3,186aadafc26cd5719d166b1e48b34b397380b442ab2f33371899263de4cf468a,12742
+R,42075,100,1,0,0,results/improvements/archive32/R_42075/run/models/b100.d3,03d149dc7f955a659bdd016424083fd4b8f5631da45b12eb90fa545eee5e34e6,22742
+R,42075,200,1,0,0,results/improvements/archive32/R_42075/run/models/b200.d3,a769dd93993fe05a63e5ad06bd69c6fbc379024793e862ecc04a901e9b1120ce,42742
+R,42075,270,1,0,0,results/improvements/archive32/R_42075/run/models/b270.d3,2c226168fbf3c73afc69e9654c99ee70e35c3cb5cb11a07f49e53205d22f437c,56742

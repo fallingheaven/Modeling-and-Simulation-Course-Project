@@ -1,0 +1,10 @@
+{
+  "code": "ff854bbb1b4f990228e2444a2ae3a87649dfe743b964daa4914e0279c4d25125",
+  "kind": "head",
+  "arm": "RBC",
+  "seed": 42070,
+  "block": 10,
+  "model": "results/improvements/archive32/HeadRBC_42070/run/models/b10.d3",
+  "sha256": "e6de9f9aa68dfae4df4c6e22cab62bb2547c6a4c10e018171454fc94b2a6c4fc",
+  "table": "1b149c1da429e0610def4f77c1b0ed3a363916839176e9ab205449d7c0b13075"
+}

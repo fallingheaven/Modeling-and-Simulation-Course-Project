@@ -1,0 +1,15 @@
+{
+  "arm": "Dperm",
+  "seed": 42077,
+  "online_seed": 52077,
+  "online_blocks": 290,
+  "target_update_interval": 200,
+  "status": "complete",
+  "completed": 290,
+  "grad_step": 60742,
+  "first_online": -200.0,
+  "checkpoint_sha256": "8438295517129d59ebe468a03ff2a32528d796796475b14e7b141cad944de08d",
+  "curve_sha256": "46338f40e5dc6a3938e7d76719b81cb0ce88e0b28823ac3636cb44ada8c0aaea",
+  "score": -58679.0,
+  "model_sha256": "a69aa31c61e2faacdae136d4885e9f9f3f8cf4213b98069abf491d04c1f900e0"
+}

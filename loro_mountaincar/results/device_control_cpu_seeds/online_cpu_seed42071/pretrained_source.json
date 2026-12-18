@@ -1,0 +1,8 @@
+{
+  "source": "local pretraining",
+  "relative_path": "results\\device_control_cpu_seeds\\pretrain_cpu_seed42071\\model.d3",
+  "local_path": "results\\device_control_cpu_seeds\\pretrain_cpu_seed42071\\model.d3",
+  "sha256": "974dccf9be66d51dca975da3a451a2fde64bf4d13c178aaf252573af8385eb2d",
+  "pretrain_seed": 42071,
+  "pretrain_steps": 3000
+}

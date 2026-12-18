@@ -1,0 +1,10 @@
+arm,seed,block,scheduled,first_event,rolling_event,sha256,path,updates
+Dperm,42078,0,1,0,0,ccada72798948ab18ecb5b6c64dc4729bdce687e43be411994b9219ed22f9f33,results/improvements/extra/Dperm_42078/run/models/b0.d3,3000
+Dperm,42078,1,1,0,0,ccada72798948ab18ecb5b6c64dc4729bdce687e43be411994b9219ed22f9f33,results/improvements/extra/Dperm_42078/run/models/b1.d3,3000
+Dperm,42078,10,1,0,0,4fa549a338d2677e1d9965348827e0b72103f58e45f15a727100d61880118dac,results/improvements/extra/Dperm_42078/run/models/b10.d3,4742
+Dperm,42078,50,1,0,0,0582913957ee565e4276ddb96ed5714cee43d5b2cc5ce738656cf0d2775f1695,results/improvements/extra/Dperm_42078/run/models/b50.d3,12742
+Dperm,42078,100,1,0,0,be8033233d17ea6b09678f9d51d1808735f40ba30b8ebeebd00111ab88f49d8e,results/improvements/extra/Dperm_42078/run/models/b100.d3,22742
+Dperm,42078,139,0,1,0,121ac3208dc9c7054a5b01ed5fbb12e5a97d43a82762fafb3426b2b32673209d,results/improvements/extra/Dperm_42078/run/models/b139.d3,30542
+Dperm,42078,194,0,0,1,7855b3f425e7a6b21ab3b13b23d7e31dbe3757741dc7c74850e7754a197dedb6,results/improvements/extra/Dperm_42078/run/models/b194.d3,41542
+Dperm,42078,200,1,0,0,5c2d9a6e04cdd954713d3b2ba1f95e3ed70d97159c9b6e23f4ae829932774954,results/improvements/extra/Dperm_42078/run/models/b200.d3,42742
+Dperm,42078,290,1,0,0,1190f1e96f6185b3c49eb5b1d269f41c156ab5e0c625f58bb6489c29fec1c9dd,results/improvements/extra/Dperm_42078/run/models/b290.d3,60742

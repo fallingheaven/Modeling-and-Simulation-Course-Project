@@ -1,0 +1,7 @@
+condition,rounds,cumulative_return_mean,cumulative_return_sample_std,first_improved_episode,improved_points,final_10_mean,target_update_interval
+LLM pretrain,5,-59730.2,603.291140329443,116.0,36,-196.16,200.0
+Random pretrain,5,-59828.0,270.4477768442553,56.0,22,-200.0,200.0
+On-policy pretrain,5,-59997.8,4.919349550499843,274.0,4,-199.82,200.0
+Pure LLM,5,-60000.0,0.0,,0,-200.0,
+Pure random,5,-60000.0,0.0,,0,-200.0,
+On-policy baseline,5,-59951.8,107.77847651549068,15.0,11,-200.0,1000.0

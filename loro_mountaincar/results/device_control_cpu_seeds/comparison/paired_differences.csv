@@ -1,0 +1,4 @@
+seed,cpu_cumulative_return,cuda_cumulative_return,difference_cuda_minus_cpu,cpu_first_improved_block,cuda_first_improved_block,difference_first_improved_block,cpu_improved_blocks,cuda_improved_blocks,difference_improved_blocks,cpu_last_100_mean,cuda_last_100_mean,difference_last_100_mean,cpu_fixed_start_successes,cuda_fixed_start_successes
+42069,-1198000.0,-889114.0,308886.0,,607.0,,0,4153,4153,-200.0,-130.53,69.47,0,64
+42070,-1197962.0,-815434.0,382528.0,340.0,272.0,-68.0,1,5502,5501,-200.0,-135.57,64.43,0,64
+42071,-811351.0,-902496.0,-91145.0,343.0,343.0,0.0,5125,3836,-1289,-124.59,-125.23,-0.6400000000000006,64,64

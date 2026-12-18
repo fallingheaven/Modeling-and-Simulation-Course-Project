@@ -1,0 +1,15 @@
+{
+  "arm": "JSeq",
+  "seed": 42073,
+  "online_seed": 52073,
+  "online_blocks": 290,
+  "target_update_interval": 200,
+  "status": "complete",
+  "completed": 290,
+  "grad_step": 60742,
+  "first_online": -200.0,
+  "checkpoint_sha256": "7480520725bc11057da65fc25946f6ec2973616c70c1a85294dbaf2adcddebff",
+  "curve_sha256": "24281ae58fbc7bba30baf36cc5a374e5da7d4a36956e2ae2aa3da1c8a17ceb4e",
+  "score": -59348.0,
+  "model_sha256": "9cd3e64680190cace2c6fddc1dea1ee5775e6da16eed034546b327c0ddf5aa10"
+}

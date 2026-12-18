@@ -1,0 +1,13 @@
+{
+  "layer": 2,
+  "draws": 8,
+  "fit_episodes": [
+    4,
+    16,
+    64
+  ],
+  "validation_episodes": 48,
+  "test_episodes": 80,
+  "bank": "59e0c8f944787e58055819e6c98eacf2e40129c7326fd1db94fbbbef4bcb08e0",
+  "script": "3f618c653df5956832fcabbc16af513d2cdf7c6df105171cb759fba83cdbea56"
+}

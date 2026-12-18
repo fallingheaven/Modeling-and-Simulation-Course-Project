@@ -1,0 +1,25 @@
+{
+  "arm": "JSoff",
+  "seed": 42069,
+  "blocks": 290,
+  "avg": -190.20344827586206,
+  "early": 95,
+  "first": 1,
+  "rolling170": 279,
+  "last50": -174.94,
+  "early_last50": 46,
+  "last10": -170.2,
+  "max10": -167.79999999999998,
+  "fixed0": 64,
+  "fixedend": 64,
+  "fixedfirst": 64,
+  "changed": null,
+  "files": {
+    "models": "0079f2c813b0a0172817604eb828a1ce36c344a0f7ea8e9d0ff5d4f4a0ddccf2",
+    "fixed": "d05f6cb598a123e8c3248eff719fdaa44103a76cc1b8aba988ae5270db7b888c",
+    "actions": "f5a17cefd9dd376c58fb60d0df55c467e9cfbe0c3a871487401267db5acc13f0"
+  },
+  "source": "f249dd3e72eb6a25b1d6b60af91a02ddc08b9d43ecf57179b1230284a0675cf2",
+  "extended_marks": true,
+  "evaluator": "96a655b6ad1cd6a20515d0ce79aeb9db110984e1a36c345a5424f7d99213a382"
+}

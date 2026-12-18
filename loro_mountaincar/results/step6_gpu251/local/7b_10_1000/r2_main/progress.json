@@ -1,0 +1,20 @@
+{
+  "arm": "7b_10_1000",
+  "size": "7b",
+  "episodes": 10,
+  "offline_steps": 1000,
+  "seed": 42069,
+  "online_seed": 52069,
+  "segment": 2,
+  "mode": "main",
+  "online_blocks": 290,
+  "target_update_interval": 200,
+  "status": "complete",
+  "completed": 290,
+  "grad_step": 116484,
+  "first_online": -200.0,
+  "checkpoint_sha256": "c78915b56471cc4dabf622248065ee765fd6871cd225a03e076989dad0f4d4e0",
+  "curve_sha256": "cbefd5e82d6401629ef4ad2f0f1c89764d04e0163fda03775b64b48f7fc2d128",
+  "score": -60000.0,
+  "model_sha256": "e463baf42e80e0347e5e14b3902c1b870362bd01b87dae4337c51c8bd5a60457"
+}

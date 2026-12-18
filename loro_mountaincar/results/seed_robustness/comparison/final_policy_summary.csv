@@ -1,0 +1,4 @@
+pretrain_seed,fixed_start_trials,fixed_start_successes,fixed_start_mean_return,fixed_start_mean_peak
+42069,64,64,-129.984375,0.5284416330978274
+42070,64,64,-131.40625,0.5289975227788091
+42071,64,64,-126.359375,0.5263582319021225

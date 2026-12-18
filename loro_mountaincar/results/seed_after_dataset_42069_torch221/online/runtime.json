@@ -1,0 +1,46 @@
+{
+  "fingerprint": {
+    "files": {
+      "train.py": "6e1a4f80dcd305b3bb42568d6c05a902e059222327cc529ec5845fe3ae271e41",
+      "experiment_state.py": "aae0425be901841ef4b9b37fa0228cd052443e8f5a355eea0285e665402cec2e",
+      "dataset_utils.py": "2b3768da4ce516ba9f071b1c12d706f311113fa9cb00fa1c36df35b90b44f132",
+      "mountaincar_core.py": "8752838226081ad793f470971e49bd3e9dbcdb9812304d7868c7ef863b35dd6a",
+      "dataset": "1f7cf717b310655fa697fb4194a259e49559402a95f9271d13c98c4c22e8c2f2"
+    },
+    "versions": {
+      "torch": "2.2.1+cu121",
+      "d3rlpy": "2.6.1",
+      "gymnasium": "0.29.1",
+      "numpy": "1.26.4",
+      "scipy": "1.12.0"
+    },
+    "torch_threads": 1,
+    "resolved_device": "cuda:0",
+    "python": "3.10.22",
+    "os": "Windows-10-10.0.26200-SP0",
+    "gpu": "NVIDIA GeForce RTX 4090",
+    "cuda_runtime": "12.1",
+    "cudnn": 8801,
+    "matmul_tf32": false,
+    "cudnn_tf32": true,
+    "deterministic_algorithms": false,
+    "runner": "629faba51f657f1d6098b8cbd3ab4901b7bcae700756298d55020525ac13b350",
+    "blocks_per_round": 5990,
+    "prefix_length": 290,
+    "pretrained_model": {
+      "path": "results\\seed_after_dataset_42069_torch221\\offline\\models\\MountainCar_ddqn_pretrain_7b_3000_steps_10.pkl",
+      "sha256": "7d407a925304c1cdbeb554a2440aa86c834f81f13f188715e43a204672af8039"
+    }
+  },
+  "model_class": "DoubleDQN",
+  "optimizer": "Adam",
+  "effective_target_update_interval": 200,
+  "batch_size": 256,
+  "gamma": 0.99,
+  "learning_rate": 5e-05,
+  "device": "cuda:0",
+  "environment": "MountainCar-v0",
+  "time_limit": 200,
+  "model_grad_step_at_entry": 3000,
+  "completed_blocks_at_entry": 0
+}

@@ -1,0 +1,15 @@
+{
+  "arm": "JSon",
+  "seed": 42071,
+  "online_seed": 52071,
+  "online_blocks": 290,
+  "target_update_interval": 200,
+  "status": "complete",
+  "completed": 290,
+  "grad_step": 60742,
+  "first_online": -200.0,
+  "checkpoint_sha256": "c1d8d4e46cd01a0564c7f84411691bbec01222b564aaa24b27693644ad3e1b3b",
+  "curve_sha256": "0538746796d15b1ba1b617eb23ae8353c399f47bfd809faa27b0fd5794c5a6bc",
+  "score": -51502.0,
+  "model_sha256": "8a184ec00a5adb34b048433a78356b4016aa54535bfd1e72a54c303fc95836fa"
+}

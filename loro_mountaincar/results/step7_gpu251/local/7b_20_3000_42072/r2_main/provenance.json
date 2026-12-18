@@ -1,0 +1,64 @@
+{
+  "config": {
+    "arm": "7b_20_3000",
+    "size": "7b",
+    "episodes": 20,
+    "offline_steps": 3000,
+    "seed": 42072,
+    "online_seed": 52072,
+    "segment": 2,
+    "mode": "main",
+    "online_blocks": 280,
+    "target_update_interval": 200
+  },
+  "fingerprint": {
+    "files": {
+      "train.py": "6e1a4f80dcd305b3bb42568d6c05a902e059222327cc529ec5845fe3ae271e41",
+      "experiment_state.py": "aae0425be901841ef4b9b37fa0228cd052443e8f5a355eea0285e665402cec2e",
+      "dataset_utils.py": "2b3768da4ce516ba9f071b1c12d706f311113fa9cb00fa1c36df35b90b44f132",
+      "mountaincar_core.py": "8752838226081ad793f470971e49bd3e9dbcdb9812304d7868c7ef863b35dd6a"
+    },
+    "versions": {
+      "torch": "2.5.1+cu121",
+      "d3rlpy": "2.6.1",
+      "gymnasium": "0.29.1",
+      "numpy": "2.2.6"
+    },
+    "torch_threads": 16,
+    "runner": "70b402ab3e7afe967ea30a071846d694820ab66a49e2f16ae7c2e61a2399abe3",
+    "resolved_device": "cuda:0",
+    "boundary_lib": "28a3def6f337b5d709a4c826ddbf8adc273f519e4ba9a1ba1935e9ea08e46eb9",
+    "short_lib": "62237efbc175ac3496e0ea6322a46763f8ec8c59b023912ee5b3db7472764a3b",
+    "prepare_lib": "991553728c8e2c8cbd05475bad8cda284fab9b92a7de3966d670f601eba61364",
+    "offline_record_sha256": "63abe282ab0b511375fa20d2d8a4b6423973fd4a226558d45555e4a41db8a60f",
+    "initial_sha256": "f2dba76f6217734e787fcbc21bba2f4dbcc6de6d6e94451ccce52875a70d71b2",
+    "parent_sha256": "143d19f72e3050c778922d3cade81e85ae0150499e1a6173bb3ab2113d9fc5c2"
+  },
+  "start_step": 58742,
+  "initial_returns": [
+    -200.0,
+    -200.0,
+    -200.0,
+    -200.0,
+    -200.0,
+    -200.0,
+    -200.0,
+    -200.0,
+    -200.0,
+    -200.0,
+    -200.0,
+    -200.0,
+    -200.0,
+    -200.0,
+    -200.0,
+    -200.0,
+    -200.0,
+    -200.0,
+    -200.0,
+    -200.0
+  ],
+  "buffer_count": 0,
+  "start_rng": "8189742eab7732086201251b099616b8b899ff42b0908ba6df1fec8a98052ac7",
+  "ready_rng": "298538c61a0ab9dd16540a44fac94e4c361a27b94e9c8feca8e701177dec0db2",
+  "start_model_sha256": "63cdbc4c128b71c20d5cd9937c10121bd9e18e5043a03b143630527c535f3a38"
+}

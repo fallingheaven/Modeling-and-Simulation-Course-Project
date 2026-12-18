@@ -1,0 +1,6 @@
+{
+  "source": "duongnhatthang/LORO-legacy coverage b6c307ff25234776f4218d31a4500772a029eb87",
+  "relative_path": "models/MountainCar_ddqn_pretrain_7b_3000_steps_10.pkl",
+  "local_path": "results\\device_control\\pretrain_cuda_seed42069\\model.d3",
+  "sha256": "b7a6f142d5e13f6f96e43efe6aee711a2a90159a351160343235df5724d578fd"
+}

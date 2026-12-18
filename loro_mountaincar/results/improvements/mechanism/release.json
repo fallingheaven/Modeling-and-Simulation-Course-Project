@@ -1,0 +1,56 @@
+{
+  "online": {
+    "curves": 280,
+    "mean_interaction": 50.376,
+    "mean_primary": 0.1699999999999998
+  },
+  "rollouts": {
+    "steps": 10777155,
+    "seen": 956,
+    "aliased": 45,
+    "models": 911
+  },
+  "documents": {
+    "links": 97,
+    "pages": 6,
+    "files": {
+      "docs/MountainCar复现与改进最终报告.md": "07778c37c7a9da6a8d0f8bfc5d5fb368f19867a0ae82e8136cb2b438098fd30a",
+      "loro_mountaincar/results/improvements/mechanism/REPORT.zh-CN.md": "5a36fe3e90b88c29b9893eed6a8c71fdd942db7ad73c9a50c3c29cfe425f43c0",
+      "loro_mountaincar/results/improvements/mechanism/全部实验索引.md": "a6cf43559898c3537f4ea6c5e3b9dcb1fde37f2d345a09cae4a470c352380da8",
+      "loro_mountaincar/results/improvements/mechanism/REPRODUCE.zh-CN.md": "9e2c8f694ca203b6ea53651dbf658c21ba1ac24712c6646006a675e1e09b2eee",
+      "loro_mountaincar/results/improvements/mechanism/design.zh-CN.md": "b02170553047936220210537e30ea86ca78b2f1a18c7515f08f392b2e50488bd",
+      "loro_mountaincar/results/improvements/mechanism/direction.zh-CN.md": "c33aa6ed70f1ec2fbc77cccd2aa95048e31f0c130ee12fb9412fc8445b0b0544",
+      "loro_mountaincar/results/improvements/mechanism/starts320.zh-CN.md": "aaf35e9cf8a29f0b5b84050ba08846ebc799b1564a1f2fc3e0a597ffe0800e9f",
+      "docs/MountainCar轨迹回放.html": "6f1a79e5a4cb6bf9a7a6a9c0f479cf72fa0f8236eb64addc1859fbd66cec71d8",
+      "output/pdf/MountainCar复现与改进最终报告.pdf": "b938fee92621154adf6efc8b7e462cd17ee267baccb2d12f2344f812f50124f1",
+      "loro_mountaincar/results/improvements/mechanism/audit.json": "e53afa23371974601fe4c002e824b2917bed67aec1bf076decb2fd7a3869b5b1",
+      "loro_mountaincar/results/improvements/mechanism/direction/audit.json": "03cc8b5197e87e2b4a5d4bf36eeee96ed268c66ff67dd0c3e7b68ecf43258471",
+      "loro_mountaincar/results/improvements/mechanism/starts320/audit.json": "fdbffd5d750bf0c19ac909d8747e8fe88e157075d00a4c185a09094ae1a5a2a9",
+      "loro_mountaincar/results/improvements/mechanism/inventory/audit.json": "a25ad9afd4ca65482c567c104e7c0ce8053c5f3e94766858a79591d6714c5a52",
+      "loro_mountaincar/results/improvements/mechanism/figures/index.json": "d5c6263de09c21e6db539e5e620a07732287c15328390f1977bf89df14b2763e",
+      "loro_mountaincar/results/improvements/mechanism/figures/matched.png": "97eda68ae9669143f2cc22875521221b65ebdf6e29e9679e9245167ab910c751",
+      "loro_mountaincar/results/improvements/mechanism/figures/behavior.png": "607550f576bbcbfef5ec613376a63505797adb70d5e6721e33f515ad00a40ab9",
+      "loro_mountaincar/results/improvements/mechanism/figures/adam.png": "9af781a2d1e42d758727a171ea347116f7f4efa6256edeaf1d0c8ba0592c76f8",
+      "loro_mountaincar/results/improvements/mechanism/figures/handoff.png": "59507fed6cc13902672af4b2b08b4470713fbbe1c790f21d0c2e7102d9da0df4",
+      "loro_mountaincar/results/improvements/mechanism/figures/example.png": "410de7b297aa4351cd1e7aec04d7dcad53ece70839a11779f5436e116b5d8138",
+      "loro_mountaincar/reset_adam.py": "d138376b930b3a76097011de55a084bf2ee1c625c37334c9b6360a159392d7b1",
+      "loro_mountaincar/launch_adam.py": "3544fd6959448c8ee96764abf7518ab67d7ce7ccef236ecc98f2779304b17d61",
+      "loro_mountaincar/replay_mechanism.py": "ff854bbb1b4f990228e2444a2ae3a87649dfe743b964daa4914e0279c4d25125",
+      "loro_mountaincar/mechanism_metrics.py": "c57ccbdd7e8178d067dfb94970cdcd902447f9fd22b79d812788e7534129b33f",
+      "loro_mountaincar/summarize_mechanism.py": "40dd2b7cf66b3b3a3ac7c0f31246e7e1c3f81a4454aad914da018a0f67252078",
+      "loro_mountaincar/probe_policy_direction.py": "957d70c63b6cfd2eed96451b000f48975c9a424760e0585656b5d798e9cf1b78",
+      "loro_mountaincar/check_adam_starts.py": "eca17166b163067a5a76b0ce1bbca623e10ae58b25ba4655214e23d6781d4420",
+      "loro_mountaincar/make_mechanism_inventory.py": "6dc191a3406b4b315b1cb8620dc4f46e00709459053bf2d43a9aeba43d235ac6",
+      "loro_mountaincar/mechanism_results.py": "593184dce17eccce31ffdd96592e0933dee2b94e96bb2c45dd267558f3f2b262",
+      "loro_mountaincar/plot_mechanism.py": "2d0f5ceae10dce0af62dd8d6e052067a8b06ea367ea29bd48a84e39d9bde3a69",
+      "loro_mountaincar/make_motion_player.py": "ea6f5bda591143f04a85aa3240037778ceea5e9788960220e9f936d2db74d05e",
+      "loro_mountaincar/check_motion_player.cjs": "d9de2db7fb867a328ae0ae986a42c6de8d169a6c594b06bb00ac4b2cbb9aa04a",
+      "loro_mountaincar/templates/mountaincar_tracks.html": "26ee1668422d937bbc1322575d6c11ff5605ab3ff0ae72c79c9bf33be7737385",
+      "loro_mountaincar/build_mechanism_report.py": "32b9d924b742031345cd4b35ef1cd91fb629aedfc295cce58b44e7b168616fbe",
+      "loro_mountaincar/write_mechanism_reports.py": "666358e9e46a633d167ff594bba71351427433767baa900b3681c61fb77ec26c",
+      "loro_mountaincar/verify_mechanism_release.py": "2587d14d1cbc3d6e90ff69611c31f80361d65320a0201b156b8f6283a9ca2a0d",
+      "loro_mountaincar/tests/test_mechanism.py": "11324ba7ade8dcbec6301a7dac5a79fc7b5a90d3454e66fd8a7cc9b9e95c8fa4",
+      "loro_mountaincar/tests/test_motion_browser.cjs": "10942cdfc79331d7f99a4bfc286e5f0993e9c5f36e605f3ad8d650b98c25f31f"
+    }
+  }
+}

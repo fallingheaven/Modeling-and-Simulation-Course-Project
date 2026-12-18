@@ -218,3 +218,24 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local experiment environments and binary training state
+.conda/
+d3rlpy_logs/
+**/models/
+checkpoint.pkl
+checkpoint.tmp
+*.d3
+outputs_smoke*/
+.test_runs*/
+.runs/
+
+# Local previews, restart archives and saved networks. Keep the published
+# MountainCar datasets in data/ and the checksums in baselines/.
+/tmp/
+/loro_mountaincar/baselines/*_artifacts.zip
+/loro_mountaincar/baselines/*/model/
+*.pt
+*.pth
+*.safetensors
+*.ckpt

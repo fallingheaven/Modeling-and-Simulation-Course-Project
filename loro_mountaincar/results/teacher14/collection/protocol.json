@@ -1,0 +1,150 @@
+{
+  "versions": {
+    "torch": "2.5.1+cu121",
+    "transformers": "4.51.3",
+    "accelerate": "1.6.0",
+    "safetensors": "0.5.3",
+    "tokenizers": "0.21.1",
+    "bitsandbytes": "0.45.5",
+    "huggingface-hub": "0.31.1",
+    "numpy": "2.2.6",
+    "gymnasium": "0.29.1"
+  },
+  "device": "NVIDIA GeForce RTX 4090",
+  "quantization": "bitsandbytes int8, threshold 6.0",
+  "compute": "float16",
+  "attention": "sdpa",
+  "training": false,
+  "repeat_penalty": 1.05,
+  "example_user": "The car is positioned at -0.541, with a velocity of 0.000 towards the left.\nThink step by step.",
+  "batch_size": 10,
+  "groups": 3,
+  "group_zero": "pretraining",
+  "others": "held out",
+  "seed": 42069,
+  "max_steps": 200,
+  "generation": {
+    "max_new_tokens": 2000,
+    "do_sample": true,
+    "top_p": 0.6,
+    "top_k": 0,
+    "temperature": 0.9
+  },
+  "rng": "reset torch CPU and CUDA to 42069 + group * 200 + step - 1 per arm",
+  "parser": "last decimal in decoded prompt + completion, invalid means coast",
+  "reference": {
+    "mountaincar_translator.py": "bfed5b3bd1cbd2cfb4b3381b8ef6d9679a0c913180395e9000dbb8fd17fd5ccc",
+    "translation_agent.py": "91dc473ba22d4d91eb7ec972b45477f3c73d50afdc3bfcbc9ac24a82b0438c71",
+    "llamagym_agent.py": "e339a651a24585213fe74e3065dcc9e95cf8c1a41830fd4a56005f5dd991e28e",
+    "llm_main.py": "a70147f88c6774ca92a61e2a251b02e06f949a364e7a7300d81e3351257e0e18"
+  },
+  "model": "Qwen/Qwen2.5-14B-Instruct",
+  "weights": {
+    "LICENSE": {
+      "Path": "LICENSE",
+      "Size": 11343,
+      "Sha256": "832dd9e00a68dd83b3c3fb9f5588dad7dcf337a0db50f7d9483f310cd292e92e",
+      "Revision": "1b2c9168ec2dcdbed2d1d72a8c3bb6c58c3c6e49"
+    },
+    "config.json": {
+      "Path": "config.json",
+      "Size": 663,
+      "Sha256": "0f2085dbbe2ee251bd6a6a0797d84a6ce34436044d629aa3cba793b43d311a9e",
+      "Revision": "d9497be5684389fd01e9698c4c5eed4ec7feb18d"
+    },
+    "generation_config.json": {
+      "Path": "generation_config.json",
+      "Size": 242,
+      "Sha256": "ea35dfb6fc5051b01114f9b995820d55dab01ed33ee490f6378b442af82c09f9",
+      "Revision": "e86bd182eee93ec574df17f77bb9c385b72410fe"
+    },
+    "merges.txt": {
+      "Path": "merges.txt",
+      "Size": 1671839,
+      "Sha256": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3",
+      "Revision": "e86bd182eee93ec574df17f77bb9c385b72410fe"
+    },
+    "model.safetensors.index.json": {
+      "Path": "model.safetensors.index.json",
+      "Size": 47472,
+      "Sha256": "46627f7a9e851d9cede6a7a4c49999082148ced9c22d2b9cfaaa5ba8b65dc68f",
+      "Revision": "e86bd182eee93ec574df17f77bb9c385b72410fe"
+    },
+    "tokenizer.json": {
+      "Path": "tokenizer.json",
+      "Size": 7031645,
+      "Sha256": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+      "Revision": "e86bd182eee93ec574df17f77bb9c385b72410fe"
+    },
+    "tokenizer_config.json": {
+      "Path": "tokenizer_config.json",
+      "Size": 7305,
+      "Sha256": "5b5d4f65d0acd3b2d56a35b56d374a36cbc1c8fa5cf3b3febbbfabf22f359583",
+      "Revision": "3b93df58fef7e83a66f8418f5a0384a66a9af42e"
+    },
+    "vocab.json": {
+      "Path": "vocab.json",
+      "Size": 2776833,
+      "Sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910",
+      "Revision": "e86bd182eee93ec574df17f77bb9c385b72410fe"
+    },
+    "model-00001-of-00008.safetensors": {
+      "Path": "model-00001-of-00008.safetensors",
+      "Size": 3885154816,
+      "Sha256": "b477be7572f0ab3ae3cbba38d508cc33e70600b2045669c4ad848051c3432094",
+      "Revision": "e86bd182eee93ec574df17f77bb9c385b72410fe"
+    },
+    "model-00002-of-00008.safetensors": {
+      "Path": "model-00002-of-00008.safetensors",
+      "Size": 3995327992,
+      "Sha256": "eb356aacae443e30f52712b1e98fadf206976365e2f5ee886321b0bb38c7cea8",
+      "Revision": "e86bd182eee93ec574df17f77bb9c385b72410fe"
+    },
+    "model-00003-of-00008.safetensors": {
+      "Path": "model-00003-of-00008.safetensors",
+      "Size": 3995328080,
+      "Sha256": "cee9dbdf738ce61adb21c70ad5c5585747caaab6457c9ffc3bfa20d73127c2c6",
+      "Revision": "e86bd182eee93ec574df17f77bb9c385b72410fe"
+    },
+    "model-00004-of-00008.safetensors": {
+      "Path": "model-00004-of-00008.safetensors",
+      "Size": 3995338432,
+      "Sha256": "b1201a6edcac8ef96a37040524fe37a5a84e446513ed40491e764a37302385fa",
+      "Revision": "e86bd182eee93ec574df17f77bb9c385b72410fe"
+    },
+    "model-00005-of-00008.safetensors": {
+      "Path": "model-00005-of-00008.safetensors",
+      "Size": 3979624824,
+      "Sha256": "fbbda3cdee31895d0c57d617449af5579d219df34f3d63f7a23acbfe7fb0a647",
+      "Revision": "e86bd182eee93ec574df17f77bb9c385b72410fe"
+    },
+    "model-00006-of-00008.safetensors": {
+      "Path": "model-00006-of-00008.safetensors",
+      "Size": 3995328080,
+      "Sha256": "f7ac652aa101717c97cfeccf5109985cca5b04529b57d3f4d2ec7a802266296b",
+      "Revision": "e86bd182eee93ec574df17f77bb9c385b72410fe"
+    },
+    "model-00007-of-00008.safetensors": {
+      "Path": "model-00007-of-00008.safetensors",
+      "Size": 3995328080,
+      "Sha256": "e9115e615b575acb6e8b3a06524b32cbf7f680f07517125e4334f62c3f4acb0d",
+      "Revision": "e86bd182eee93ec574df17f77bb9c385b72410fe"
+    },
+    "model-00008-of-00008.safetensors": {
+      "Path": "model-00008-of-00008.safetensors",
+      "Size": 1698703696,
+      "Sha256": "a77f603d8368749c19d3ac9cf2a300e476edcc794ea41af8e473ee12935eadb8",
+      "Revision": "e86bd182eee93ec574df17f77bb9c385b72410fe"
+    }
+  },
+  "prompt": "You are an expert-level game player. In the Mountain Car game, you control a car placed stochastically at the bottom of a sinusoidal valley. The only possible actions are the accelerations that can be applied to the car in either direction. The goal of the game is to strategically accelerate the car to reach the goal state on top of the right hill as quickly as possible. The episode ends if either the car reaches the goal position on top of the right hill or the length of the episode is 200. The goal is to reach the flag placed on top of the right hill as quickly as possible. Type '1' to accelerate to the left, '2' to not accelerate, or '3' to accelerate to the right.Ensure you only provide the action number from the valid action list, i.e., [1, 2, 3].",
+  "baseline": "332e2e6db22ee0c12cd58c497bda99006c09f3f18b1a3e0971d2eb52330effe2",
+  "selection": "3a48d6304f625f431435ac381cf703ac3f4f63c5b56051e04a9892d922b4b14d",
+  "source": {
+    "prompt_pair.py": "bb8a3a7afbed40e01cdbe7dbf00d2a202fa1ba2fe0f6a88a8ab3f6d31b4c988e",
+    "collect_prompt_pair.py": "4092755fdcc8362bed0df1d8828b3931f385996b99d7d5b7406713c938674162",
+    "mountaincar_core.py": "8752838226081ad793f470971e49bd3e9dbcdb9812304d7868c7ef863b35dd6a",
+    "teacher14_common.py": "902104fbe9ef1f62081989e1424258fa37035e8980a421a836516bf461c6dd05",
+    "collect_teacher14.py": "fde77505e45145eb47d349e766fe0f5c9cc90dc66fed2d24df60ca5e602fe9ba"
+  }
+}

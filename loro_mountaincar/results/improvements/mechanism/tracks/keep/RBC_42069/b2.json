@@ -1,0 +1,10 @@
+{
+  "code": "ff854bbb1b4f990228e2444a2ae3a87649dfe743b964daa4914e0279c4d25125",
+  "kind": "keep",
+  "arm": "RBC",
+  "seed": 42069,
+  "block": 2,
+  "model": "results/improvements/train/RBC_42069/b270/models/b2.d3",
+  "sha256": "9b0ab5a59438ee25b29014eb429b5c77faeaf279d327e989f66fb7f49cd38f37",
+  "table": "e5a17a081bb32d29b6c3f68b9d9073bd7a0b5fa6004d82ecbb3e739011a470d5"
+}

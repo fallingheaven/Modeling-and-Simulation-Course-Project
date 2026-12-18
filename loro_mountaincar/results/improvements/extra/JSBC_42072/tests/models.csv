@@ -1,0 +1,14 @@
+arm,seed,block,scheduled,first_event,rolling_event,sha256,path,updates
+JSBC,42072,0,1,0,0,25830903e26ad7ce61bc928a2dcfd3c406a6bb627e1c8d61a9713af08864b271,results/improvements/extra/JSBC_42072/run/models/b0.d3,3000
+JSBC,42072,1,1,1,0,25830903e26ad7ce61bc928a2dcfd3c406a6bb627e1c8d61a9713af08864b271,results/improvements/extra/JSBC_42072/run/models/b1.d3,3000
+JSBC,42072,2,0,0,0,cf5fdd1fa10380f19280076f03c5168e88b75145de4c47824f5826d805058717,results/improvements/extra/JSBC_42072/run/models/b2.d3,3142
+JSBC,42072,3,0,0,0,bd03fae5b2fae74f7885b2517cd65a35c6af6efcf9e277eb5dd4ad237bb0bcf2,results/improvements/extra/JSBC_42072/run/models/b3.d3,3342
+JSBC,42072,5,0,0,0,a47a950d30e16fc16c80b5d1273c52aa7de1a07aae9142172ddef5ae60b86b4d,results/improvements/extra/JSBC_42072/run/models/b5.d3,3742
+JSBC,42072,10,1,0,1,7cc1309a5abff2d05f959facb82431d80a1bf983733a0f7f94ce2ba1b57f5c54,results/improvements/extra/JSBC_42072/run/models/b10.d3,4742
+JSBC,42072,20,0,0,0,d04d75f9c70f87d6c4aa7148504d6739a46eb79fa57869fe5e683f01880df316,results/improvements/extra/JSBC_42072/run/models/b20.d3,6742
+JSBC,42072,50,1,0,0,8b0d601d7fd37697a7dd183e7bb635aeb42a1f1e26341cf50d8f0ba5dacb8e44,results/improvements/extra/JSBC_42072/run/models/b50.d3,12742
+JSBC,42072,100,1,0,0,2c08267aee3752dddc7095111fe67a37777d4855d85bba1381a85f3a9a2c08f1,results/improvements/extra/JSBC_42072/run/models/b100.d3,22742
+JSBC,42072,150,0,0,0,a8c49d0dd26f2ee9471c9b324dc893a25d8450c91d312ebf79c2af5c20327eaa,results/improvements/extra/JSBC_42072/run/models/b150.d3,32742
+JSBC,42072,200,1,0,0,86336a868549089df8f2aca0bfcf6d6e87c4637f453d0a26259598a42a996359,results/improvements/extra/JSBC_42072/run/models/b200.d3,42742
+JSBC,42072,250,0,0,0,887a40fbd0e77ae08d340820941fd0c934293afed8cadaa9a6f4aa8d1094987e,results/improvements/extra/JSBC_42072/run/models/b250.d3,52742
+JSBC,42072,290,1,0,0,15f487ee06572bee2a2a2070ab19c128d73abc707cd4580ebbe1c6db9372728a,results/improvements/extra/JSBC_42072/run/models/b290.d3,60742

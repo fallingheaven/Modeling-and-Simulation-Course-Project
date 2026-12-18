@@ -1,0 +1,10 @@
+{
+  "code": "ff854bbb1b4f990228e2444a2ae3a87649dfe743b964daa4914e0279c4d25125",
+  "kind": "reset",
+  "arm": "RBC",
+  "seed": 42069,
+  "block": 200,
+  "model": "results/improvements/mechanism/reset/RBC_42069/models/b200.d3",
+  "sha256": "dacb07fefc2ca2d7dca82f0c6674e72ed6edc21dce00e590d57ac71580c9a580",
+  "table": "a7c54b341f540a0f31065aed268fc1991efa7e09685070fcdd70204a6d2004d7"
+}

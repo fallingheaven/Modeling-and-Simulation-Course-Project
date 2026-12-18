@@ -1,0 +1,3 @@
+pretrain_device,fixed_start_trials,fixed_start_successes,fixed_start_mean_return,fixed_start_mean_peak
+CPU,64,0,-200.0,-0.2619133209809661
+CUDA,64,64,-129.984375,0.5284416330978274

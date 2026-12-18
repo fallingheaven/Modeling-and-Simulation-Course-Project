@@ -1,0 +1,64 @@
+{
+  "config": {
+    "arm": "7b_20_1000",
+    "size": "7b",
+    "episodes": 20,
+    "offline_steps": 1000,
+    "seed": 42073,
+    "online_seed": 52073,
+    "segment": 3,
+    "mode": "main",
+    "online_blocks": 280,
+    "target_update_interval": 200
+  },
+  "fingerprint": {
+    "files": {
+      "train.py": "6e1a4f80dcd305b3bb42568d6c05a902e059222327cc529ec5845fe3ae271e41",
+      "experiment_state.py": "aae0425be901841ef4b9b37fa0228cd052443e8f5a355eea0285e665402cec2e",
+      "dataset_utils.py": "2b3768da4ce516ba9f071b1c12d706f311113fa9cb00fa1c36df35b90b44f132",
+      "mountaincar_core.py": "8752838226081ad793f470971e49bd3e9dbcdb9812304d7868c7ef863b35dd6a"
+    },
+    "versions": {
+      "torch": "2.5.1+cu121",
+      "d3rlpy": "2.6.1",
+      "gymnasium": "0.29.1",
+      "numpy": "2.2.6"
+    },
+    "torch_threads": 16,
+    "runner": "70b402ab3e7afe967ea30a071846d694820ab66a49e2f16ae7c2e61a2399abe3",
+    "resolved_device": "cuda:0",
+    "boundary_lib": "28a3def6f337b5d709a4c826ddbf8adc273f519e4ba9a1ba1935e9ea08e46eb9",
+    "short_lib": "62237efbc175ac3496e0ea6322a46763f8ec8c59b023912ee5b3db7472764a3b",
+    "prepare_lib": "991553728c8e2c8cbd05475bad8cda284fab9b92a7de3966d670f601eba61364",
+    "offline_record_sha256": "b45b2cc000e0f83e7277afb8608084404a510315bcca75f9a98966a90d145874",
+    "initial_sha256": "76cc3bb573e278d61b680d8cc520275476090452d2f4e4606c4d9c2daa2bd416",
+    "parent_sha256": "0e1dde6f55e93984a3e1af60b9c0c3833a86bc3b36ccd9d6be1344ec4d6fed91"
+  },
+  "start_step": 112484,
+  "initial_returns": [
+    -200.0,
+    -200.0,
+    -200.0,
+    -200.0,
+    -200.0,
+    -200.0,
+    -200.0,
+    -200.0,
+    -200.0,
+    -200.0,
+    -200.0,
+    -200.0,
+    -200.0,
+    -200.0,
+    -200.0,
+    -200.0,
+    -200.0,
+    -200.0,
+    -200.0,
+    -200.0
+  ],
+  "buffer_count": 0,
+  "start_rng": "d5067c74b4860d6cff568f3a741634f656de1161ece28e52ecc63df7ea0ae898",
+  "ready_rng": "8696d48d74f491f45052e80129db3d093211a4af52c05bf994c35cc702051dcc",
+  "start_model_sha256": "85b6ec199a238778507fce43daf1728fec2c0e94e89d55f66d9d4894dd1677aa"
+}

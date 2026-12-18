@@ -1,0 +1,82 @@
+{
+  "status": "complete",
+  "seed_scope": "42069 base seed; 42069-42073 online seeds",
+  "conditions": [
+    {
+      "condition": "LORO shared",
+      "starts": 1,
+      "rounds": 5,
+      "cumulative_return_mean": -60000.0,
+      "cumulative_return_sample_std": 0.0,
+      "first_improved_episode": NaN,
+      "improved_points": 0,
+      "final_10_mean": -200.0,
+      "target_update_interval": 200
+    },
+    {
+      "condition": "LORO reload",
+      "starts": 1,
+      "rounds": 5,
+      "cumulative_return_mean": -59555.6,
+      "cumulative_return_sample_std": 608.8893988237932,
+      "first_improved_episode": 153.0,
+      "improved_points": 65,
+      "final_10_mean": -193.26,
+      "target_update_interval": 200
+    },
+    {
+      "condition": "LORO-mix",
+      "starts": 1,
+      "rounds": 5,
+      "cumulative_return_mean": -60000.0,
+      "cumulative_return_sample_std": 0.0,
+      "first_improved_episode": NaN,
+      "improved_points": 0,
+      "final_10_mean": -200.0,
+      "target_update_interval": 1000
+    },
+    {
+      "condition": "On-policy",
+      "starts": 1,
+      "rounds": 5,
+      "cumulative_return_mean": -59951.8,
+      "cumulative_return_sample_std": 107.77847651549068,
+      "first_improved_episode": 15.0,
+      "improved_points": 11,
+      "final_10_mean": -200.0,
+      "target_update_interval": 1000
+    }
+  ],
+  "paired_comparisons": [
+    {
+      "candidate": "LORO reload",
+      "control": "LORO-mix",
+      "candidate_minus_control_mean": 444.4,
+      "positive_rounds": 2,
+      "zero_rounds": 3,
+      "negative_rounds": 0,
+      "screening_pass": false
+    },
+    {
+      "candidate": "LORO reload",
+      "control": "On-policy",
+      "candidate_minus_control_mean": 396.2,
+      "positive_rounds": 2,
+      "zero_rounds": 2,
+      "negative_rounds": 1,
+      "screening_pass": false
+    },
+    {
+      "candidate": "LORO-mix",
+      "control": "On-policy",
+      "candidate_minus_control_mean": -48.2,
+      "positive_rounds": 0,
+      "zero_rounds": 4,
+      "negative_rounds": 1,
+      "screening_pass": false
+    }
+  ],
+  "shared_vs_reload_first_round_equal": true,
+  "shared_rounds_correlated": true,
+  "known_confound": "LORO inherits pretraining target interval 200; loro-mix and on-policy use 1000"
+}

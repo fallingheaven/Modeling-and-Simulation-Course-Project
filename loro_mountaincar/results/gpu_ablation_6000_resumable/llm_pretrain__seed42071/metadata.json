@@ -1,0 +1,65 @@
+{
+  "config": {
+    "method": "loro",
+    "env_id": "MountainCar-v0",
+    "episodes": 6000,
+    "pretrain_episodes": 10,
+    "pretrain_steps": 3000,
+    "pretrain_steps_per_epoch": 200,
+    "max_episode_len": 200,
+    "batch_size": 256,
+    "buffer_size": 100000,
+    "epsilon": 0.1,
+    "gamma": 0.99,
+    "learning_rate": 5e-05,
+    "pretrain_target_update_interval": 200,
+    "online_target_update_interval": 1000,
+    "evaluation_trials": 1,
+    "seed": 42071,
+    "runs": 5,
+    "independent_seeds": false,
+    "protocol": "author",
+    "device": "cuda",
+    "data_path": "data\\MountainCar_Qwen2.5-7B-Instruct_Neps_30_20250415095844.pkl",
+    "pretrained_model": "results\\seed_robustness\\pretrain_seed42071\\model.d3",
+    "output_dir": "results\\gpu_ablation_6000_resumable\\llm_pretrain__seed42071"
+  },
+  "fingerprint": {
+    "files": {
+      "train.py": "12d72b76842bed9179dc720843e4b7dfcbe27715379c775cf2f67e6bc0676001",
+      "experiment_state.py": "aae0425be901841ef4b9b37fa0228cd052443e8f5a355eea0285e665402cec2e",
+      "dataset_utils.py": "0503570370b627618bfc2f2d598540f014d50034e0306946d7cabee83deafddf",
+      "mountaincar_core.py": "8752838226081ad793f470971e49bd3e9dbcdb9812304d7868c7ef863b35dd6a",
+      "dataset": "1f7cf717b310655fa697fb4194a259e49559402a95f9271d13c98c4c22e8c2f2",
+      "pretrained_model": "1f7f160dd5f672147e9c4d305495f17ee1c3890ea3583992664abf78e7197352"
+    },
+    "versions": {
+      "torch": "2.5.1+cu121",
+      "d3rlpy": "2.6.1",
+      "gymnasium": "0.29.1",
+      "numpy": "2.2.6"
+    },
+    "torch_threads": 16,
+    "resolved_device": "cuda:0",
+    "runner": "6f2bb4ed0e794f5452d25fde927fd18e3ff56ab9a6b83fd43d6e8050e4d070de",
+    "external_pretrained_model": {
+      "path": "results\\seed_robustness\\pretrain_seed42071\\model.d3",
+      "metadata_path": "results\\seed_robustness\\pretrain_seed42071\\metadata.json",
+      "sha256": "1f7f160dd5f672147e9c4d305495f17ee1c3890ea3583992664abf78e7197352",
+      "data_sha256": "1f7cf717b310655fa697fb4194a259e49559402a95f9271d13c98c4c22e8c2f2",
+      "pretrain_seed": 42071,
+      "pretrain_episodes": 10,
+      "pretrain_steps": 3000,
+      "pretrain_device": "cuda:0"
+    }
+  },
+  "status": "complete",
+  "completed_runs": 1,
+  "resolved_device": "cuda:0",
+  "online_blocks": 5990,
+  "online_cumulative_return": -918451.0,
+  "last_100_mean": -130.04,
+  "last_500_mean": -124.716,
+  "model_path": "results\\gpu_ablation_6000_resumable\\llm_pretrain__seed42071\\models\\round_01.d3",
+  "model_sha256": "b36a2f953b112502eb8a759540465c3098a4eb9ab5fb9030f7d27f5c06480f35"
+}

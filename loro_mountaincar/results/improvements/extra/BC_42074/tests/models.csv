@@ -1,0 +1,8 @@
+arm,seed,block,scheduled,first_event,rolling_event,sha256,path,updates
+BC,42074,0,1,0,0,6a337b9c6c1dcf2c38697358dded1d6911bf5dbfaf612cb79cb507f7f2dd5597,results/improvements/extra/BC_42074/run/models/b0.d3,3000
+BC,42074,1,1,0,0,6a337b9c6c1dcf2c38697358dded1d6911bf5dbfaf612cb79cb507f7f2dd5597,results/improvements/extra/BC_42074/run/models/b1.d3,3000
+BC,42074,10,1,0,0,af1aa331d5a98dd4f9603a6436920d387affd04ae3be07adb1b5d3990a5d9ed1,results/improvements/extra/BC_42074/run/models/b10.d3,4742
+BC,42074,50,1,0,0,cc21149b26e2b72f087e19ae7312d9a10901bab887c814a2d5b3283f935fe179,results/improvements/extra/BC_42074/run/models/b50.d3,12742
+BC,42074,100,1,0,0,bd14f43be5e26c368c758f46ecc46510f2ea617262c6ad50c8b5dd4accd3f5e9,results/improvements/extra/BC_42074/run/models/b100.d3,22742
+BC,42074,200,1,0,0,646ed8abc39bb84402c828f64715fa5d9920ddf681c4b59288a7b6e5a4128e60,results/improvements/extra/BC_42074/run/models/b200.d3,42742
+BC,42074,290,1,0,0,e875ae77ef64a2598394090ce7fecfcdae1a0d9314f50e4c3a87927d29e0bc2c,results/improvements/extra/BC_42074/run/models/b290.d3,60742

@@ -1,0 +1,16 @@
+arm,seed,block,scheduled,first_event,rolling_event,sha256,path,updates
+D,42073,0,1,0,0,70d44fde6243a0a04572a6f79aed20aa50547ffd3de148e65000a0c2739ba457,results/improvements/train/D_42073/b290/models/b0.d3,3000
+D,42073,1,1,0,0,70d44fde6243a0a04572a6f79aed20aa50547ffd3de148e65000a0c2739ba457,results/improvements/train/D_42073/b290/models/b1.d3,3000
+D,42073,2,0,0,0,0e710a144b43d635243974fa48610c3df7f31d68075cb1803a606d8924e107ad,results/improvements/train/D_42073/b290/models/b2.d3,3142
+D,42073,3,0,0,0,b8845bbd4ef89ad575769cf753f92e30490aeeebca5f12c9b10a963815d9f064,results/improvements/train/D_42073/b290/models/b3.d3,3342
+D,42073,5,0,0,0,a654969220a6f966d807946dbac83d7bbcacc8747e6b28266062afbeaf485a35,results/improvements/train/D_42073/b290/models/b5.d3,3742
+D,42073,10,1,0,0,8931ff5724a77bb3aaaab163e2a9d2b735df0a496e24bc4cd871c419eb5e8e0e,results/improvements/train/D_42073/b290/models/b10.d3,4742
+D,42073,20,0,0,0,0be70814ffe7cc8bd136d298048d0e922cb019dd685ab35cdf9f678537a15262,results/improvements/train/D_42073/b290/models/b20.d3,6742
+D,42073,50,1,0,0,5364dd45074b814542cc7975678c1a5702d2b563035c3b1042e9a2dbd03f49ba,results/improvements/train/D_42073/b290/models/b50.d3,12742
+D,42073,100,1,0,0,47f2b16d3b72b3999bb5b486925fffa4fa7df347f3c1e8f923ee57c712070fd0,results/improvements/train/D_42073/b290/models/b100.d3,22742
+D,42073,138,0,1,0,6bae7aa697a63808b9599758fc7e8a276999c2c23f8f5db1de7f0a7ac4951f85,results/improvements/train/D_42073/b290/models/b138.d3,30342
+D,42073,144,0,0,1,977ccd0915b62a29b9843464ce3e8f99a1b4a63147e8180d2cebea0c1887bed0,results/improvements/train/D_42073/b290/models/b144.d3,31542
+D,42073,150,0,0,0,f59b188e91c79b79ce303b9e0a1301e46c3ff6a9aef270eb29a1a80b49f27593,results/improvements/train/D_42073/b290/models/b150.d3,32742
+D,42073,200,1,0,0,9a793777ee03e0377cc59b8cd711774c485cc7624a61d75c80ee3be94f0c689e,results/improvements/train/D_42073/b290/models/b200.d3,42742
+D,42073,250,0,0,0,01f050e21c88eafbe202677c5f6b8d9c302a2a839f34f6b058cbce13368cf0c6,results/improvements/train/D_42073/b290/models/b250.d3,52742
+D,42073,290,1,0,0,d7059203ba1e563e9adbc88b5a02f2bbaeef914e557dc8f089176c9542fc9237,results/improvements/train/D_42073/b290/models/b290.d3,60742

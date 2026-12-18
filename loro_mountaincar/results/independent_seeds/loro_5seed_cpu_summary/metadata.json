@@ -1,0 +1,19 @@
+{
+  "label": "loro-independent",
+  "sources": [
+    "legacy-local\\results\\independent_seeds\\loro_seed42069_cpu\\curve_points.csv",
+    "legacy-local\\results\\independent_seeds\\loro_seed42070_cpu\\curve_points.csv",
+    "legacy-local\\results\\independent_seeds\\loro_seed42071_cpu\\curve_points.csv",
+    "legacy-local\\results\\independent_seeds\\loro_seed42072_cpu\\curve_points.csv",
+    "legacy-local\\results\\independent_seeds\\loro_seed42073_cpu\\curve_points.csv"
+  ],
+  "runs": 5,
+  "summary": [
+    {
+      "method": "loro-independent",
+      "n_runs": 5,
+      "cumulative_reward_mean": -60000.0,
+      "final_10_episode_mean": -200.0
+    }
+  ]
+}

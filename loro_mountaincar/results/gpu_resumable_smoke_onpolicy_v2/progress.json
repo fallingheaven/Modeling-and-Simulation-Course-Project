@@ -1,0 +1,9 @@
+{
+  "status": "complete",
+  "method": "on-policy",
+  "seed": 42069,
+  "completed_blocks": 3,
+  "target_blocks": 3,
+  "total_blocks": 3,
+  "resolved_device": "cuda:0"
+}

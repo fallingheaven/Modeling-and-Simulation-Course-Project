@@ -1,0 +1,10 @@
+candidate,control,seed,cumulative_return_candidate_minus_control,last_100_difference,last_500_difference,fixed_start_success_difference
+LLM pretrain,Random pretrain,42069,-297152.0,-65.66999999999999,-69.71600000000001,-64.0
+LLM pretrain,Random pretrain,42070,-63.0,0.0,0.0,0.0
+LLM pretrain,Random pretrain,42071,51273.0,16.24000000000001,15.692000000000007,0.0
+LLM pretrain,On-policy pretrain,42069,-78.0,0.0,0.0,0.0
+LLM pretrain,On-policy pretrain,42070,-370699.0,-64.66,-66.768,-64.0
+LLM pretrain,On-policy pretrain,42071,32793.0,12.079999999999984,8.238,0.0
+Random pretrain,On-policy pretrain,42069,297074.0,65.66999999999999,69.71600000000001,64.0
+Random pretrain,On-policy pretrain,42070,-370636.0,-64.66,-66.768,-64.0
+Random pretrain,On-policy pretrain,42071,-18480.0,-4.160000000000025,-7.454000000000008,0.0

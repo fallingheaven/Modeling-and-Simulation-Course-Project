@@ -1,0 +1,8 @@
+arm,seed,block,scheduled,first_event,rolling_event,sha256,path,updates
+P,42071,0,1,0,0,7ead2c79543f31f1c2c913affe780835d808cfa665e465d3bd34d28079ad174f,results/improvements/train/P_42071/b290/models/b0.d3,3000
+P,42071,1,1,0,0,7ead2c79543f31f1c2c913affe780835d808cfa665e465d3bd34d28079ad174f,results/improvements/train/P_42071/b290/models/b1.d3,3000
+P,42071,10,1,0,0,cafaa8ef261b607da083404696101e8ebd33ac4b1b6b796fab9a2f3a5913f27b,results/improvements/train/P_42071/b290/models/b10.d3,4742
+P,42071,50,1,0,0,b1a42d72cf42ce620a38596f7ce97746cf4a30f58390ae83e822f1c9260f6851,results/improvements/train/P_42071/b290/models/b50.d3,12742
+P,42071,100,1,0,0,ccb6fcfb9484b67907c5365079c1e20d4eac2ec43455855b0ba3c53ef27224a9,results/improvements/train/P_42071/b290/models/b100.d3,22742
+P,42071,200,1,0,0,486ee1f4d9401d8b123a53179560e74e1972d181feea7c3ebd960491a198682a,results/improvements/train/P_42071/b290/models/b200.d3,42742
+P,42071,290,1,0,0,38209c6f4b8a11b203dd347c1fd16a04caaf8d6121396825a273ccac05894bd6,results/improvements/train/P_42071/b290/models/b290.d3,60742

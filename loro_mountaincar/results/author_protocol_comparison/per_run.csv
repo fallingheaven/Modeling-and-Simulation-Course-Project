@@ -1,0 +1,16 @@
+group,round,seed,cumulative_reward,final_10_mean,points_above_minus200,first_point_above_minus200
+LORO shared,1,42069,-60000.0,-200.0,0,
+LORO shared,2,42069,-60000.0,-200.0,0,
+LORO shared,3,42069,-60000.0,-200.0,0,
+LORO shared,4,42069,-60000.0,-200.0,0,
+LORO shared,5,42069,-59947.0,-200.0,2,156.0
+LORO independent,1,42069,-60000.0,-200.0,0,
+LORO independent,2,42070,-56999.0,-148.1,53,168.0
+LORO independent,3,42071,-59928.0,-200.0,3,200.0
+LORO independent,4,42072,-60000.0,-200.0,0,
+LORO independent,5,42073,-60000.0,-200.0,0,
+DDQN independent,1,42069,-60000.0,-200.0,0,
+DDQN independent,2,42070,-60000.0,-200.0,0,
+DDQN independent,3,42071,-60000.0,-200.0,0,
+DDQN independent,4,42072,-60000.0,-200.0,0,
+DDQN independent,5,42073,-59982.0,-200.0,3,15.0

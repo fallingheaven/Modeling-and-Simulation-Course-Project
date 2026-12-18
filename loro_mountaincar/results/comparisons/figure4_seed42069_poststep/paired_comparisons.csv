@@ -1,0 +1,5 @@
+candidate,control,candidate_minus_control_mean,positive_rounds,zero_rounds,negative_rounds,screening_pass
+LLM pretrain,Random pretrain,97.8,1,2,2,False
+LLM pretrain,On-policy pretrain,267.6,1,3,1,False
+Random pretrain,Pure random,172.0,2,3,0,False
+On-policy pretrain,On-policy baseline,-46.0,1,3,1,False

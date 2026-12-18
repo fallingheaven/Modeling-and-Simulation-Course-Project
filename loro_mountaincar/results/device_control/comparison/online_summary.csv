@@ -1,0 +1,3 @@
+pretrain_device,online_blocks,full_round_cumulative_return,full_round_mean_return,first_improved_block,improved_blocks,last_100_mean_return,figure2_prefix_cumulative_return
+CPU,5990,-1198000.0,-200.0,,0,-200.0,-60000.0
+CUDA,5990,-889114.0,-148.4330550918197,607.0,4153,-130.53,-60000.0

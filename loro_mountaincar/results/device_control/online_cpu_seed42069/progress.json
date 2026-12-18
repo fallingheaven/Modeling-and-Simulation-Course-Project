@@ -1,0 +1,55 @@
+{
+  "status": "paused",
+  "completed_blocks": 5990,
+  "total_blocks": 29950,
+  "completed_rounds": 1,
+  "blocks_per_round": 5990,
+  "target_blocks": 5990,
+  "target_rounds": 1,
+  "training_steps": 1198000,
+  "config": {
+    "method": "loro",
+    "env_id": "MountainCar-v0",
+    "episodes": 6000,
+    "pretrain_episodes": 10,
+    "pretrain_steps": 3000,
+    "pretrain_steps_per_epoch": 200,
+    "max_episode_len": 200,
+    "batch_size": 256,
+    "buffer_size": 100000,
+    "epsilon": 0.1,
+    "gamma": 0.99,
+    "learning_rate": 5e-05,
+    "pretrain_target_update_interval": 200,
+    "online_target_update_interval": 1000,
+    "evaluation_trials": 1,
+    "seed": 42069,
+    "runs": 5,
+    "independent_seeds": false,
+    "protocol": "author",
+    "device": "cpu",
+    "data_path": "data\\MountainCar_Qwen2.5-7B-Instruct_Neps_30_20250415095844.pkl",
+    "output_dir": "results\\device_control\\online_cpu_seed42069"
+  },
+  "fingerprint": {
+    "files": {
+      "train.py": "18d512fd22238308dd191535dee25f42ade36471aae2775f885aa085ea190b16",
+      "experiment_state.py": "eb1cb170d0ef91e5db16402ca0ca4d31980965bc08153ad44c52349d45ecfdc3",
+      "dataset_utils.py": "0503570370b627618bfc2f2d598540f014d50034e0306946d7cabee83deafddf",
+      "mountaincar_core.py": "8752838226081ad793f470971e49bd3e9dbcdb9812304d7868c7ef863b35dd6a",
+      "dataset": "1f7cf717b310655fa697fb4194a259e49559402a95f9271d13c98c4c22e8c2f2"
+    },
+    "versions": {
+      "torch": "2.5.1+cu121",
+      "d3rlpy": "2.6.1",
+      "gymnasium": "0.29.1",
+      "numpy": "2.2.6"
+    },
+    "torch_threads": 1,
+    "runner": "ea88b726e207fc4a3c353290df63d42830428591b2c897dae32e4758b8fe2138",
+    "pretrained_model": {
+      "path": "results\\device_control\\pretrain_cpu_seed42069\\model.d3",
+      "sha256": "1dc4e88a3d8723bf3dafc21ea67166f74e90bcb64d7cd511262bb0943df142d2"
+    }
+  }
+}

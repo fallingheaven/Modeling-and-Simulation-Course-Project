@@ -1,0 +1,21 @@
+{
+  "totals": {
+    "n": 1600,
+    "reached_first": 1273,
+    "reached_end": 0,
+    "lost": 1273,
+    "gained": 0,
+    "reward_first": -141.98125,
+    "reward_end": -200.0,
+    "steps_to_threshold": 14320.0
+  },
+  "table": "119055a09758454e30812cb9b5e9c3f63b068c8ad0b1d101d61a0b585e2b7cca",
+  "script": "39dff3c5d5a663fd477f516e57b08f9fc5cee58975ce578fdfb91ce0b7f7c42f",
+  "seeds": [
+    42069,
+    42070,
+    42071,
+    42072,
+    42073
+  ]
+}

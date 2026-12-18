@@ -1,0 +1,120 @@
+{
+  "label": "combined",
+  "expected_episodes": 12,
+  "sources": [
+    {
+      "source_index": 0,
+      "source": "wp1_smoke_external_continuous_v3",
+      "path": "results\\wp1_smoke_external_continuous_v3",
+      "method": "loro",
+      "seed": 42069,
+      "runs": 2,
+      "independent_seeds": false,
+      "pretrained_model": {
+        "path": "results\\device_control\\pretrain_cuda_seed42069\\model.d3",
+        "metadata_path": "results\\device_control\\pretrain_cuda_seed42069\\metadata.json",
+        "sha256": "b7a6f142d5e13f6f96e43efe6aee711a2a90159a351160343235df5724d578fd",
+        "data_sha256": "1f7cf717b310655fa697fb4194a259e49559402a95f9271d13c98c4c22e8c2f2",
+        "pretrain_seed": 42069,
+        "pretrain_episodes": 10,
+        "pretrain_steps": 3000,
+        "pretrain_device": "cuda:0"
+      },
+      "fingerprint": {
+        "files": {
+          "train.py": "e6edf7f8cda172b740b82abd061b498a9e7e98aecbe5a18793d0e236a679f9c4",
+          "experiment_state.py": "aae0425be901841ef4b9b37fa0228cd052443e8f5a355eea0285e665402cec2e",
+          "dataset_utils.py": "0503570370b627618bfc2f2d598540f014d50034e0306946d7cabee83deafddf",
+          "mountaincar_core.py": "8752838226081ad793f470971e49bd3e9dbcdb9812304d7868c7ef863b35dd6a",
+          "dataset": "1f7cf717b310655fa697fb4194a259e49559402a95f9271d13c98c4c22e8c2f2",
+          "pretrained_model": "b7a6f142d5e13f6f96e43efe6aee711a2a90159a351160343235df5724d578fd"
+        },
+        "versions": {
+          "torch": "2.5.1+cu121",
+          "d3rlpy": "2.6.1",
+          "gymnasium": "0.29.1",
+          "numpy": "2.2.6"
+        },
+        "torch_threads": 1,
+        "external_pretrained_model": {
+          "path": "results\\device_control\\pretrain_cuda_seed42069\\model.d3",
+          "metadata_path": "results\\device_control\\pretrain_cuda_seed42069\\metadata.json",
+          "sha256": "b7a6f142d5e13f6f96e43efe6aee711a2a90159a351160343235df5724d578fd",
+          "data_sha256": "1f7cf717b310655fa697fb4194a259e49559402a95f9271d13c98c4c22e8c2f2",
+          "pretrain_seed": 42069,
+          "pretrain_episodes": 10,
+          "pretrain_steps": 3000,
+          "pretrain_device": "cuda:0"
+        },
+        "resolved_device": "cpu"
+      }
+    },
+    {
+      "source_index": 1,
+      "source": "wp1_smoke_external_cpuweight_v3",
+      "path": "results\\wp1_smoke_external_cpuweight_v3",
+      "method": "loro",
+      "seed": 42069,
+      "runs": 2,
+      "independent_seeds": false,
+      "pretrained_model": {
+        "path": "results\\device_control\\pretrain_cpu_seed42069\\model.d3",
+        "metadata_path": "results\\device_control\\pretrain_cpu_seed42069\\metadata.json",
+        "sha256": "1dc4e88a3d8723bf3dafc21ea67166f74e90bcb64d7cd511262bb0943df142d2",
+        "data_sha256": "1f7cf717b310655fa697fb4194a259e49559402a95f9271d13c98c4c22e8c2f2",
+        "pretrain_seed": 42069,
+        "pretrain_episodes": 10,
+        "pretrain_steps": 3000,
+        "pretrain_device": "cpu"
+      },
+      "fingerprint": {
+        "files": {
+          "train.py": "e6edf7f8cda172b740b82abd061b498a9e7e98aecbe5a18793d0e236a679f9c4",
+          "experiment_state.py": "aae0425be901841ef4b9b37fa0228cd052443e8f5a355eea0285e665402cec2e",
+          "dataset_utils.py": "0503570370b627618bfc2f2d598540f014d50034e0306946d7cabee83deafddf",
+          "mountaincar_core.py": "8752838226081ad793f470971e49bd3e9dbcdb9812304d7868c7ef863b35dd6a",
+          "dataset": "1f7cf717b310655fa697fb4194a259e49559402a95f9271d13c98c4c22e8c2f2",
+          "pretrained_model": "1dc4e88a3d8723bf3dafc21ea67166f74e90bcb64d7cd511262bb0943df142d2"
+        },
+        "versions": {
+          "torch": "2.5.1+cu121",
+          "d3rlpy": "2.6.1",
+          "gymnasium": "0.29.1",
+          "numpy": "2.2.6"
+        },
+        "torch_threads": 1,
+        "external_pretrained_model": {
+          "path": "results\\device_control\\pretrain_cpu_seed42069\\model.d3",
+          "metadata_path": "results\\device_control\\pretrain_cpu_seed42069\\metadata.json",
+          "sha256": "1dc4e88a3d8723bf3dafc21ea67166f74e90bcb64d7cd511262bb0943df142d2",
+          "data_sha256": "1f7cf717b310655fa697fb4194a259e49559402a95f9271d13c98c4c22e8c2f2",
+          "pretrain_seed": 42069,
+          "pretrain_episodes": 10,
+          "pretrain_steps": 3000,
+          "pretrain_device": "cpu"
+        },
+        "resolved_device": "cpu"
+      }
+    }
+  ],
+  "source_paths": [
+    "results\\wp1_smoke_external_continuous_v3\\curve_points.csv",
+    "results\\wp1_smoke_external_cpuweight_v3\\curve_points.csv"
+  ],
+  "independent_weight_units": 2,
+  "validation": "passed",
+  "summary": [
+    {
+      "method": "loro",
+      "n_runs": 4,
+      "cumulative_reward_mean": -2400.0,
+      "final_10_episode_mean": -200.0
+    }
+  ],
+  "aggregate": {
+    "independent_weight_units": 2,
+    "cumulative_return_mean": -2400.0,
+    "cumulative_return_sample_std": 0.0,
+    "final_10_mean": -200.0
+  }
+}

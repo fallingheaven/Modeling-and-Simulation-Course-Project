@@ -1,0 +1,15 @@
+arm,seed,block,scheduled,first_event,rolling_event,sha256,path,updates
+JSD,42069,0,1,0,0,13c8e2f595504a40669ed5c324f325c3403419766e47f8a4869cb279eb7fecc9,results/improvements/extra/JSD_42069/run/models/b0.d3,3000
+JSD,42069,1,1,0,0,13c8e2f595504a40669ed5c324f325c3403419766e47f8a4869cb279eb7fecc9,results/improvements/extra/JSD_42069/run/models/b1.d3,3000
+JSD,42069,2,0,0,0,1a537971416027be6a61a07f206123a6e10145a8a206e38ba8890c60652bfa16,results/improvements/extra/JSD_42069/run/models/b2.d3,3142
+JSD,42069,3,0,0,0,f3942d81baf605c44768ab0f9cf28b33ba9665a56d8a49b9bf40337eaf800bd9,results/improvements/extra/JSD_42069/run/models/b3.d3,3342
+JSD,42069,4,0,1,0,a731f6a8d2cbba8a1ea79836d2532d3fb9964594c6bd5dece99325c6f049c4cd,results/improvements/extra/JSD_42069/run/models/b4.d3,3542
+JSD,42069,5,0,0,0,405adcad9ab8225d2dac83c24934f807f6d55f99e3676c299dfc366c2291ca5b,results/improvements/extra/JSD_42069/run/models/b5.d3,3742
+JSD,42069,10,1,0,1,4e218e9c60aad72090ef2f1290f4b15af2736f512a1797a69f96788edb407548,results/improvements/extra/JSD_42069/run/models/b10.d3,4742
+JSD,42069,20,0,0,0,7764438629d3c3ddf5610d86d06aefe8d752d7b2076f0a6b803bcda51e7d1116,results/improvements/extra/JSD_42069/run/models/b20.d3,6742
+JSD,42069,50,1,0,0,3a7d059d1f9f83a6fbe58f3e58648fd55e4f77e57a2d6a6cccab31333146af82,results/improvements/extra/JSD_42069/run/models/b50.d3,12742
+JSD,42069,100,1,0,0,fc0c042b5344631c2615acd3c2c820aa08e1962454a2d99c55f1f16f0773eed1,results/improvements/extra/JSD_42069/run/models/b100.d3,22742
+JSD,42069,150,0,0,0,ce4b33413ad0aedcbb98b0d4dcb80db4296ede85a7d0ca6bacc0fc59a0d27a83,results/improvements/extra/JSD_42069/run/models/b150.d3,32742
+JSD,42069,200,1,0,0,1d8f5c877fa935bd784ba8f35547697ffa48f700ea77b0209f13d3aebef312b0,results/improvements/extra/JSD_42069/run/models/b200.d3,42742
+JSD,42069,250,0,0,0,83263fd94d98183a989c3fdb0d1a9ff2bd669f40804ef148bb25c7adcc61ee83,results/improvements/extra/JSD_42069/run/models/b250.d3,52742
+JSD,42069,290,1,0,0,f5d61a212a718bb1188dd3938e3364f43dab083bf15c5714be6ba1203e10162d,results/improvements/extra/JSD_42069/run/models/b290.d3,60742

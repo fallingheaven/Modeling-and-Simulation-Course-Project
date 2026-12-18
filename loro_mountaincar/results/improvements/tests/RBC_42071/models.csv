@@ -1,0 +1,14 @@
+arm,seed,block,scheduled,first_event,rolling_event,sha256,path,updates
+RBC,42071,0,1,0,0,94097762e290aafb79df921ac6216f3978290b59025c7fe2ad34740c32bec527,results/improvements/train/RBC_42071/b270/models/b0.d3,3000
+RBC,42071,1,1,0,0,94097762e290aafb79df921ac6216f3978290b59025c7fe2ad34740c32bec527,results/improvements/train/RBC_42071/b270/models/b1.d3,3000
+RBC,42071,2,0,0,0,ac1454d1653a4e782a8e281a51479601832b8f5a2f5fb2e645570e4b991c8392,results/improvements/train/RBC_42071/b270/models/b2.d3,3142
+RBC,42071,3,0,1,0,94646ea58b6ee7eda95a1ff16ecf8dab54a667f8b23e7ca699d668cff246a893,results/improvements/train/RBC_42071/b270/models/b3.d3,3342
+RBC,42071,5,0,0,0,8d7d577f960db77c82c9b1e1c9222ab45d02b67c40d1a9d3dd0879b69ada8078,results/improvements/train/RBC_42071/b270/models/b5.d3,3742
+RBC,42071,10,1,0,1,0c48f251023188fa3d62c9272db90cf46642fb3fcdaba339683025400b8a13c4,results/improvements/train/RBC_42071/b270/models/b10.d3,4742
+RBC,42071,20,0,0,0,943835744d46004c1e65ffd978cbb30995eed5e500d6ddf7968328e595963e0a,results/improvements/train/RBC_42071/b270/models/b20.d3,6742
+RBC,42071,50,1,0,0,66daba7e247cb6a7efa4a9b8b67c8aced00f0bef620ced4565eaa9702aca293a,results/improvements/train/RBC_42071/b270/models/b50.d3,12742
+RBC,42071,100,1,0,0,745c8cfa5f0a75f9b07d21a7d5177c9d6d1952de1444ed64c1e1a0f295c977c4,results/improvements/train/RBC_42071/b270/models/b100.d3,22742
+RBC,42071,150,0,0,0,09fc27a18af74f48b499efebb5e06643dcee08f2bde3b7609376911a7bd4428d,results/improvements/train/RBC_42071/b270/models/b150.d3,32742
+RBC,42071,200,1,0,0,3a3b38e22b5f9b67572b0c04844c14c79d2ad5906060ed63e98aa97fde98baae,results/improvements/train/RBC_42071/b270/models/b200.d3,42742
+RBC,42071,250,0,0,0,e0fe7f0de58147ea8865f7ba2bb7b33877596164dd7e3bee1c6c302e4bac2799,results/improvements/train/RBC_42071/b270/models/b250.d3,52742
+RBC,42071,270,1,0,0,531e0c6a8ca9e414670741a9b5f251358d626e648cd20a8622c112c1cb7c68ae,results/improvements/train/RBC_42071/b270/models/b270.d3,56742

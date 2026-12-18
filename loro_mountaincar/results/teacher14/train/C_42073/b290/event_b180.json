@@ -1,0 +1,9 @@
+{
+  "names": [
+    "above_floor"
+  ],
+  "block": 180,
+  "reward": -150.0,
+  "grad_step": 38742,
+  "model_sha256": "1451eaefdbfed930c8701cd28e537cd7076d3ae9393bbed582322663fcaff533"
+}

@@ -1,0 +1,10 @@
+{
+  "path": "results\\seed_robustness\\pretrain_seed42071\\model.d3",
+  "metadata_path": "results\\seed_robustness\\pretrain_seed42071\\metadata.json",
+  "sha256": "1f7f160dd5f672147e9c4d305495f17ee1c3890ea3583992664abf78e7197352",
+  "data_sha256": "1f7cf717b310655fa697fb4194a259e49559402a95f9271d13c98c4c22e8c2f2",
+  "pretrain_seed": 42071,
+  "pretrain_episodes": 10,
+  "pretrain_steps": 3000,
+  "pretrain_device": "cuda:0"
+}

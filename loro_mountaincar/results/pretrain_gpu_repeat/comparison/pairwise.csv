@@ -1,0 +1,3 @@
+first,second,sha_equal,max_abs_parameter_diff,mean_abs_parameter_diff,action_agreement,fixed_start_success_match,fixed_start_return_max_diff
+seed42069-run1,seed42069-run2,True,0.0,0.0,1.0,True,0.0
+seed42069-run1,seed42069-run3,True,0.0,0.0,1.0,True,0.0

@@ -1,0 +1,9 @@
+{
+  "cells": 14,
+  "windows": 70,
+  "reused_windows": 5,
+  "neural_device": "cuda:0",
+  "start_rng_sha256": "b0df7895b7667dcf0f7e0d432c8f1963c917060a2268b57e6904417069a8f36d",
+  "windows_sha256": "7456b1544920c136d4ec0251cc4ede0374fa42bf6b400bdd9e7c2a3cd9668173",
+  "new_blocks": 18250
+}

@@ -1,0 +1,61 @@
+{
+  "config": {
+    "arm": "JSdemo",
+    "seed": 42072,
+    "online_seed": 52072,
+    "online_blocks": 290,
+    "target_update_interval": 200
+  },
+  "fingerprint": {
+    "files": {
+      "train.py": "6e1a4f80dcd305b3bb42568d6c05a902e059222327cc529ec5845fe3ae271e41",
+      "experiment_state.py": "aae0425be901841ef4b9b37fa0228cd052443e8f5a355eea0285e665402cec2e",
+      "dataset_utils.py": "2b3768da4ce516ba9f071b1c12d706f311113fa9cb00fa1c36df35b90b44f132",
+      "mountaincar_core.py": "8752838226081ad793f470971e49bd3e9dbcdb9812304d7868c7ef863b35dd6a"
+    },
+    "versions": {
+      "torch": "2.5.1+cu121",
+      "d3rlpy": "2.6.1",
+      "gymnasium": "0.29.1",
+      "numpy": "2.2.6"
+    },
+    "torch_threads": 16,
+    "runner": "1c353a6135512fd8347d574dc4d60342db94fb73718d59e1b376883828a080ba",
+    "dependencies": {
+      "train_improvements.py": "1214e4f4f841c8c427d001d89f6c7e8abd32f1064ee780b1d451c44830e55f4e",
+      "improvement_data.py": "404b211ccaee5a667b102a954a40c6e056898097a772bcc1825a6657c1642501",
+      "mountaincar_jev_score.py": "54e79870c126df49288584ab304ec480d8a828a8e0ca0b9c99433ab73d74e67e",
+      "prompt_pair.py": "bb8a3a7afbed40e01cdbe7dbf00d2a202fa1ba2fe0f6a88a8ab3f6d31b4c988e",
+      "run_step5_boundary.py": "28a3def6f337b5d709a4c826ddbf8adc273f519e4ba9a1ba1935e9ea08e46eb9",
+      "run_step5_short.py": "62237efbc175ac3496e0ea6322a46763f8ec8c59b023912ee5b3db7472764a3b",
+      "run_step5_controls.py": "0a90b47c165ef1de8cdf3e64fd732f7097ceab30c8b1ca770ac740e98264e0ac"
+    },
+    "arm": "JSdemo",
+    "seed": 42072,
+    "corpus": "f8ab687ac58d74a6aab42850902b9747a8eaf223b208449b6bf615dc79ef2067",
+    "objective": "td",
+    "fmt": "author_shift",
+    "transitions": 1372,
+    "cache": "fb7f04fe22b83aa47c7bff34cdebc9be979ad98a84dbc7b1185a42362251fac1",
+    "initial_sha256": "a5f532fa5aeb7c7b574c661b1be0e0359a6d6f4d6c8e3191a72987795b9e93e2"
+  },
+  "start_step": 3000,
+  "start_rng": "8becf26994dbed36812077b4a03059ffc03569aa3d33bc223c369752969c8c6b",
+  "ready_rng": "05f68757287ec6536016d1d95320bf167a15ad3b5dbdd5425aea6eb8559ae762",
+  "initial_returns": [
+    -157.0,
+    -154.0,
+    -158.0,
+    -190.0,
+    -90.0,
+    -95.0,
+    -97.0,
+    -176.0,
+    -164.0,
+    -91.0
+  ],
+  "start_model_sha256": "a5f532fa5aeb7c7b574c661b1be0e0359a6d6f4d6c8e3191a72987795b9e93e2",
+  "buffer_count": 0,
+  "head_sha256": "a43ba7f4e20ef29a9ef4bbbdd756bf78be97e1715f91df6bb373f94448d62097",
+  "encoder_sha256": "8c9343f5c804abb8c9d7d2f558ad0101a6ba7481acf48c321aaec71fb9738e6f"
+}

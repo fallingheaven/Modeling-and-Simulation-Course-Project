@@ -1,0 +1,70 @@
+{
+  "scope": "matched CPU/CUDA pretraining, one online round, seed 42069",
+  "matched_online_config_except_output": true,
+  "matched_online_fingerprint_except_pretrained_model": true,
+  "pretrained_models_verified": {
+    "CPU": "1dc4e88a3d8723bf3dafc21ea67166f74e90bcb64d7cd511262bb0943df142d2",
+    "CUDA": "b7a6f142d5e13f6f96e43efe6aee711a2a90159a351160343235df5724d578fd"
+  },
+  "online_metrics": [
+    {
+      "pretrain_device": "CPU",
+      "online_blocks": 5990,
+      "full_round_cumulative_return": -1198000.0,
+      "full_round_mean_return": -200.0,
+      "first_improved_block": NaN,
+      "improved_blocks": 0,
+      "last_100_mean_return": -200.0,
+      "figure2_prefix_cumulative_return": -60000.0
+    },
+    {
+      "pretrain_device": "CUDA",
+      "online_blocks": 5990,
+      "full_round_cumulative_return": -889114.0,
+      "full_round_mean_return": -148.4330550918197,
+      "first_improved_block": 607.0,
+      "improved_blocks": 4153,
+      "last_100_mean_return": -130.53,
+      "figure2_prefix_cumulative_return": -60000.0
+    }
+  ],
+  "final_policy_fixed_starts": [
+    {
+      "pretrain_device": "CPU",
+      "fixed_start_trials": 64,
+      "fixed_start_successes": 0,
+      "fixed_start_mean_return": -200.0,
+      "fixed_start_mean_peak": -0.2619133209809661
+    },
+    {
+      "pretrain_device": "CUDA",
+      "fixed_start_trials": 64,
+      "fixed_start_successes": 64,
+      "fixed_start_mean_return": -129.984375,
+      "fixed_start_mean_peak": 0.5284416330978274
+    }
+  ],
+  "difference": {
+    "same_scores": false,
+    "different_blocks": 4153,
+    "max_abs_reward_diff": 117.0,
+    "cumulative_return_difference_cuda_minus_cpu": 308886.0,
+    "first_different_block": 607
+  },
+  "weight_comparison": {
+    "first": "CPU",
+    "second": "CUDA",
+    "cpu_model_sha256": "1dc4e88a3d8723bf3dafc21ea67166f74e90bcb64d7cd511262bb0943df142d2",
+    "cuda_model_sha256": "b7a6f142d5e13f6f96e43efe6aee711a2a90159a351160343235df5724d578fd",
+    "sha_equal": false,
+    "max_abs_parameter_diff": 9.646639227867126e-05,
+    "mean_abs_parameter_diff": 6.404537974507579e-08,
+    "random_states": 10000,
+    "action_agreement": 0.9998,
+    "different_actions": 2,
+    "cpu_fixed_start_successes": 0,
+    "cuda_fixed_start_successes": 0,
+    "fixed_start_trials": 64,
+    "fixed_start_return_max_diff": 0.0
+  }
+}

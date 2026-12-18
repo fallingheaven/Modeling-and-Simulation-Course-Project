@@ -1,0 +1,4 @@
+condition,seeds,cumulative_return_mean,cumulative_return_sample_std,first_improved_online_block,improved_online_blocks,last_100_mean,last_500_mean,fixed_start_successes,fixed_start_trials
+LLM pretrain,3,-1071104.3333333333,223220.9353854009,340.0,5126,-174.86333333333334,-175.742,64,192
+On-policy pretrain,3,-1085952.6666666667,197528.8476383471,264.0,4763,-175.6966666666667,-175.582,64,192
+Random pretrain,3,-989123.6666666666,183534.60000864504,146.0,9504,-158.38666666666668,-157.734,128,192

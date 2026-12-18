@@ -1,0 +1,16 @@
+arm,seed,block,scheduled,first_event,rolling_event,sha256,path,updates
+JSD,42073,0,1,0,0,2d371522b8dcfab5e84d216a8c8803c873311586b879f0edaf2a312c05891bc8,results/improvements/extra/JSD_42073/run/models/b0.d3,3000
+JSD,42073,1,1,0,0,2d371522b8dcfab5e84d216a8c8803c873311586b879f0edaf2a312c05891bc8,results/improvements/extra/JSD_42073/run/models/b1.d3,3000
+JSD,42073,2,0,0,0,35478aef4af60032a3c4dd4f27662e9910623b841f671e886d6be5d28c36e356,results/improvements/extra/JSD_42073/run/models/b2.d3,3142
+JSD,42073,3,0,0,0,bc41ff97112263f948b2aec29368e791a46427c0742ff1dfae35240797e1e742,results/improvements/extra/JSD_42073/run/models/b3.d3,3342
+JSD,42073,4,0,1,0,98a3ddd4a91579582565f1cf44b7b6945089b8c6c4c97e6d5b3540fde4842c71,results/improvements/extra/JSD_42073/run/models/b4.d3,3542
+JSD,42073,5,0,0,0,b49d6f2f7439198c7806054b6b3350fd4b0ef9795f01123a1b69f8af47f9ffd9,results/improvements/extra/JSD_42073/run/models/b5.d3,3742
+JSD,42073,10,1,0,0,af423ffe3d8106d1eb86b709c4317e7cdb3baa8fac02cc57bc2b576a1b5a70cc,results/improvements/extra/JSD_42073/run/models/b10.d3,4742
+JSD,42073,17,0,0,1,5522367a06e1fc95bdec989338fffd5f056ac132c83fc84646e84071effb6b71,results/improvements/extra/JSD_42073/run/models/b17.d3,6142
+JSD,42073,20,0,0,0,ddac6bfef9e157558bc1f54127fb33b45b4eb4930b3c51e9ced15448d579a1a0,results/improvements/extra/JSD_42073/run/models/b20.d3,6742
+JSD,42073,50,1,0,0,e28d2ad3106c6c8697878ec55b72366a6c11d426817edce5b4db50bc2c0b383c,results/improvements/extra/JSD_42073/run/models/b50.d3,12742
+JSD,42073,100,1,0,0,7d3e2b399bc1f180da60cf5e4ab4bfd5fc67892c4bad4e9234824061504d2073,results/improvements/extra/JSD_42073/run/models/b100.d3,22742
+JSD,42073,150,0,0,0,4e8aaa99780b96d3e41a8ce0f5ab0c35dfc556d179bf87ee6b52eb23b0da3a37,results/improvements/extra/JSD_42073/run/models/b150.d3,32742
+JSD,42073,200,1,0,0,4801eb1214a86f41c3d1bf68b549ed1923828a99402ee25deca6331e29dca467,results/improvements/extra/JSD_42073/run/models/b200.d3,42742
+JSD,42073,250,0,0,0,123bc6d7151711a6ef978ebb81600c5b4b5b909ce2a6ce2a08e371336fe90975,results/improvements/extra/JSD_42073/run/models/b250.d3,52742
+JSD,42073,290,1,0,0,5dcbb794f8ef6a3ee2ac51f978ae1eca7decf373beab1069a390796a820a5cdb,results/improvements/extra/JSD_42073/run/models/b290.d3,60742

@@ -1,0 +1,10 @@
+{
+  "code": "ff854bbb1b4f990228e2444a2ae3a87649dfe743b964daa4914e0279c4d25125",
+  "kind": "reset",
+  "arm": "RD",
+  "seed": 42076,
+  "block": 20,
+  "model": "results/improvements/mechanism/reset/RD_42076/models/b20.d3",
+  "sha256": "625a3526d366764a29ece3a4ea910bd57db6e372a6cc1fafa98c70fdf3212cf1",
+  "table": "1905c80adcaae5c98d77bbb9947fee6b509dfc12b0279ac886a6fc128d36cf5d"
+}

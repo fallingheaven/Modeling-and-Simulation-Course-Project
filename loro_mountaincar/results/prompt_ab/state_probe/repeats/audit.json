@@ -1,0 +1,20 @@
+{
+  "protocol": "688dc4d2e1226cdf47e2b0364daaee71f8dae2477d8871856621a9cd322411db",
+  "files": {
+    "by_stream.csv": "0ac7b1a941e4ad1cdfcf14161a737ae7675b915e0c96055adbe3ca871c718f75",
+    "r2_actions.csv": "2c6f70ce2fe267bd647f311a4bb73079a79bf5f468ff07d8bf1fea06f1d200fd",
+    "r2_calls.csv": "e7b9aa8080326822b8601aabaa2818728c11bd728501dde53c01631d7fccb3c6",
+    "r3_actions.csv": "0005b910da9f34b4b36c6fefc91e77fa375e58e6918ec5a99ffd3d750eb4d2e2",
+    "r3_calls.csv": "e664aec5b8088c840e435b0574db6737de6bacec9522d93ca20ac875a0a0cb85",
+    "r4_actions.csv": "edb3d4b4096c16e8c295ed897bf8516033daab718d27a5dc82b903bba17573cd",
+    "r4_calls.csv": "394b5c1480cf77b0719ab0d8ad5202b2b31b3b3d320ae80768383f078fc6e9ba",
+    "r5_actions.csv": "849e08117a9c679f2d1dbc9a1f7670775f99439e1c50c65ecf69181402df71b8",
+    "r5_calls.csv": "4922a2a23153b55f0067029eb32d38f830f525aea8bf0709314a85ca5c3edfca",
+    "summary.csv": "4aed40c47de3571e59a45e31a7631bdfe3f657b837cfccb4f4778923d4bbe9fa",
+    "votes.csv": "79620206758ff18b1b3365add381e6ae23ef27d5f069f91ec4e3bdcfd72c7eac"
+  },
+  "fallbacks": {
+    "A": 0,
+    "B": 0
+  }
+}

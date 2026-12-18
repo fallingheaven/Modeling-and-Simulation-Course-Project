@@ -1,0 +1,28 @@
+{
+  "snapshots": 240,
+  "seeds": [
+    42069,
+    42070,
+    42071,
+    42072,
+    42073
+  ],
+  "blocks": [
+    0,
+    10,
+    50,
+    100,
+    200,
+    290,
+    500,
+    1000
+  ],
+  "reused": 100,
+  "layer": 2,
+  "bank_sha256": "59e0c8f944787e58055819e6c98eacf2e40129c7326fd1db94fbbbef4bcb08e0",
+  "probe": "515f5c57fadf95eeab25d88838d1e1a928a3fe977e593fa18e9b187568a64763",
+  "script": "1252625a6d0f57696e076ccd4180d8eb82da1b896990157d06eee1fc2336c6fd",
+  "by_seed": "439329f583bdc14b6fdea0afc0aeefc400e55d0dbf44385394a1c84477cfc019",
+  "sources": "bb0c6f1b0854d44918fc4d2bcdfde98580f387d2eb4242aa4e5a5855723f075d",
+  "coverage": "f0d8714d5da8d9868104fc2f20a183cab22be4f16f98bbc7e88949da5c1e932f"
+}

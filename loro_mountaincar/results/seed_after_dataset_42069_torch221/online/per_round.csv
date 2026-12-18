@@ -1,0 +1,5 @@
+source,round,prefix_sum,first_improved_online,improved_in_full,last_100_mean
+Local training,1,-60000.0,2411,8,-200.0
+Local training,2,-59949.0,229,3795,-137.68
+Author cache,1,-60000.0,4702,841,-128.07
+Author cache,2,-38694.0,1,5986,-139.6

@@ -1,0 +1,51 @@
+{
+  "config": {
+    "arm": "RD",
+    "seed": 42078,
+    "online_seed": 52078,
+    "online_blocks": 270,
+    "target_update_interval": 200,
+    "variant": "reset_adam"
+  },
+  "fingerprint": {
+    "files": {
+      "train.py": "6e1a4f80dcd305b3bb42568d6c05a902e059222327cc529ec5845fe3ae271e41",
+      "experiment_state.py": "aae0425be901841ef4b9b37fa0228cd052443e8f5a355eea0285e665402cec2e",
+      "dataset_utils.py": "2b3768da4ce516ba9f071b1c12d706f311113fa9cb00fa1c36df35b90b44f132",
+      "mountaincar_core.py": "8752838226081ad793f470971e49bd3e9dbcdb9812304d7868c7ef863b35dd6a"
+    },
+    "versions": {
+      "torch": "2.5.1+cu121",
+      "d3rlpy": "2.6.1",
+      "gymnasium": "0.29.1",
+      "numpy": "2.2.6"
+    },
+    "torch_threads": 16,
+    "runner": "d138376b930b3a76097011de55a084bf2ee1c625c37334c9b6360a159392d7b1",
+    "dependencies": {
+      "train.py": "6e1a4f80dcd305b3bb42568d6c05a902e059222327cc529ec5845fe3ae271e41",
+      "run_step5_short.py": "62237efbc175ac3496e0ea6322a46763f8ec8c59b023912ee5b3db7472764a3b",
+      "run_step5_boundary.py": "28a3def6f337b5d709a4c826ddbf8adc273f519e4ba9a1ba1935e9ea08e46eb9",
+      "improvement_data.py": "404b211ccaee5a667b102a954a40c6e056898097a772bcc1825a6657c1642501",
+      "train_improvements.py": "1214e4f4f841c8c427d001d89f6c7e8abd32f1064ee780b1d451c44830e55f4e",
+      "train_archive32.py": "952fef7309dce78d0b9e744214fbe3296b5d031fcc197d4c59060aef0ffee8ee",
+      "train_teacher14.py": "d18ebf3d8df380646e25cccfcd1e7a826b74c5cf31bfa855f585108f830f23d4",
+      "experiment_state.py": "aae0425be901841ef4b9b37fa0228cd052443e8f5a355eea0285e665402cec2e",
+      "prompt_pair.py": "bb8a3a7afbed40e01cdbe7dbf00d2a202fa1ba2fe0f6a88a8ab3f6d31b4c988e",
+      "dataset_utils.py": "2b3768da4ce516ba9f071b1c12d706f311113fa9cb00fa1c36df35b90b44f132",
+      "mountaincar_core.py": "8752838226081ad793f470971e49bd3e9dbcdb9812304d7868c7ef863b35dd6a"
+    },
+    "parent": "3c66e2fff31435a6dad7185af853225e028e913061d9c1d573b341cef6d80e1e",
+    "initial_sha256": "4ec9f4b687eeaf43de94c98afbc3dff9b11c4bee02f26a6d9c0fba737295b93d",
+    "ref_curve": "f939b3928e607f7624594bcd720e04b00a8f5aab0a2d2770bcea71e0fdaed0aa",
+    "design": "b02170553047936220210537e30ea86ca78b2f1a18c7515f08f392b2e50488bd"
+  },
+  "start_rng": "17dc7d2233c4fb211a765032508d4f3cd38ad509ff0916626a31fff8f6eadb15",
+  "ready_rng": "b18ea44b281e5fa49763b369cb4fa140880febc5bdfb828acde2024df2767ee1",
+  "buffer_count": 0,
+  "start_step": 3000,
+  "adam_step": 0,
+  "reference": "results/improvements/archive32/RD_42078/run/models/b0.d3",
+  "start_model_sha256": "c0124a583fdb18bac547fc55194c8d47718e52ff308934f2634524a6dbeed092",
+  "target_max_gap": 0.015774041414260864
+}

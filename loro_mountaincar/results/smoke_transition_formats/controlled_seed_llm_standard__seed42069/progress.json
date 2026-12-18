@@ -1,0 +1,9 @@
+{
+  "status": "paused",
+  "method": "llm-standard",
+  "seed": 42069,
+  "completed_blocks": 1,
+  "target_blocks": 1,
+  "total_blocks": 2,
+  "resolved_device": "cuda:0"
+}

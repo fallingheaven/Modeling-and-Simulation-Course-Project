@@ -1,0 +1,4 @@
+run,fixed_start_trials,fixed_start_successes,fixed_start_mean_return,fixed_start_mean_peak
+LLM pretrain,64,0,-200.0,-0.2619133209809661
+On-policy pretrain,64,0,-200.0,-0.4703015675768256
+Random pretrain,64,64,-132.734375,0.5292889280244708

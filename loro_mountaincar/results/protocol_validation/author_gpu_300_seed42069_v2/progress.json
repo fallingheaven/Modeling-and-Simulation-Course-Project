@@ -1,0 +1,9 @@
+{
+  "status": "complete",
+  "method": "loro",
+  "seed": 42069,
+  "completed_blocks": 290,
+  "target_blocks": 290,
+  "total_blocks": 290,
+  "resolved_device": "cuda:0"
+}

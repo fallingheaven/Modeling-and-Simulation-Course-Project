@@ -1,0 +1,71 @@
+{
+  "scope": "Protocol v1.1 exploratory 6000-point budget screen",
+  "seed": 42069,
+  "conditions": [
+    {
+      "condition": "LLM pretrain",
+      "curve_points": 6000,
+      "online_blocks": 5990,
+      "cumulative_return": -1200000.0,
+      "online_cumulative_return": -1198000.0,
+      "first_improved_online_block": NaN,
+      "improved_online_blocks": 0,
+      "last_100_mean": -200.0,
+      "last_500_mean": -200.0,
+      "figure2_prefix_mean": -200.0,
+      "fixed_start_trials": 64,
+      "fixed_start_successes": 0,
+      "fixed_start_mean_return": -200.0,
+      "fixed_start_mean_peak": -0.2619133209809661
+    },
+    {
+      "condition": "Random pretrain",
+      "curve_points": 6000,
+      "online_blocks": 5990,
+      "cumulative_return": -902848.0,
+      "online_cumulative_return": -900848.0,
+      "first_improved_online_block": 866.0,
+      "improved_online_blocks": 4152,
+      "last_100_mean": -134.33,
+      "last_500_mean": -130.284,
+      "figure2_prefix_mean": -200.0,
+      "fixed_start_trials": 64,
+      "fixed_start_successes": 64,
+      "fixed_start_mean_return": -132.734375,
+      "fixed_start_mean_peak": 0.5292889280244708
+    },
+    {
+      "condition": "On-policy pretrain",
+      "curve_points": 6000,
+      "online_blocks": 5990,
+      "cumulative_return": -1199922.0,
+      "online_cumulative_return": -1197922.0,
+      "first_improved_online_block": 591.0,
+      "improved_online_blocks": 2,
+      "last_100_mean": -200.0,
+      "last_500_mean": -200.0,
+      "figure2_prefix_mean": -200.0,
+      "fixed_start_trials": 64,
+      "fixed_start_successes": 0,
+      "fixed_start_mean_return": -200.0,
+      "fixed_start_mean_peak": -0.4703015675768256
+    }
+  ],
+  "paired_comparisons": [
+    {
+      "comparison": "LLM pretrain - Random pretrain",
+      "cumulative_return_difference": -297152.0,
+      "last_100_difference": -65.66999999999999,
+      "last_500_difference": -69.71600000000001,
+      "fixed_start_success_difference": -64.0
+    },
+    {
+      "comparison": "LLM pretrain - On-policy pretrain",
+      "cumulative_return_difference": -78.0,
+      "last_100_difference": 0.0,
+      "last_500_difference": 0.0,
+      "fixed_start_success_difference": 0.0
+    }
+  ],
+  "multi_seed_confirmation": false
+}

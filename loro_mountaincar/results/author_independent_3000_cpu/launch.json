@@ -1,0 +1,7 @@
+{
+  "protocol": "author",
+  "mkl_threads": 1,
+  "method": "loro",
+  "omp_threads": 1,
+  "started_at": "2026-11-13T23:42:39.5474248+08:00"
+}

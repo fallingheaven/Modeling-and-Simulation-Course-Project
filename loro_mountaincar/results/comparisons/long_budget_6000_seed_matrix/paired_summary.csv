@@ -1,0 +1,4 @@
+candidate,control,seeds,mean_cumulative_difference,positive_seeds,mean_last_100_difference,mean_last_500_difference,fixed_start_success_difference
+LLM pretrain,On-policy pretrain,3,-112661.33333333333,1,-17.52666666666667,-19.51,-64.0
+LLM pretrain,Random pretrain,3,-81980.66666666667,1,-16.47666666666666,-18.008,-64.0
+Random pretrain,On-policy pretrain,3,-30680.666666666668,1,-1.0500000000000114,-1.502,0.0

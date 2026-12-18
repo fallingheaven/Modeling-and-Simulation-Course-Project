@@ -1,0 +1,8 @@
+{
+  "source": "local pretraining",
+  "relative_path": "results\\seed_robustness\\pretrain_seed42071\\model.d3",
+  "local_path": "results\\seed_robustness\\pretrain_seed42071\\model.d3",
+  "sha256": "1f7f160dd5f672147e9c4d305495f17ee1c3890ea3583992664abf78e7197352",
+  "pretrain_seed": 42071,
+  "pretrain_steps": 3000
+}

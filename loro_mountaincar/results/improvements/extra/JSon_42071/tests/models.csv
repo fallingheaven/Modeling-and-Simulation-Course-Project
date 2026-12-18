@@ -1,0 +1,10 @@
+arm,seed,block,scheduled,first_event,rolling_event,sha256,path,updates
+JSon,42071,0,1,0,0,f44d55094080cd9141642b53bffd00d7cbb1642db785acdc4810796249cfb93b,results/improvements/extra/JSon_42071/run/models/b0.d3,3000
+JSon,42071,1,1,0,0,f44d55094080cd9141642b53bffd00d7cbb1642db785acdc4810796249cfb93b,results/improvements/extra/JSon_42071/run/models/b1.d3,3000
+JSon,42071,10,1,0,0,0b7f6a7eea9341a1e5abd5edcf893425732b577f92eb9a88f9c77fc80f75fadc,results/improvements/extra/JSon_42071/run/models/b10.d3,4742
+JSon,42071,50,1,0,0,31528eb0d196e479e3f3f3c09b71923b1587debe3da6ff6d481ff45afcc08fb2,results/improvements/extra/JSon_42071/run/models/b50.d3,12742
+JSon,42071,74,0,1,0,a14779442996e9eeecc6c332daf1a315d17112152b33e0d45ae190c335262e88,results/improvements/extra/JSon_42071/run/models/b74.d3,17542
+JSon,42071,78,0,0,1,ae20c7a6149461a18399b92ed9666c4f5ed9b282f2b10f9a1d6edfd3d381e26e,results/improvements/extra/JSon_42071/run/models/b78.d3,18342
+JSon,42071,100,1,0,0,0ae6dc8aca30195d657dcdeaa613a56c11bf23961bca43c5d5dcb2cec8f911da,results/improvements/extra/JSon_42071/run/models/b100.d3,22742
+JSon,42071,200,1,0,0,7a4fcbefb63c5cae1e40505daa034f040c86aa0a6f9c97d49c4b21b5814efd7b,results/improvements/extra/JSon_42071/run/models/b200.d3,42742
+JSon,42071,290,1,0,0,8a184ec00a5adb34b048433a78356b4016aa54535bfd1e72a54c303fc95836fa,results/improvements/extra/JSon_42071/run/models/b290.d3,60742

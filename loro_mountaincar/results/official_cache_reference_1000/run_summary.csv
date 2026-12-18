@@ -1,0 +1,4 @@
+method,n_runs,cumulative_reward_mean,final_10_episode_mean
+loro,5,-51611.6,-172.78
+loro-mix,5,-59752.4,-200.0
+on-policy,5,-57617.0,-185.64

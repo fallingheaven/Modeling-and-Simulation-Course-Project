@@ -1,0 +1,50 @@
+{
+  "config": {
+    "arm": "retain",
+    "seed": 42069,
+    "online_seed": 52069,
+    "segment": 4,
+    "mode": "main",
+    "online_blocks": 290,
+    "target_update_interval": 1000
+  },
+  "fingerprint": {
+    "files": {
+      "train.py": "6e1a4f80dcd305b3bb42568d6c05a902e059222327cc529ec5845fe3ae271e41",
+      "experiment_state.py": "aae0425be901841ef4b9b37fa0228cd052443e8f5a355eea0285e665402cec2e",
+      "dataset_utils.py": "2b3768da4ce516ba9f071b1c12d706f311113fa9cb00fa1c36df35b90b44f132",
+      "mountaincar_core.py": "8752838226081ad793f470971e49bd3e9dbcdb9812304d7868c7ef863b35dd6a",
+      "dataset": "1f7cf717b310655fa697fb4194a259e49559402a95f9271d13c98c4c22e8c2f2"
+    },
+    "versions": {
+      "torch": "2.5.1+cu121",
+      "d3rlpy": "2.6.1",
+      "gymnasium": "0.29.1",
+      "numpy": "2.2.6"
+    },
+    "torch_threads": 16,
+    "runner": "62237efbc175ac3496e0ea6322a46763f8ec8c59b023912ee5b3db7472764a3b",
+    "boundary_lib": "28a3def6f337b5d709a4c826ddbf8adc273f519e4ba9a1ba1935e9ea08e46eb9",
+    "resolved_device": "cuda:0",
+    "dataset_sha256": "1f7cf717b310655fa697fb4194a259e49559402a95f9271d13c98c4c22e8c2f2",
+    "parent_sha256": "6414d8d12594d45ff9d8ab2867428f00393945079deee8738797e3ede0ec852a"
+  },
+  "start_step": 3000,
+  "before_fit_step": 0,
+  "initial_returns": [
+    -200.0,
+    -200.0,
+    -200.0,
+    -200.0,
+    -200.0,
+    -200.0,
+    -200.0,
+    -200.0,
+    -200.0,
+    -200.0
+  ],
+  "buffer_count": 2000,
+  "start_rng": "17a353528801eaf1f64eec9eff72780efc1a38f1b0f10207f08f9995e118a28b",
+  "ready_rng": "256a9bb84ae97aa6608827d4d7e8218d5fac3beafa6b657a4b9af6996f389167",
+  "start_model_sha256": "415f0fb8b49a98b35fd56153063b6f855f143813d6fcc817060a4a328d663828"
+}

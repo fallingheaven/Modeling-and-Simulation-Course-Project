@@ -1,0 +1,69 @@
+{
+  "config": {
+    "method": "random-standard",
+    "env_id": "MountainCar-v0",
+    "episodes": 6000,
+    "pretrain_episodes": 10,
+    "pretrain_steps": 3000,
+    "pretrain_steps_per_epoch": 200,
+    "max_episode_len": 200,
+    "batch_size": 256,
+    "buffer_size": 100000,
+    "epsilon": 0.1,
+    "gamma": 0.99,
+    "learning_rate": 5e-05,
+    "pretrain_target_update_interval": 200,
+    "online_target_update_interval": 1000,
+    "evaluation_trials": 1,
+    "seed": 42069,
+    "runs": 5,
+    "independent_seeds": false,
+    "protocol": "author",
+    "device": "cuda",
+    "data_path": "data\\MountainCar_Qwen2.5-7B-Instruct_Neps_30_20250415095844.pkl",
+    "pretrained_model": null,
+    "output_dir": "results\\gpu_transition_ablation_6000_controlled_seed\\random_standard__seed42069"
+  },
+  "fingerprint": {
+    "files": {
+      "train.py": "6e1a4f80dcd305b3bb42568d6c05a902e059222327cc529ec5845fe3ae271e41",
+      "experiment_state.py": "aae0425be901841ef4b9b37fa0228cd052443e8f5a355eea0285e665402cec2e",
+      "dataset_utils.py": "2b3768da4ce516ba9f071b1c12d706f311113fa9cb00fa1c36df35b90b44f132",
+      "mountaincar_core.py": "8752838226081ad793f470971e49bd3e9dbcdb9812304d7868c7ef863b35dd6a"
+    },
+    "versions": {
+      "torch": "2.5.1+cu121",
+      "d3rlpy": "2.6.1",
+      "gymnasium": "0.29.1",
+      "numpy": "2.2.6"
+    },
+    "torch_threads": 16,
+    "resolved_device": "cuda:0",
+    "runner": "362cae536a620048eb8eb6cf7be47522efd803bd73338193b5ba917ca2f617ab",
+    "transition_format": "standard",
+    "transition_semantics": "(s_t, a_t, r_t, s_(t+1))",
+    "transition_episode_lengths": [
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200
+    ],
+    "transition_corpus_sha256": "8c902fe64e705c8604f98b4b4a83eeac338bbd2e765546fe53103d6e817db5bb",
+    "pretrain_seed_reset_after_data_construction": true
+  },
+  "status": "complete",
+  "completed_runs": 1,
+  "resolved_device": "cuda:0",
+  "online_blocks": 5990,
+  "online_cumulative_return": -1198000.0,
+  "last_100_mean": -200.0,
+  "last_500_mean": -200.0,
+  "model_path": "results\\gpu_transition_ablation_6000_controlled_seed\\random_standard__seed42069\\models\\round_01.d3",
+  "model_sha256": "2faa3f3682a98b8b81aa0a87134197f5dd81307dd23c31cf8cce63f6d7bfd22a"
+}

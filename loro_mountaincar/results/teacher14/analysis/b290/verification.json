@@ -1,0 +1,29 @@
+{
+  "blocks": 290,
+  "counts": {
+    "A": 2000,
+    "C": 2000
+  },
+  "runs": 10,
+  "snapshots": 70,
+  "test_episodes": 3840,
+  "sources": {
+    "evaluate_teacher14.py": "36953116cee31a8db36a8c53fc865ee176357c62db6b93290c03f74fc20a399b",
+    "train_teacher14.py": "d18ebf3d8df380646e25cccfcd1e7a826b74c5cf31bfa855f585108f830f23d4",
+    "teacher14_common.py": "902104fbe9ef1f62081989e1424258fa37035e8980a421a836516bf461c6dd05",
+    "analyze_prompt_runs.py": "c6ef41e260d8c9ffa322a9bfff9a4bcb57b781e247a3ba5efd75d3544d49b835",
+    "analyze_step5_features.py": "21d415dca4f9bccdf64c6f90828b56fb4241de8ebe1c510b8a43c55cd6169b2b",
+    "step5_probes.py": "515f5c57fadf95eeab25d88838d1e1a928a3fe977e593fa18e9b187568a64763",
+    "compare_pretrain_repeats.py": "3e8ac4057b1438f7f51426fb283a82f9b101c0801c7e3a32cb13a283e679398f"
+  },
+  "files": {
+    "by_seed.csv": "3cbf6c1869e0688dcb0bafbac45e84f3ec797e2c412eb912f8b57c4e5c21a402",
+    "features.csv": "e58870684a75a5e597f362e1574a78de1a0a56fafb4c9321ec991b27c6153bb6",
+    "first_crossings.csv": "d0e481279697685be8c70466de874a32b6c69a9ed63be65a702013a171082e2e",
+    "fixed.csv": "a15955e7c2780605ed8bf98f2131546f7adc3e7ba0fee961fb9b4a3b8dc8f30d",
+    "fixed_by_model.csv": "7ffa555e4c4df7f6c3b3d63e45f890cbcb8f21137874e64c3d18c31cbce58fd6",
+    "models.csv": "cb523fb668ed0ee4d88b8e3097ecaf1e425fa0c40340099dc594a115268de3fa",
+    "online.csv": "fc15fc65b0de738d4fccd120b32a98f674aae596bc68fb846735ecbec3fd1793",
+    "paired.csv": "58242b39351cc010338a5871978253d11ae3efcf6155a9cc884c4addb41a0cbf"
+  }
+}

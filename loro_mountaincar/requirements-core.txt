@@ -1,0 +1,10 @@
+# Historical Torch 2.2.1 setup, also used by requirements-llm.txt.
+# Use environment.yml for the default GPU experiment.
+numpy==1.26.4
+gymnasium==0.29.1
+d3rlpy==2.6.1
+torch==2.2.1
+pandas==2.2.3
+matplotlib==3.8.4
+tqdm==4.66.4
+pytest==8.3.5

@@ -1,0 +1,27 @@
+{
+  "fifo_capacity": 100000,
+  "prefilled": 2000,
+  "full_through": 490,
+  "empty_by": 503,
+  "fixed500": 1920,
+  "runs": 30,
+  "sources": "bb0c6f1b0854d44918fc4d2bcdfde98580f387d2eb4242aa4e5a5855723f075d",
+  "probes": "439329f583bdc14b6fdea0afc0aeefc400e55d0dbf44385394a1c84477cfc019",
+  "d3rlpy": "2.6.1",
+  "library": {
+    "dataset/buffers.py": "969a89d77ad615b8c73cf68ed861c85a647ac80a9eb81a75bdcbd2c509a1973f",
+    "dataset/writers.py": "7ee0852d3f213993648ce7b4d230c3853cc801af7b62d03008225298b500f029",
+    "dataset/replay_buffer.py": "0cc7f31323b6f918316474976335192ffc0ce1f37404871597629ddecd4c0aa3",
+    "algos/qlearning/base.py": "e638fbf3df2c15dd58249bebf5a713d01f6fe6ec5d290559544f9a009a1206d9"
+  },
+  "script": "f6473787f0ec0b6a8f931b991708db9f7015d0db815b2a02d0408f258b3b4825",
+  "evaluator": "3e8ac4057b1438f7f51426fb283a82f9b101c0801c7e3a32cb13a283e679398f",
+  "results": {
+    "by_seed": "693e4821422a3f19994178c27f20020633ba4a2ddd01c3f551cb984b0803c47e",
+    "summary": "527d31399e3f6aa1073963601c54887674fa787b61a6b294affd30e705a15c2f",
+    "fixed500": "22cc0006e6798a1a2d92e51b73f47ad8b472fcf32e8daf3363b41784307a8886",
+    "writer_bounds": "f0ebb123cc7e65b0da4304c99366201f71cf5474d9b94dff057a313467b3e5de",
+    "interaction_by_seed": "3a9e883e0c3a0c69b03c0bf9ba4463d210677f792dcab86714ecdd6ded8486d0",
+    "interaction_summary": "c20b1ba098724e65df7b25f48aef6bfe4556fbe244c44e8a16c901f0e324d3b8"
+  }
+}

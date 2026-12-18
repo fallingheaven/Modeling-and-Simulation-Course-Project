@@ -1,0 +1,28 @@
+{
+  "sources": {
+    "10": {
+      "url": "https://github.com/duongnhatthang/LORO-legacy/blob/2fb45b45b832070b7da13f36ce64c07ef47f6220/data/cache_MountainCar_Neps_10.pkl",
+      "sha256": "20e5e5d88d73e77447a54dc6108740876b5df94ee8c900904fd6aeeb55359dc8",
+      "bytes": 1889608,
+      "git_blob": "951b0da78bf422c3fac1b79650fc8f501ff7cb49"
+    },
+    "20": {
+      "url": "https://github.com/duongnhatthang/LORO-legacy/blob/2fb45b45b832070b7da13f36ce64c07ef47f6220/data/cache_MountainCar_Neps_20.pkl",
+      "sha256": "803e900fda5af817fffe732eadc14d7cf7ccc09bb35c5b1b7d2067d4791995e7",
+      "bytes": 1887808,
+      "git_blob": "7654af7c213e44f106d68208e5c3ab739ab19cfc"
+    },
+    "30": {
+      "url": "https://github.com/duongnhatthang/LORO-legacy/blob/2fb45b45b832070b7da13f36ce64c07ef47f6220/data/cache_MountainCar_Neps_30.pkl",
+      "sha256": "56a265c0e701d94977e31d490daee49373f3c26a1e3cf5f7ae0bc09354202089",
+      "bytes": 1886008,
+      "git_blob": "efe7f739eb72d8a1369b5b2ae83d5da188005b63"
+    }
+  },
+  "script": "c69251aca4a392dfbac9d65cdc7614cf194a960c9b4a5af69b94aea15d8fe8a4",
+  "verified_paper_rows": 15,
+  "verified_matrix_rows": 60,
+  "raw_rows": 105,
+  "main_first_rows": 1,
+  "fresh_rows_per_baseline": 5
+}

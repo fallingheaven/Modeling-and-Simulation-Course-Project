@@ -1,0 +1,9 @@
+arm,seed,block,scheduled,first_event,rolling_event,sha256,path,updates
+Raw,42070,0,1,0,0,26c417bcbbf03ef7bd130ba63868d75805b9a9d37df5e6a48c55cad23e39629f,results/improvements/extra/Raw_42070/run/models/b0.d3,0
+Raw,42070,1,1,0,0,26c417bcbbf03ef7bd130ba63868d75805b9a9d37df5e6a48c55cad23e39629f,results/improvements/extra/Raw_42070/run/models/b1.d3,0
+Raw,42070,10,1,0,0,1476bd25dee92abb596601c5879035b4a4e4b448948a70588fe2dfdfde4335d8,results/improvements/extra/Raw_42070/run/models/b10.d3,1742
+Raw,42070,50,1,0,0,22b2026d27cd273c8ac2a91fb6843ebfc83ca3ae1416c48d501bd8554dd4ac5a,results/improvements/extra/Raw_42070/run/models/b50.d3,9742
+Raw,42070,56,0,1,0,eca34a2699e0ba229c89aeb3983f2e4680648c3fe621c57cdcfd1e69a478dff2,results/improvements/extra/Raw_42070/run/models/b56.d3,10942
+Raw,42070,100,1,0,0,c5baf932d66ddfaf2d7515507ebd7d0ca0a9ad7268735f44976328ffaef5d683,results/improvements/extra/Raw_42070/run/models/b100.d3,19742
+Raw,42070,200,1,0,0,5f2ce9e48ead8ba8eecdf1336079bf290a9a4c39cf6e533abe2eb55d90b219e8,results/improvements/extra/Raw_42070/run/models/b200.d3,39742
+Raw,42070,290,1,0,0,bc462e000c55c7f64ac0df1f494351b5fe53b3dd033e2750e3b6f2706e1a17b4,results/improvements/extra/Raw_42070/run/models/b290.d3,57742

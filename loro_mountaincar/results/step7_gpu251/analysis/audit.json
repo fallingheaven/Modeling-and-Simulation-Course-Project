@@ -1,0 +1,19 @@
+{
+  "configs": 6,
+  "seeds": [
+    42069,
+    42070,
+    42071,
+    42072,
+    42073
+  ],
+  "online_offset": 10000,
+  "windows": 150,
+  "reused_windows": 40,
+  "new_blocks": 31250,
+  "fixed_starts": 9600,
+  "early_fixed_starts": 3520,
+  "script_sha256": "5a00103411ef3a19f05dcbff48305e69ef662df58b95a2a6f8134e308e9049bf",
+  "analysis_lib": "44b7f52a71b98abb1baa92d1853b25c34538b6b98cee008f4efa527aa7b627d2",
+  "windows_sha256": "b3e3aa51ae9e2fa6fa6522713cbc14828c7e8424ebb71fc32ece7e893b8d2b1f"
+}

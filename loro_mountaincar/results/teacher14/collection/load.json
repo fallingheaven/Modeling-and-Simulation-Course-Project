@@ -1,0 +1,9 @@
+{
+  "device": "NVIDIA GeForce RTX 4090",
+  "seconds": 29.718000000342727,
+  "model_bytes": 16319858944,
+  "peak_allocated": 17906498048,
+  "peak_reserved": 18574475264,
+  "free_bytes": 7172259840,
+  "layers": 48
+}

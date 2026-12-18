@@ -1,0 +1,308 @@
+{
+  "torch": "2.2.1+cu121",
+  "device": "cuda:0",
+  "environment": "MountainCar-v0",
+  "per_step_reward": -1,
+  "gamma": 0.99,
+  "time_limit": 200,
+  "evaluation": "Frozen greedy checkpoint, Gymnasium terminated flag; same 64 reset seeds, action counts over trajectories",
+  "reset_seeds": [
+    100000,
+    100063
+  ],
+  "states_position_velocity": [
+    [
+      -0.5,
+      0.0
+    ],
+    [
+      -0.4000000059604645,
+      0.019999999552965164
+    ],
+    [
+      -0.6000000238418579,
+      -0.019999999552965164
+    ]
+  ],
+  "actions": [
+    "left",
+    "coast",
+    "right"
+  ],
+  "checkpoints": {
+    "initial": {
+      "sha256": "96b8311cd4ce2fb539bc88214c2652abbbf2de252260fc321e755416b78fb1e6",
+      "q_values": [
+        [
+          -13.227469444274902,
+          -13.208616256713867,
+          -13.215578079223633
+        ],
+        [
+          -12.911828994750977,
+          -12.887022972106934,
+          -12.901333808898926
+        ],
+        [
+          -13.575150489807129,
+          -13.563559532165527,
+          -13.562468528747559
+        ]
+      ],
+      "actions": [
+        1,
+        1,
+        2
+      ]
+    },
+    "round_01_block_290": {
+      "sha256": "3a04172d7c766d099b339059515ec1b424009490254c1a08674ac9ba314a326f",
+      "q_values": [
+        [
+          -94.89891052246094,
+          -94.89999389648438,
+          -94.90019989013672
+        ],
+        [
+          -94.89883422851562,
+          -94.9016342163086,
+          -94.90287780761719
+        ],
+        [
+          -94.8935546875,
+          -94.8910140991211,
+          -94.89017486572266
+        ]
+      ],
+      "actions": [
+        0,
+        0,
+        2
+      ]
+    },
+    "round_01_block_5990": {
+      "sha256": "12116455eeb3de1d0ea077f8fda75f7a266a28fd8d5eb5db06bf819a6a85caa7",
+      "q_values": [
+        [
+          1716714.625,
+          1627990.625,
+          1457013.625
+        ],
+        [
+          1937222.125,
+          2098738.25,
+          2232659.0
+        ],
+        [
+          2049938.25,
+          1995350.125,
+          1893237.25
+        ]
+      ],
+      "actions": [
+        0,
+        2,
+        0
+      ],
+      "fixed_starts": {
+        "success": 64,
+        "trials": 64,
+        "mean_return": -137.203125,
+        "mean_peak_position": 0.5238926978781819,
+        "best_peak_position": 0.5408307313919067,
+        "action_counts": {
+          "left": 2187,
+          "coast": 303,
+          "right": 6291
+        }
+      }
+    },
+    "round_02_block_290": {
+      "sha256": "464dfd925f10df261006b81e8e7170c8c1fc98a619ba8f7df972f93e9b77448a",
+      "q_values": [
+        [
+          2477115.75,
+          2422028.5,
+          2280647.5
+        ],
+        [
+          2835150.75,
+          3177980.75,
+          3529858.5
+        ],
+        [
+          2908064.25,
+          2916055.0,
+          2893201.75
+        ]
+      ],
+      "actions": [
+        0,
+        2,
+        1
+      ],
+      "fixed_starts": {
+        "success": 64,
+        "trials": 64,
+        "mean_return": -132.359375,
+        "mean_peak_position": 0.5166406529024243,
+        "best_peak_position": 0.5372148752212524,
+        "action_counts": {
+          "left": 1770,
+          "coast": 228,
+          "right": 6473
+        }
+      }
+    },
+    "round_02_block_5990": {
+      "sha256": "beae61cb0f12ab7046291ad8680247872b78b66cc43b767958d6c68b25671c6a",
+      "q_values": [
+        [
+          992919.5625,
+          -350062.3125,
+          -2916949.0
+        ],
+        [
+          2452490.75,
+          767327.3125,
+          -1906940.0
+        ],
+        [
+          1039709.9375,
+          2416547.75,
+          2501219.25
+        ]
+      ],
+      "actions": [
+        0,
+        0,
+        2
+      ],
+      "fixed_starts": {
+        "success": 0,
+        "trials": 64,
+        "mean_return": -200.0,
+        "mean_peak_position": -0.501789425034076,
+        "best_peak_position": -0.33255836367607117,
+        "action_counts": {
+          "left": 6362,
+          "coast": 5359,
+          "right": 1079
+        }
+      }
+    },
+    "round_05_block_5990": {
+      "sha256": "f0d14fb6907a278d29105351d521fa208e6db762bde26f7fd8c52e52e1a44b15",
+      "q_values": [
+        [
+          -203855.9375,
+          -52622.34765625,
+          2801.715087890625
+        ],
+        [
+          297169.71875,
+          386421.90625,
+          507777.21875
+        ],
+        [
+          -595956.0,
+          369311.78125,
+          1170116.5
+        ]
+      ],
+      "actions": [
+        2,
+        2,
+        2
+      ],
+      "fixed_starts": {
+        "success": 0,
+        "trials": 64,
+        "mean_return": -200.0,
+        "mean_peak_position": -0.39925775956362486,
+        "best_peak_position": -0.39862367510795593,
+        "action_counts": {
+          "left": 743,
+          "coast": 583,
+          "right": 11474
+        }
+      }
+    }
+  },
+  "round2_reward_windows": [
+    {
+      "first_block": 1,
+      "last_block": 500,
+      "mean_return": -136.6,
+      "scored_above_minus200": 499
+    },
+    {
+      "first_block": 501,
+      "last_block": 1000,
+      "mean_return": -134.658,
+      "scored_above_minus200": 499
+    },
+    {
+      "first_block": 1001,
+      "last_block": 1500,
+      "mean_return": -135.484,
+      "scored_above_minus200": 491
+    },
+    {
+      "first_block": 1501,
+      "last_block": 2000,
+      "mean_return": -139.408,
+      "scored_above_minus200": 479
+    },
+    {
+      "first_block": 2001,
+      "last_block": 2500,
+      "mean_return": -146.616,
+      "scored_above_minus200": 449
+    },
+    {
+      "first_block": 2501,
+      "last_block": 3000,
+      "mean_return": -156.126,
+      "scored_above_minus200": 396
+    },
+    {
+      "first_block": 3001,
+      "last_block": 3500,
+      "mean_return": -163.25,
+      "scored_above_minus200": 353
+    },
+    {
+      "first_block": 3501,
+      "last_block": 4000,
+      "mean_return": -165.858,
+      "scored_above_minus200": 335
+    },
+    {
+      "first_block": 4001,
+      "last_block": 4500,
+      "mean_return": -179.57,
+      "scored_above_minus200": 231
+    },
+    {
+      "first_block": 4501,
+      "last_block": 5000,
+      "mean_return": -198.774,
+      "scored_above_minus200": 50
+    },
+    {
+      "first_block": 5001,
+      "last_block": 5500,
+      "mean_return": -199.096,
+      "scored_above_minus200": 79
+    },
+    {
+      "first_block": 5501,
+      "last_block": 5990,
+      "mean_return": -199.9204081632653,
+      "scored_above_minus200": 13
+    }
+  ],
+  "round2_last_score_above_minus200": 5662,
+  "round5_export_matches_live_checkpoint_at_probes": true
+}

@@ -1,0 +1,46 @@
+{
+  "config": {
+    "arm": "random",
+    "seed": 42071,
+    "segment": 2,
+    "mode": "carry",
+    "blocks": 290
+  },
+  "fingerprint": {
+    "files": {
+      "train.py": "6e1a4f80dcd305b3bb42568d6c05a902e059222327cc529ec5845fe3ae271e41",
+      "experiment_state.py": "aae0425be901841ef4b9b37fa0228cd052443e8f5a355eea0285e665402cec2e",
+      "dataset_utils.py": "2b3768da4ce516ba9f071b1c12d706f311113fa9cb00fa1c36df35b90b44f132",
+      "mountaincar_core.py": "8752838226081ad793f470971e49bd3e9dbcdb9812304d7868c7ef863b35dd6a"
+    },
+    "versions": {
+      "torch": "2.5.1+cu121",
+      "d3rlpy": "2.6.1",
+      "gymnasium": "0.29.1",
+      "numpy": "2.2.6"
+    },
+    "torch_threads": 16,
+    "runner": "28a3def6f337b5d709a4c826ddbf8adc273f519e4ba9a1ba1935e9ea08e46eb9",
+    "parent": "results/gpu_transition_ablation_controlled_5seed/random_author_shift__seed42071",
+    "parent_sha256": "dd22794560fcbe3fc707931aabe726aa9efa6dd497e4f8157a2321784d8de5e6",
+    "parent_model_sha256": "0a9d744d243092af1c4c2f7aff667c74a38ceb52647db7c8d76aa91bd9cad413",
+    "initial_sha256": "f840c70b04114e90b79f901122cf1f05d18b9d71867302468eee66b4724d7ddf",
+    "resolved_device": "cuda:0"
+  },
+  "start_step": 1200742,
+  "initial_rng_sha256": "c4d8eb766c2b0193a14fbb3762c64dd4c50178168882083970a999da81f2fdc0",
+  "ready_rng_sha256": "346d72f6ed6b9f5a6bd9a49fec691e594899cd46bad8492359c4ba0b6bbee0ca",
+  "initial_returns": [
+    -200.0,
+    -200.0,
+    -200.0,
+    -200.0,
+    -200.0,
+    -200.0,
+    -200.0,
+    -200.0,
+    -200.0,
+    -200.0
+  ],
+  "buffer_count": 0
+}

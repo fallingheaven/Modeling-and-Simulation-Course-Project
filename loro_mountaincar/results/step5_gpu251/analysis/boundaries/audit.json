@@ -1,0 +1,8 @@
+{
+  "full": true,
+  "pairs": 24,
+  "first_block_unchanged": 48,
+  "same_parent_and_rng": 24,
+  "matched_5990_sha256": "a850fb755ad35be3f7af5f32e85f61602247380bba2135558a1b14a04757e930",
+  "step4_archive_sha256": "06ae6447ca7aba6ad87fdb0c86e960920491513ebbd32a9e638be3e874a9a4cd"
+}

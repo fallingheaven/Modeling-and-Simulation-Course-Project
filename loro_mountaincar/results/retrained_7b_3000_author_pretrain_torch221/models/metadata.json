@@ -1,0 +1,36 @@
+{
+  "config": {
+    "seed": 42069,
+    "pretrain_steps": 3000,
+    "pretrain_episodes": 10,
+    "batch_size": 256,
+    "gamma": 0.99,
+    "learning_rate": 5e-05,
+    "target_update_interval": 200
+  },
+  "initialization": "fresh DoubleDQN, no pretrained weights",
+  "model_sha256": "4c4333516a98a00eb558d8b4d73b05af28c863387fa5ec458321ae3a4029b2f5",
+  "grad_step": 3000,
+  "data_sha256": "1f7cf717b310655fa697fb4194a259e49559402a95f9271d13c98c4c22e8c2f2",
+  "upstream_source_sha256": "19d4b21ffa460b8e6902fd6dede08dbf1dda8130284271a5f2d3ae57aa44bae1",
+  "executed_source_sha256": "8932cd53bd2b90e3d4b1be25b2917b94df1b9fdea81112fa63078f51bfaa9fcf",
+  "data_rows": 2000,
+  "device": "cuda:0",
+  "versions": {
+    "torch": "2.2.1+cu121",
+    "d3rlpy": "2.6.1",
+    "gymnasium": "0.29.1",
+    "numpy": "1.26.4",
+    "scipy": "1.12.0"
+  },
+  "comparison_after_pretraining": {
+    "published": {
+      "q_network_max_abs": 0.003882313147187233,
+      "action_agreement_10000": 9955
+    },
+    "previous_local": {
+      "q_network_max_abs": 0.001308739185333252,
+      "action_agreement_10000": 9949
+    }
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "seed": 42073,
+  "fingerprint": {
+    "files": {
+      "train.py": "6e1a4f80dcd305b3bb42568d6c05a902e059222327cc529ec5845fe3ae271e41",
+      "experiment_state.py": "aae0425be901841ef4b9b37fa0228cd052443e8f5a355eea0285e665402cec2e",
+      "dataset_utils.py": "2b3768da4ce516ba9f071b1c12d706f311113fa9cb00fa1c36df35b90b44f132",
+      "mountaincar_core.py": "8752838226081ad793f470971e49bd3e9dbcdb9812304d7868c7ef863b35dd6a"
+    },
+    "versions": {
+      "torch": "2.5.1+cu121",
+      "d3rlpy": "2.6.1",
+      "gymnasium": "0.29.1",
+      "numpy": "2.2.6"
+    },
+    "torch_threads": 16,
+    "corpus": "dabdea762d936ecd13479875ea9128ad76afc6897c8835b7fbf0c0b391254db8",
+    "method": {
+      "source": "Z",
+      "objective": "td",
+      "fmt": "author_shift",
+      "interval": 200
+    },
+    "runner": "1214e4f4f841c8c427d001d89f6c7e8abd32f1064ee780b1d451c44830e55f4e",
+    "dependencies": {
+      "improvement_data.py": "404b211ccaee5a667b102a954a40c6e056898097a772bcc1825a6657c1642501",
+      "prompt_pair.py": "bb8a3a7afbed40e01cdbe7dbf00d2a202fa1ba2fe0f6a88a8ab3f6d31b4c988e",
+      "run_step5_boundary.py": "28a3def6f337b5d709a4c826ddbf8adc273f519e4ba9a1ba1935e9ea08e46eb9",
+      "run_step5_short.py": "62237efbc175ac3496e0ea6322a46763f8ec8c59b023912ee5b3db7472764a3b"
+    }
+  },
+  "models": {
+    "200": "db082f6c23a030ec393ad9d49e88fdf25f8f0c97ef161a8a7f2a0d73f593227d",
+    "1000": "d8bb680246566cf290b7ced4f33297bdbafe970d82e1b4b358537f0bc04d0823",
+    "3000": "7fafc483485f264d919be16ebdd5d49a2353ab06cc810ab823bc656c10dec5be"
+  },
+  "returns": [
+    -200.0,
+    -200.0,
+    -200.0,
+    -200.0,
+    -200.0,
+    -200.0,
+    -200.0,
+    -200.0,
+    -200.0,
+    -200.0
+  ],
+  "updates": 3000,
+  "seconds": 19.313000000081956,
+  "transitions": 2000,
+  "metrics": [
+    {
+      "epoch": 1,
+      "loss": 0.1294585783453658
+    },
+    {
+      "epoch": 2,
+      "loss": 0.021365635159891098
+    },
+    {
+      "epoch": 3,
+      "loss": 0.025744473055674462
+    },
+    {
+      "epoch": 4,
+      "loss": 0.032575724510170406
+    },
+    {
+      "epoch": 5,
+      "loss": 0.03721499255785602
+    },
+    {
+      "epoch": 6,
+      "loss": 0.039330234856315656
+    },
+    {
+      "epoch": 7,
+      "loss": 0.04144778457710345
+    },
+    {
+      "epoch": 8,
+      "loss": 0.046156300495786125
+    },
+    {
+      "epoch": 9,
+      "loss": 0.0498278293540352
+    },
+    {
+      "epoch": 10,
+      "loss": 0.056200591432861983
+    },
+    {
+      "epoch": 11,
+      "loss": 0.053982683125213954
+    },
+    {
+      "epoch": 12,
+      "loss": 0.06404447526409057
+    },
+    {
+      "epoch": 13,
+      "loss": 0.06872118094644974
+    },
+    {
+      "epoch": 14,
+      "loss": 0.06932489568920573
+    },
+    {
+      "epoch": 15,
+      "loss": 0.06886546280700713
+    }
+  ]
+}

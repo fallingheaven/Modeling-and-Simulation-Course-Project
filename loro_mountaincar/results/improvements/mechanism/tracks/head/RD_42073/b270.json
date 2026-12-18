@@ -1,0 +1,10 @@
+{
+  "code": "ff854bbb1b4f990228e2444a2ae3a87649dfe743b964daa4914e0279c4d25125",
+  "kind": "head",
+  "arm": "RD",
+  "seed": 42073,
+  "block": 270,
+  "model": "results/improvements/archive32/HeadRD_42073/run/models/b270.d3",
+  "sha256": "07952b843375495e536dca795fab53873dc43b1c08e9d0bfc992fd6f511fb492",
+  "table": "5b25c350a3e3e76639204e0e3be80955d47c1f62f9ad96da2079f0d8e41111ee"
+}

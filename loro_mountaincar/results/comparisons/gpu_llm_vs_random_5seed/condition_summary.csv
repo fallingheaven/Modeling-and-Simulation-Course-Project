@@ -1,0 +1,3 @@
+condition,seeds,cumulative_return_mean,cumulative_return_sample_std,learning_curve_area_mean,learning_curve_area_sample_std,last_100_mean,last_500_mean,fixed_start_successes,fixed_start_trials,reached_-170,reached_-150
+LLM pretrain,5,-905779.2,37704.21515825517,292220.8,37704.21515825519,-128.822,-129.6684,320,320,5,5
+Random pretrain,5,-830441.8,29552.902043623406,367558.2,29552.902043623395,-134.496,-133.6248,320,320,5,5

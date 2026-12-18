@@ -1,0 +1,16 @@
+arm,seed,block,scheduled,first_event,rolling_event,sha256,path,updates
+RD,42073,0,1,0,0,920e7806f60c6314fd5688f408381e4c7c855c35c18834cd419248fe372166c5,results/improvements/train/RD_42073/b270/models/b0.d3,3000
+RD,42073,1,1,0,0,920e7806f60c6314fd5688f408381e4c7c855c35c18834cd419248fe372166c5,results/improvements/train/RD_42073/b270/models/b1.d3,3000
+RD,42073,2,0,0,0,949ba54351efdc8ac586e21be6a5edbcf27129bbce4dc570fd7cafdbf4f3c444,results/improvements/train/RD_42073/b270/models/b2.d3,3142
+RD,42073,3,0,0,0,d63cef8b8dba8c8d70a8b2e8dd9e49474cd7dbcd56e7ab705ea676a22929708c,results/improvements/train/RD_42073/b270/models/b3.d3,3342
+RD,42073,5,0,0,0,1987eb25718dd84d34a28ee134be7c7f022e2d75902567d8df307fd31021bf30,results/improvements/train/RD_42073/b270/models/b5.d3,3742
+RD,42073,6,0,1,0,919552e089151db72d5c0446faa065d81b544181c88816592c7ad6b5d37844be,results/improvements/train/RD_42073/b270/models/b6.d3,3942
+RD,42073,10,1,0,0,dedac3aaf2a561ce88f4670ca24237299cc0c00d0caa284b036a6b417a85dba3,results/improvements/train/RD_42073/b270/models/b10.d3,4742
+RD,42073,20,0,0,0,c9fc36a4a4af770375532f1e4b27a97a6d6f7ec4be371897ad8eb47e4adf2257,results/improvements/train/RD_42073/b270/models/b20.d3,6742
+RD,42073,23,0,0,1,7598919d5fc5436fb8af9a2cf39848a3460e40f6683e103c98664011886d30d6,results/improvements/train/RD_42073/b270/models/b23.d3,7342
+RD,42073,50,1,0,0,3382770b7fef0107e5c31ae6eddb2f8267c848cda433e24d1540efbd927c5379,results/improvements/train/RD_42073/b270/models/b50.d3,12742
+RD,42073,100,1,0,0,dff452548713c81a9e3d38197cac114fb016c7b89adbe6c94260b7ab8a1d0d56,results/improvements/train/RD_42073/b270/models/b100.d3,22742
+RD,42073,150,0,0,0,7077e7c06718c85440d9f233ca41826ed9a8f2ea4c4c70576b1d6e389520d525,results/improvements/train/RD_42073/b270/models/b150.d3,32742
+RD,42073,200,1,0,0,0b976e79acade69d439d5cd19b0b786c85d7595bafff0e30b8b3c9c746b6cc30,results/improvements/train/RD_42073/b270/models/b200.d3,42742
+RD,42073,250,0,0,0,52ee2811c0589f90f7c206967520f7828e382f7616ceda8c821dd0c15d94ab93,results/improvements/train/RD_42073/b270/models/b250.d3,52742
+RD,42073,270,1,0,0,2b02d6e91693368508a05d524360e4935083a22183bd3301dd3d079f3ea29296,results/improvements/train/RD_42073/b270/models/b270.d3,56742

@@ -1,0 +1,17 @@
+{
+  "arm": "tune_llm",
+  "seed": 42069,
+  "blocks": 1000,
+  "target_update_interval": 200,
+  "frozen": false,
+  "interval_control": false,
+  "completed": 1000,
+  "status": "complete",
+  "grad_step": 199742,
+  "first_online": -200.0,
+  "last100": -200.0,
+  "model_sha256": "43fc9a17a689bb35df1c1216300d1ed38908e5b702c61657e1475d7557a13c94",
+  "checkpoint_sha256": "6f5369ffa785235930ada8cbfc253d5f33cf17eec3d54ac6a29aa861ece889c2",
+  "curve_sha256": "acea2b865ec78e13f71dfdda85072453f975eb453f689be568d5e83a28f87ffe",
+  "online_290": -58000.0
+}

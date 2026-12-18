@@ -1,0 +1,11 @@
+pretrain_device,metric,seed_mean,sample_std
+CPU,full_round_cumulative_return,-1069104.3333333333,223220.93538540092
+CPU,first_improved_block,341.5,2.1213203435596424
+CPU,improved_blocks,1708.6666666666667,2958.6314967115004
+CPU,last_100_mean_return,-174.86333333333334,43.537983799589675
+CPU,figure2_prefix_cumulative_return,-60000.0,0.0
+CUDA,full_round_cumulative_return,-869014.6666666666,46882.143309935534
+CUDA,first_improved_block,407.3333333333333,176.52289747603095
+CUDA,improved_blocks,4497.0,884.6699949698758
+CUDA,last_100_mean_return,-130.44333333333336,5.170544781097372
+CUDA,figure2_prefix_cumulative_return,-59963.666666666664,62.931179341669214

@@ -1,0 +1,337 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:">
+<title>MountainCar · 对照轨迹回放</title>
+<style>
+:root{color-scheme:light dark;--page:#f3f6f5;--paper:#fff;--ink:#172e3b;--sub:#4e646e;--edge:#ccdadb;--soft:#eaf2ef;
+--line:#8da9a4;--teal:#007463;--blue:#245fa6;--orange:#b84b13;--gray:#87979e;--flag:#a03b36;--white:#fff;
+font:15px/1.6 "Microsoft YaHei","PingFang SC",system-ui,sans-serif;font-variant-numeric:tabular-nums}
+@media(prefers-color-scheme:dark){:root{--page:#0e191f;--paper:#16262e;--ink:#e0f0f1;--sub:#afc6ca;--edge:#3a5157;--soft:#20383c;--line:#779494;--teal:#61d8c2;--blue:#80bafa;--orange:#ffa978;--gray:#9cabb0;--flag:#ff9385;--white:#12252d}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--page);color:var(--ink)}
+main{max-width:1120px;margin:auto;padding:24px 26px}
+header{display:flex;align-items:center;gap:10px;justify-content:space-between;flex-wrap:wrap}
+h1,p,h2{margin:0}
+h1{font-size:clamp(1.3rem,3vw,1.88rem);font-weight:700;letter-spacing:-.4px}
+h2{font-size:1.1rem}
+.kicker{font-size:.76rem;letter-spacing:1.8px;color:var(--teal);font-weight:700}
+#intro{font-size:.94rem;color:var(--sub);margin:.3rem 0 .95rem}
+.selectors,.sides{display:grid;gap:16px}
+.selectors{grid-template-columns:1.25fr .7fr 1fr}
+label{display:grid;gap:3px;min-width:0;color:var(--sub);font-size:.88rem}
+button,select{border:1px solid var(--edge);border-radius:7px;height:40px;padding:0 .7rem;background:var(--paper);font:inherit;color:var(--ink);cursor:pointer}
+select{width:100%;font-size:.95rem}
+button:hover,select:hover{border-color:var(--teal)}
+button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+button.primary{border-color:var(--teal);background:var(--teal);color:var(--white);font-weight:700;min-width:5rem}
+.sides{grid-template-columns:repeat(2,minmax(0,1fr));margin:16px 0}
+.panel,.playback{min-width:0;border:1px solid var(--edge);border-radius:13px;background:var(--paper);padding:15px 18px}
+.subhead{display:grid;align-items:end;grid-template-columns:auto 1fr 8rem;gap:10px}
+@media(max-width:450px),(min-width:801px) and (max-width:965px){
+ .panel .subhead{grid-template-columns:auto minmax(0,1fr);gap:5px}
+ .panel .subhead h2{grid-row:span 2;align-self:center}
+ .panel .subhead label{display:grid;grid-template-columns:minmax(62px,5.3rem) minmax(0,1fr);align-items:center}
+ .panel .subhead select{font-size:.88rem;padding:0 .2rem}
+}
+.letter{color:var(--teal);padding:0 0 6px}
+.verdict{display:flex;justify-content:space-between;align-items:baseline;gap:8px;flex-wrap:wrap;margin:12px 0 0}
+.goal{color:var(--teal)}
+.fail{color:var(--sub)}
+.meta,.legend,footer{color:var(--sub);font-size:.84rem}
+canvas{width:100%;display:block}
+.land{height:163px}
+.path{height:117px;margin-top:5px}
+.nums{border-top:1px solid var(--edge);padding-top:8px;display:flex;gap:10px;justify-content:space-between;flex-wrap:wrap;color:var(--sub);font-size:.85rem}
+.nums span{white-space:nowrap}
+.nums b{color:var(--ink);font-size:1rem}
+.power{min-width:6.8em;text-align:right}
+.legend,.playback,.row,.legend>span{display:flex;align-items:center;flex-wrap:wrap}
+.legend{gap:12px;margin-bottom:9px;justify-content:center}
+.legend>span{gap:5px}
+.badge{display:inline-block;width:13px;height:9px;background:var(--gray);border-radius:2px}
+.b0{background:var(--blue)}.b2{background:var(--orange)}
+.playback{gap:13px;padding:12px 16px}
+.row{gap:7px}
+#tick{min-width:6.5em;text-align:center;font-weight:bold}
+input[type=range]{flex:1;min-width:120px;accent-color:var(--teal);height:33px}
+#speed{width:5.8rem;height:38px}
+details{margin-top:14px;padding:0 3px}
+summary{cursor:pointer;color:var(--ink)}
+footer p{margin:.35rem 0 0;max-width:75em}
+[hidden]{display:none!important}
+#notice{color:var(--flag);font-weight:600}
+@media(max-width:800px){main{padding:14px}.sides{grid-template-columns:1fr}.selectors{grid-template-columns:1fr 1fr}.selectors label:first-child{grid-column:1/-1}.land{height:140px}.path{height:110px}.sides,.selectors{gap:9px}.panel{padding:12px 14px}.playback{gap:8px}.subhead{grid-template-columns:auto minmax(0,1fr) minmax(85px,7rem)}}
+@media(max-width:520px){:root{font-size:14px}main{padding:11px}.panel{padding:10px}.row{order:2}.playback{justify-content:space-between;padding:10px}.playback input{flex:1 1 100%;order:1}.playback select{order:3}.playback button{padding:0 .56em}.nums{gap:3px}.power{min-width:4em}.letter{padding-bottom:8px}.subhead{gap:6px}#tick{min-width:5.7em}.selectors{grid-template-columns:.83fr 1.17fr}button,select{height:44px;padding:0 .32rem}.legend{gap:9px}.land{height:120px}.path{height:103px}.verdict{gap:2px}.verdict strong{font-size:1rem}.meta{font-size:.8rem}}
+</style>
+</head>
+<body>
+<main>
+<header><div><p class="kicker">MOUNTAINCAR &nbsp; / &nbsp; 固定起点复测</p><h1>小车什么时候学会借坡加速？</h1></div><span class="meta" id="archive"></span></header>
+<p id="intro">左右两局从同一位置静止出发。拖动时间轴，比较施力方向、位置和速度。每局最多 200 步。</p>
+<p id="notice" role="alert" hidden></p>
+<div class="selectors">
+<label>对照方式<select id="preset"></select></label>
+<label>训练种子<select id="seed"></select></label>
+<label>评估起点与初始位置<select id="start"></select></label>
+</div>
+<div class="sides" id="panels"></div>
+<div class="legend"><span>实线为位置</span><span><i class="badge b0"></i>← 左推</span><span><i class="badge"></i>滑行</span><span><i class="badge b2"></i>右推 →</span><span>虚线为到顶位置</span></div>
+<div class="playback">
+<div class="row"><button type="button" class="primary" id="play">播放</button><button type="button" id="home">回到起点</button></div>
+<output id="tick" for="time"></output>
+<input type="range" min="0" max="200" step="1" value="0" id="time" aria-label="已完成的环境步数">
+<select id="speed" aria-label="播放速度"><option value="8">慢速</option><option value="20" selected>正常</option><option value="50">快速</option></select>
+</div>
+<footer><details><summary>怎样读这个对照</summary>
+<p>选择训练阶段时，第 0 块表示在线训练开始前。选择“换头组合”时，该时点已完成换头。第 1 块只收集数据，模型与第 0 块相同。此后每块包含 200 步训练交互。回放使用保存的模型在固定起点上重新贪心评估，未混入训练时的随机探索。</p>
+<p>施力显示当前状态下将执行的动作。小车可能仍在向相反方向滑行。下方色带按时间标出整局动作，空白部分代表该局已经结束。两局分别在到顶或第 200 步停下。每个面板还列出该模型在相同 64 个起点中的到顶数。</p>
+<p>“清空 Adam”只移除优化器的内部历史。“换头组合”同时替换决策头、重置 Adam、同步目标网络，只在 32B 首批五个训练种子上做过。7B 只测了首批五个种子。选项仅提供双方共同拥有的训练种子和实际保存的模型。</p>
+<p>7B、32B 均为作者提供的示范缓存。三种离线训练使用同一组 30 局起点和每局前 100 步。离线后全部接原版 DDQN。页面离线读取记录的动作和初始位置，按原环境动力学重建画面。遇到跨语言舍入差异的整局直接使用存档状态。已逐步核对位置、速度与终止标志。示意坡面的纵轴按显示空间缩放。</p>
+</details></footer>
+</main>
+<template id="panel">
+<section class="panel">
+<div class="subhead"><h2 class="letter"></h2><label>模型与处理<select class="which"></select></label><label>训练阶段<select class="when"></select></label></div>
+<div class="verdict" aria-live="polite"><strong class="result"></strong><span class="meta total"></span></div>
+<canvas class="land" role="img" aria-label="小车在山坡上的当前位置"></canvas>
+<div class="nums"><span>位置 <b class="px"></b></span><span>速度 <b class="pv"></b></span><span class="power"><b class="pa"></b></span></div>
+<canvas class="path" role="img" aria-label="本局位置曲线与左推、滑行、右推时间条"></canvas>
+</section>
+</template>
+<script id="archive-data" type="application/json">__MOUNTAINCAR_JSON__</script>
+<script id="physics">
+"use strict";
+function decode(code){
+  const actions=[];
+  if(!Array.isArray(code) || !code.length || code.length>200)throw Error("轨迹长度不符");
+  for(const [a,n] of code){
+    if(!Number.isInteger(a) || a<0 || a>2)throw Error("动作代码无效");
+    if(!Number.isInteger(n) || n<1 || actions.length+n>200)throw Error("轨迹长度不符");
+    for(let i=0;i<n;i++)actions.push(a);
+  }
+  return actions;
+}
+function replay(x,code,win){
+  let v=0,goal=false;
+  const actions=decode(code),states=new Float32Array(2*(actions.length+1));
+  states[0]=x;
+  actions.forEach((a,j)=>{
+    if(goal)throw Error("终止后有多余动作");
+    v+=(a-1)*.001+Math.cos(3*x)*(-.0025);
+    v=Math.min(.07,Math.max(-.07,v));
+    x=Math.min(.6,Math.max(-1.2,x+v));
+    if(x===-1.2 && v<0)v=0;
+    states[2*j+2]=x;states[2*j+3]=v;
+    goal=x>=.5 && v>=0;
+  });
+  if(goal!==win || (!win && actions.length!==200))throw Error("到顶标志或时限不符");
+  return {states,actions,goal,T:actions.length};
+}
+function loadTrial(d,id,i){
+  const exact=d.recorded[id+":"+i];
+  if(!exact)return replay(d.starts[i],d.actions[id>>1],Boolean(id&1));
+  const states=new Float32Array(exact), actions=decode(d.actions[id>>1]);
+  if(states.length!==2*(actions.length+1))throw Error("存档长度不符");
+  return {states,actions,goal:Boolean(id&1),T:actions.length};
+}
+</script>
+<script id="viewer">
+"use strict";
+const $=id=>document.getElementById(id), D=JSON.parse($("archive-data").textContent);
+const presets=[
+ ["离线结束与第 10 块","keep/RBC",0,"keep/RBC",10],
+ ["第 10 块与第 50 块","keep/RBC",10,"keep/RBC",50],
+ ["行为克隆 · 7B 与 32B","keep/M7BC",10,"keep/RBC",10],
+ ["32B · 原版与行为克隆","keep/R",10,"keep/RBC",10],
+ ["32B · 动作监督与行为克隆","keep/RD",10,"keep/RBC",10],
+ ["32B · 继承与清空 Adam","keep/RBC",10,"reset/RBC",10],
+ ["32B · 清空 Adam 与换头组合","reset/RBC",10,"head/RBC",10]
+];
+const preset=$("preset"),seed=$("seed"),start=$("start"),time=$("time"),play=$("play");
+const custom="custom";
+let timer=0, previous=0, elapsed=0;
+function option(s,v,label){s.add(new Option(label,String(v)))}
+function valid(group){return Object.prototype.hasOwnProperty.call(D.trials,group)}
+function title(group){
+ const [k,a]=group.split("/");
+ const text=D.arms[a];
+ return k==="keep"?text:text.replace("行为克隆","克隆").replace("原版 DDQN","原版").replace("动作监督","监督")+" · "+D.kinds[k];
+}
+function options(s,arr,value,caption=String){
+ s.replaceChildren();
+ arr.forEach(j=>option(s,j,caption(j)));
+ if(arr.includes(String(value)))s.value=String(value);
+}
+function data(group,s,b){
+ if(!Number(b)&&group.startsWith("reset/"))group=group.replace("reset/","keep/");
+ return D.trials[group]?.[s]?.[b];
+}
+function selection(group,s){
+ const a=Object.keys(D.trials[group]?.[s]||{});
+ if(group.startsWith("reset/")&&data(group,s,0))a.unshift("0");
+ return a.sort((x,y)=>Number(x)-Number(y));
+}
+function halt(){
+ if(timer)cancelAnimationFrame(timer);timer=0;
+ play.textContent=Number(time.value)>=Number(time.max)?"重播":"播放";
+}
+function canvas(c){
+ const r=c.getBoundingClientRect(),w=r.width,h=r.height,scale=window.devicePixelRatio||1;
+ if(c.width!==Math.round(w*scale)||c.height!==Math.round(h*scale)){
+   c.width=Math.round(w*scale);c.height=Math.round(h*scale);
+ }
+ const g=c.getContext("2d");
+ g.setTransform(scale,0,0,scale,0,0);g.clearRect(0,0,w,h);
+ g.font='12px "Microsoft YaHei",sans-serif';g.textBaseline="middle";
+ return [g,w,h];
+}
+function line(g,x,y,X,Y,color,width=1){
+ g.beginPath();g.moveTo(x,y);g.lineTo(X,Y);g.lineWidth=width;g.strokeStyle=color;g.stroke();
+}
+function drawLand(el,x,a,col){
+ const [g,w,h]=canvas(el),W=w-38,H=h-52;
+ const X=z=>19+W*(z+1.2)/1.8, Y=z=>30+H*(1-Math.sin(3*z))/2;
+ g.fillStyle=col.soft;g.strokeStyle=col.line;g.lineWidth=1.8;
+ g.beginPath();
+ for(let i=0;i<=220;i++){let z=-1.2+1.8*i/220;if(i)g.lineTo(X(z),Y(z));else g.moveTo(X(z),Y(z));}
+ g.stroke();g.lineTo(X(.6),h-6);g.lineTo(X(-1.2),h-6);g.closePath();g.fill();
+ const fx=X(.5),fy=Y(.5);
+ line(g,fx,fy,fx,fy-24,col.ink,1.4);
+ g.beginPath();g.moveTo(fx,fy-24);g.lineTo(fx+15,fy-19);g.lineTo(fx,fy-14);g.fillStyle=col.flag;g.fill();
+ g.fillStyle=col.sub;g.textAlign="right";g.fillText("终点 0.50",x>.03?X(-.34):fx-9,fy-18);
+ g.textAlign="left";g.fillText("−1.20",5,h-18);
+ const sx=D.starts[Number(start.value)];
+ g.save();g.setLineDash([3,3]);line(g,X(sx),Y(sx)+6,X(sx),Y(sx)-35,col.line);g.restore();
+ const cx=X(x),cy=Y(x);
+ g.save();g.translate(cx,cy);g.rotate(Math.atan2(-H*1.5*Math.cos(3*x),W/1.8));
+ g.fillStyle=col.teal;g.beginPath();g.moveTo(-14,-6);g.lineTo(-14,-12);g.lineTo(-9,-13);g.lineTo(-5,-19);g.lineTo(5,-19);g.lineTo(10,-13);g.lineTo(14,-12);g.lineTo(14,-6);g.closePath();g.fill();
+ g.fillStyle=col.paper;g.beginPath();g.moveTo(-6,-13);g.lineTo(-3,-17);g.lineTo(3,-17);g.lineTo(7,-13);g.fill();
+ for(let dx of [-8,8]){
+  g.beginPath();g.arc(dx,-4,4,0,7);g.fillStyle=col.ink;g.fill();
+  g.beginPath();g.arc(dx,-4,1.7,0,7);g.fillStyle=col.paper;g.fill();
+ }
+ g.restore();
+ if(a===0||a===2){
+  const dir=a-1,xx=Math.max(20,Math.min(w-20,cx)),yy=Math.max(7,cy-32),c=a===0?col.blue:col.orange;
+  line(g,xx-14*dir,yy,xx+12*dir,yy,c,2.2);
+  line(g,xx+7*dir,yy-5,xx+13*dir,yy,c,2.2);line(g,xx+7*dir,yy+5,xx+13*dir,yy,c,2.2);
+ }
+}
+function drawStrip(el,run,t,col){
+ const [g,w,h]=canvas(el),x=i=>30+(w-44)*i/200,y=p=>8+(h-53)*(.6-p)/1.8;
+ g.textAlign="right";g.fillStyle=col.sub;
+ g.setLineDash([4,3]);line(g,x(0),y(.5),x(200),y(.5),col.flag);g.setLineDash([]);
+ g.fillText("0.5",24,y(.5));g.fillText("−1.2",26,y(-1.2));
+ line(g,x(0),y(-1.2),x(200),y(-1.2),col.edge);
+ for(const k of w<360?[0,100,200]:[0,50,100,150,200]){
+   g.textAlign="center";g.fillText(String(k),x(k),h-9);
+   line(g,x(k),y(.5)+3,x(k),h-25,col.edge);
+ }
+ g.strokeStyle=col.teal;g.lineWidth=1.9;g.beginPath();
+ for(let k=0;k<=run.T;k++){
+  const z=y(run.states[2*k]);if(!k)g.moveTo(x(k),z);else g.lineTo(x(k),z);
+ }
+ g.stroke();
+ const inks=[col.blue,col.gray,col.orange];
+ for(let i=0;i<run.T;){
+  let j=i+1;while(j<run.T&&run.actions[j]===run.actions[i])j++;
+  g.fillStyle=inks[run.actions[i]];g.fillRect(x(i),h-36,x(j)-x(i),12);i=j;
+ }
+ line(g,x(t),4,x(t),h-21,col.ink,1.2);
+ g.fillStyle=col.ink;g.beginPath();g.arc(x(t),y(run.states[2*t]),3.4,0,7);g.fill();
+}
+function theme(){
+ const style=getComputedStyle(document.documentElement),col={};
+ for(const k of ["soft","line","ink","flag","teal","blue","orange","paper","gray","sub","edge"])
+ col[k]=style.getPropertyValue("--"+k).trim();
+ return col;
+}
+const panels=["A","B"].map((letter)=>{
+ const panel=$("panel").content.firstElementChild.cloneNode(true);
+ const child=name=>panel.querySelector("."+name);
+ child("letter").textContent=letter;
+ const which=child("which"),when=child("when");
+ which.setAttribute("aria-label",letter+" 模型与处理");when.setAttribute("aria-label",letter+" 训练阶段");
+ const keys=[];
+ for(const k of Object.keys(D.kinds))for(const a of Object.keys(D.arms))if(valid(k+"/"+a))keys.push(k+"/"+a);
+ options(which,keys,"keep/RBC",title);
+ which.addEventListener("change",()=>{preset.value=custom;loadOptions()});
+ when.addEventListener("change",()=>{preset.value=custom;load()});
+ $("panels").append(panel);
+ return {which,when,child};
+});
+function paint(){
+ const n=Number(time.value),col=theme();
+ $("tick").textContent="第 "+n+" 步";
+ time.setAttribute("aria-valuetext","第 "+n+" 步");
+ for(const p of panels){
+  const r=p.run;if(!r)continue;
+  const t=Math.min(n,r.T),x=r.states[2*t],v=r.states[2*t+1],a=r.actions[t];
+  p.child("px").textContent=x.toFixed(3);p.child("pv").textContent=(v>0?"+":"")+v.toFixed(4);
+  const act=p.child("pa");
+  act.textContent=t===r.T?(r.goal?"已到顶":"已超时"):["← 左推","滑行","右推 →"][a];
+  act.style.color=[col.blue,col.sub,col.orange][a]||col.ink;
+  drawLand(p.child("land"),x,a,col);drawStrip(p.child("path"),r,t,col);
+ }
+}
+function load(){
+ halt();
+ for(const p of panels){
+  const ids=data(p.which.value,seed.value,p.when.value);
+  const id=ids[Number(start.value)];
+  p.run=loadTrial(D,id,Number(start.value));
+  const r=p.child("result");
+  r.textContent=p.run.goal?p.run.T+" 步到顶":"200 步未到顶";r.className="result "+(p.run.goal?"goal":"fail");
+  p.child("total").textContent="本模型到顶 "+ids.reduce((n,j)=>n+(j&1),0)+" / 64";
+ }
+ time.max=String(Math.max(...panels.map(p=>p.run.T)));
+ time.value="0";halt();paint();
+}
+function loadOptions(initial){
+ const ss=Object.keys(D.trials[panels[0].which.value]).filter(s=>D.trials[panels[1].which.value][s]).sort();
+ options(seed,ss,seed.value);
+ panels.forEach((p,i)=>{
+   const all=selection(p.which.value,seed.value);
+   options(p.when,all,initial?.[i]??p.when.value,n=>n==="0"?(p.which.value.startsWith("head/")?"换头后":"离线结束"):"第 "+n+" 块");
+ });
+ load();
+}
+function setPreset(){
+ if(preset.value===custom)return;
+ const [,a,b,c,d]=presets[Number(preset.value)];
+ panels[0].which.value=a;panels[1].which.value=c;
+ loadOptions([b,d]);
+}
+function frame(stamp){
+ if(previous){
+  elapsed+=Math.min(150,stamp-previous)*Number($("speed").value)/1000;
+  const steps=Math.floor(elapsed);
+  if(steps){
+   elapsed-=steps;time.value=String(Math.min(Number(time.max),Number(time.value)+steps));paint();
+  }
+ }
+ previous=stamp;
+ if(time.value===time.max)halt();else timer=requestAnimationFrame(frame);
+}
+play.addEventListener("click",()=>{
+ if(timer){halt();return}
+ if(time.value===time.max){time.value="0";paint()}
+ play.textContent="暂停";previous=0;elapsed=0;timer=requestAnimationFrame(frame);
+});
+$("home").addEventListener("click",()=>{time.value="0";halt();paint()});
+time.addEventListener("input",()=>{halt();paint()});
+preset.addEventListener("change",setPreset);seed.addEventListener("change",()=>loadOptions());start.addEventListener("change",load);
+new ResizeObserver(()=>paint()).observe($("panels"));
+matchMedia("(prefers-color-scheme: dark)").addEventListener("change",paint);
+presets.forEach(([label,a,,c],i)=>{if(valid(a)&&valid(c))option(preset,i,label)});
+option(preset,custom,"自选对照");
+D.starts.forEach((x,i)=>option(start,i,(D.reset0+i)+"  ·  "+x.toFixed(4)));
+$("archive").textContent=D.n_models.toLocaleString()+" 个模型时点  /  每个 64 局";
+if(D.preview){$("notice").hidden=false;$("notice").textContent="本地排版测试，仅含现有时点"}
+setPreset();
+</script>
+</body>
+</html>

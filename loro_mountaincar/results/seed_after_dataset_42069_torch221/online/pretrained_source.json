@@ -1,0 +1,8 @@
+{
+  "source": "local pretraining",
+  "relative_path": "results\\seed_after_dataset_42069_torch221\\offline\\models\\MountainCar_ddqn_pretrain_7b_3000_steps_10.pkl",
+  "local_path": "results\\seed_after_dataset_42069_torch221\\offline\\models\\MountainCar_ddqn_pretrain_7b_3000_steps_10.pkl",
+  "sha256": "7d407a925304c1cdbeb554a2440aa86c834f81f13f188715e43a204672af8039",
+  "pretrain_seed": 42069,
+  "pretrain_steps": 3000
+}

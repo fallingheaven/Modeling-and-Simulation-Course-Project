@@ -1,0 +1,12 @@
+{
+  "base": "332e2e6db22ee0c12cd58c497bda99006c09f3f18b1a3e0971d2eb52330effe2",
+  "arm": "P",
+  "decoder": "greedy_renormalized_first_digit",
+  "new_zero": null,
+  "token_ids": [
+    16,
+    17,
+    18
+  ],
+  "runner": "d03f7cb88b80a87f0f9f1809f6f3918ef84ed3d0ea68bdac357780dfa9f06791"
+}

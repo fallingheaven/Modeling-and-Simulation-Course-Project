@@ -1,0 +1,9 @@
+online_rng,eval_env,eval_numpy_draw,online_return,improved,train_goals,first_train_goal_block
+continue,separate,False,-52618.0,110,96,5.0
+continue,separate,True,-58000.0,0,0,
+continue,training,False,-58000.0,0,0,
+continue,training,True,-58000.0,0,0,
+reset,separate,False,-56554.0,39,27,8.0
+reset,separate,True,-52934.0,80,73,4.0
+reset,training,False,-58000.0,0,0,
+reset,training,True,-58000.0,0,0,

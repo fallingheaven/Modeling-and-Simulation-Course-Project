@@ -1,0 +1,10 @@
+.conda/
+__pycache__/
+.pytest_cache/
+d3rlpy_logs/
+outputs_smoke*/
+*.log
+models/
+checkpoint.pkl
+checkpoint.tmp
+*.d3

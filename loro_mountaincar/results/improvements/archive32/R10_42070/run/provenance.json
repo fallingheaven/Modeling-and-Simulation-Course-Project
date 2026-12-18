@@ -1,0 +1,60 @@
+{
+  "config": {
+    "arm": "R10",
+    "seed": 42070,
+    "online_seed": 52070,
+    "online_blocks": 290,
+    "target_update_interval": 200
+  },
+  "fingerprint": {
+    "files": {
+      "train.py": "6e1a4f80dcd305b3bb42568d6c05a902e059222327cc529ec5845fe3ae271e41",
+      "experiment_state.py": "aae0425be901841ef4b9b37fa0228cd052443e8f5a355eea0285e665402cec2e",
+      "dataset_utils.py": "2b3768da4ce516ba9f071b1c12d706f311113fa9cb00fa1c36df35b90b44f132",
+      "mountaincar_core.py": "8752838226081ad793f470971e49bd3e9dbcdb9812304d7868c7ef863b35dd6a"
+    },
+    "versions": {
+      "torch": "2.5.1+cu121",
+      "d3rlpy": "2.6.1",
+      "gymnasium": "0.29.1",
+      "numpy": "2.2.6"
+    },
+    "torch_threads": 16,
+    "arm": "R10",
+    "seed": 42070,
+    "corpus": "e6c6511d71e636d5801c5521585fd6ff13469ea8a1fa8a6f05ad51f6d9b7e059",
+    "objective": "td",
+    "fmt": "author_shift",
+    "runner": "952fef7309dce78d0b9e744214fbe3296b5d031fcc197d4c59060aef0ffee8ee",
+    "dependencies": {
+      "train_improvements.py": "1214e4f4f841c8c427d001d89f6c7e8abd32f1064ee780b1d451c44830e55f4e",
+      "train_followups.py": "1c353a6135512fd8347d574dc4d60342db94fb73718d59e1b376883828a080ba",
+      "run_step5_short.py": "62237efbc175ac3496e0ea6322a46763f8ec8c59b023912ee5b3db7472764a3b",
+      "run_step5_boundary.py": "28a3def6f337b5d709a4c826ddbf8adc273f519e4ba9a1ba1935e9ea08e46eb9",
+      "run_step5_controls.py": "0a90b47c165ef1de8cdf3e64fd732f7097ceab30c8b1ca770ac740e98264e0ac",
+      "audit_step6_cache.py": "a7e06c42f8b7304c383bd3041519ea653d886809ade29e743c57d3b90635f82d",
+      "prompt_pair.py": "bb8a3a7afbed40e01cdbe7dbf00d2a202fa1ba2fe0f6a88a8ab3f6d31b4c988e",
+      "improvement_data.py": "404b211ccaee5a667b102a954a40c6e056898097a772bcc1825a6657c1642501"
+    },
+    "initial_sha256": "a0e0aa8f1a1fcd999b3a2d9166346ac6b28f12f23ee1071ce06185b7c52e08ed"
+  },
+  "initial_returns": [
+    -100.0,
+    -100.0,
+    -100.0,
+    -100.0,
+    -100.0,
+    -100.0,
+    -100.0,
+    -100.0,
+    -100.0,
+    -100.0
+  ],
+  "start_rng": "16d55eb8f6858854c69c4a7a6632ff95500e56912a9b0bce95533d5525428716",
+  "ready_rng": "8f4d0752f81d004ed06b8bb3ef151469a7b189b5872b0759b7e590ab13a5b04f",
+  "start_step": 3000,
+  "buffer_count": 0,
+  "encoder": "6c18a01a952a9619efe08e0ca459af685406e0af9aec4263ea46e403252a5bb9",
+  "head": "9c032630696eb087ec6035902ee8f84bcc57952dea4ec7ffda22ca76e28e8ea3",
+  "start_model_sha256": "a0e0aa8f1a1fcd999b3a2d9166346ac6b28f12f23ee1071ce06185b7c52e08ed"
+}

@@ -1,0 +1,4 @@
+condition,curve_points,online_blocks,cumulative_return,online_cumulative_return,first_improved_online_block,improved_online_blocks,last_100_mean,last_500_mean,figure2_prefix_mean,fixed_start_trials,fixed_start_successes,fixed_start_mean_return,fixed_start_mean_peak
+LLM pretrain,6000,5990,-1200000.0,-1198000.0,,0,-200.0,-200.0,-200.0,64,0,-200.0,-0.2619133209809661
+Random pretrain,6000,5990,-902848.0,-900848.0,866.0,4152,-134.33,-130.284,-200.0,64,64,-132.734375,0.5292889280244708
+On-policy pretrain,6000,5990,-1199922.0,-1197922.0,591.0,2,-200.0,-200.0,-200.0,64,0,-200.0,-0.4703015675768256

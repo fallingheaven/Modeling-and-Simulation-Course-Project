@@ -1,0 +1,7 @@
+{
+  "gamma": 0.99,
+  "models": 50,
+  "total_starts": 3200,
+  "source": "58c446c9ea8b1cc702505aa502f9992b992cdf4198a7392505026332f6bde962",
+  "starts_sha256": "462856248ff884984e3a3c5a259be84423d369c8452bfb8e656a4e8853e94ed5"
+}

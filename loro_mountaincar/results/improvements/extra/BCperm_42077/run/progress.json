@@ -1,0 +1,15 @@
+{
+  "arm": "BCperm",
+  "seed": 42077,
+  "online_seed": 52077,
+  "online_blocks": 290,
+  "target_update_interval": 200,
+  "status": "complete",
+  "completed": 290,
+  "grad_step": 60742,
+  "first_online": -200.0,
+  "checkpoint_sha256": "69ca64f0236ba5a9a09f18442a23765dac63856068500a4848aeac97a65e830d",
+  "curve_sha256": "535c71c0c3bba201e36f8e6b354066d9fbae8bb565b4176800011a4ff64c5db6",
+  "score": -59567.0,
+  "model_sha256": "0724169981a0fb5a927646b0a02c7b9c8ac8648b1081eeeae48bf8fac4ad8b28"
+}

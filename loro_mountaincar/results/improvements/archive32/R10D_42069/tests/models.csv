@@ -1,0 +1,11 @@
+arm,seed,block,scheduled,first_event,rolling_event,path,sha256,updates
+R10D,42069,0,1,0,0,results/improvements/archive32/R10D_42069/run/models/b0.d3,8ae71881a028d0654e84bdf63b3c73dfc9f9b6be9969b392ba4b7fa61a781836,3000
+R10D,42069,1,1,0,0,results/improvements/archive32/R10D_42069/run/models/b1.d3,8ae71881a028d0654e84bdf63b3c73dfc9f9b6be9969b392ba4b7fa61a781836,3000
+R10D,42069,9,0,1,0,results/improvements/archive32/R10D_42069/run/models/b9.d3,1a080cb2371863b890bc39fe60c74a17abccfa9f4fc57d72ff88a42887b9fb5a,4542
+R10D,42069,10,1,0,0,results/improvements/archive32/R10D_42069/run/models/b10.d3,704cb63e7c0037a01419cdf3579747456725a016f7b8715deee789d1af96f587,4742
+R10D,42069,18,0,0,1,results/improvements/archive32/R10D_42069/run/models/b18.d3,d512770dec315d6d424ffe9ab9c114dcc40b25566b35b0573838073224005f2e,6342
+R10D,42069,50,1,0,0,results/improvements/archive32/R10D_42069/run/models/b50.d3,dc40d4bc98523a7ca6ee6fc551c80289ed4f6f27b0ad8299532394e64708cdc2,12742
+R10D,42069,100,1,0,0,results/improvements/archive32/R10D_42069/run/models/b100.d3,837418ad0188c0898e0691a21897d386054c832c3c3ab8e81f93efc8d0c808fd,22742
+R10D,42069,200,1,0,0,results/improvements/archive32/R10D_42069/run/models/b200.d3,9a7e04bfce13a10e7b42c046c04d628a3517935e64d28ba1af9a1cd528a685e3,42742
+R10D,42069,270,1,0,0,results/improvements/archive32/R10D_42069/run/models/b270.d3,53a4f0bd8cee75beb4276637aadd4dab20186018178a946957e028101c3a65d4,56742
+R10D,42069,290,1,0,0,results/improvements/archive32/R10D_42069/run/models/b290.d3,87f9e3c1ca5f5d913a673075fbb9383f48981e89d822025b9921945662d64ca2,60742

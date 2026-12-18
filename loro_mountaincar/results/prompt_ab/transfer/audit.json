@@ -1,0 +1,12 @@
+{
+  "script": "b411a609a0a5784cd7be2df68e22f7af92f962ac3e0eb95d7691d3cb9ed42af2",
+  "states": 200,
+  "policies": 100,
+  "files": {
+    "agreement.csv": "8c98ab52a33856c436c6273d53276d77182b0e0d589b66ca007174a792cf1d03",
+    "changes.csv": "f6c67b4d4f5be12d30e766ed757ea491e47eae57bec95b4e7384694293031d0e",
+    "choices.csv": "13c0b817d83c6d89e09f705cf8dac79adc772ab73344bb9934682b4e749fe660"
+  },
+  "labels": "2e8da1740ef6c08b0ebfe6d5c2de70674dd0c63748c526838d8d46d0d4f2b030",
+  "primary": "f8f766eb6f5aee5160b04ad93b03bb1ee78c818659693e972cb8fefb483544e6"
+}

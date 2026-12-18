@@ -1,0 +1,14 @@
+arm,seed,block,scheduled,first_event,rolling_event,path,sha256,updates
+JSboth,42070,0,1,0,0,results/improvements/jev_score/continuity/42070/run/models/b0.d3,039b1cc2420736c663868f1b4e1d50a4e6a68ed4263e9feca6323e19230656b5,3000
+JSboth,42070,1,1,1,0,results/improvements/jev_score/continuity/42070/run/models/b1.d3,039b1cc2420736c663868f1b4e1d50a4e6a68ed4263e9feca6323e19230656b5,3000
+JSboth,42070,2,0,0,0,results/improvements/jev_score/continuity/42070/run/models/b2.d3,64970799f4c6d0e289d72dde90dded9304eaa8233b272d5a8f29d7d33c46625f,3142
+JSboth,42070,3,0,0,0,results/improvements/jev_score/continuity/42070/run/models/b3.d3,ba6080c903ee047ae42f20366d7f1db66f78698c6ecfd8e644aee464dc78e082,3342
+JSboth,42070,5,0,0,0,results/improvements/jev_score/continuity/42070/run/models/b5.d3,dfd2ceba64f48cc2097199f01b49ead987a1134af7b63f990355e03c27b43759,3742
+JSboth,42070,10,1,0,1,results/improvements/jev_score/continuity/42070/run/models/b10.d3,50f4c4457e2393bff937b61203f30ffc6f04b9c7171a0ce54cc79e60a0f793d6,4742
+JSboth,42070,20,0,0,0,results/improvements/jev_score/continuity/42070/run/models/b20.d3,c08b0c9b8697b29f92d9bc3bc8ce8c6378be8be30cdf81ef9581f595c3cc47d8,6742
+JSboth,42070,50,1,0,0,results/improvements/jev_score/continuity/42070/run/models/b50.d3,0c53e641598ae49a770571f15301d8e2ca553cadbf41ac04d63e6f1949dbd6f7,12742
+JSboth,42070,100,1,0,0,results/improvements/jev_score/continuity/42070/run/models/b100.d3,8f93bbe65d3677fc3ea931b7247caea34c30054ebce58dedac255a61c91c14e3,22742
+JSboth,42070,150,0,0,0,results/improvements/jev_score/continuity/42070/run/models/b150.d3,4d49260ed7771e02756a5360e527207d1d5d1bbfac1c22c00bb6592dcde1a65f,32742
+JSboth,42070,200,1,0,0,results/improvements/jev_score/continuity/42070/run/models/b200.d3,d0d6c68e152a0b58b46a7daffc9c596d1dfde25afc0a8b067d2f93288d6d3bb1,42742
+JSboth,42070,250,0,0,0,results/improvements/jev_score/continuity/42070/run/models/b250.d3,c2e92ba5ab4fcff920231c2eff4cde0e6ead89ea535499333c55e9910032ec9c,52742
+JSboth,42070,290,1,0,0,results/improvements/jev_score/continuity/42070/run/models/b290.d3,0ec18d13625220910bef001f7bf7340c0dbc8463fe7b05e7560d7bacd72ba878,60742

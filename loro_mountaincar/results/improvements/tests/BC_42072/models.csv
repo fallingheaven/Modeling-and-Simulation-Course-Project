@@ -1,0 +1,15 @@
+arm,seed,block,scheduled,first_event,rolling_event,sha256,path,updates
+BC,42072,0,1,0,0,40126189017cd4332ea5de977dd86a2f32fd3725248eed7f02ebc3802048f233,results/improvements/train/BC_42072/b290/models/b0.d3,3000
+BC,42072,1,1,0,0,40126189017cd4332ea5de977dd86a2f32fd3725248eed7f02ebc3802048f233,results/improvements/train/BC_42072/b290/models/b1.d3,3000
+BC,42072,2,0,0,0,383f43a3f6f292199f7764f1286273d95d13064a499abc68fd8db0d6f79c1916,results/improvements/train/BC_42072/b290/models/b2.d3,3142
+BC,42072,3,0,0,0,436f3e8ed1128d3b590b2b5b765bee9f5786182ef76abba7994e7a01a8643eab,results/improvements/train/BC_42072/b290/models/b3.d3,3342
+BC,42072,5,0,0,0,b728e007dff274014b8e81f5b8ce37d465d4d29fabd91067a81ee196d687f6a5,results/improvements/train/BC_42072/b290/models/b5.d3,3742
+BC,42072,10,1,0,0,3c5c1494ec8e9b4f3473aec446042f1846f8dea53f4f94e318a0f7291f21195d,results/improvements/train/BC_42072/b290/models/b10.d3,4742
+BC,42072,20,0,0,0,0765ad00187292a31e743d8b917cd43972ad13ef54cced68acc01cd1600ff031,results/improvements/train/BC_42072/b290/models/b20.d3,6742
+BC,42072,50,1,0,0,75a49d3ca0883a5c5754bbb3d5a8bf9f4bd1ce367b90a6013d622ac4eca00cb4,results/improvements/train/BC_42072/b290/models/b50.d3,12742
+BC,42072,91,0,1,0,28fe58c59851c85b95693103b69a20b43ff2cfe3a311b56270c461f50d9a8c17,results/improvements/train/BC_42072/b290/models/b91.d3,20942
+BC,42072,100,1,0,0,1b2c7d819421e5000da8f055c98aa6088584bb9df4b319df53756500ae13cfae,results/improvements/train/BC_42072/b290/models/b100.d3,22742
+BC,42072,150,0,0,0,a2cade549cae609273f1c94487085a758e5065abcbbc0b9fb6404faec92423c5,results/improvements/train/BC_42072/b290/models/b150.d3,32742
+BC,42072,200,1,0,0,ca6f7918e3a34c6ab6301270475f461d0dbf6f287b5c707cc16de1490714bfe3,results/improvements/train/BC_42072/b290/models/b200.d3,42742
+BC,42072,250,0,0,0,00cad99a3b3e36ffc3151559d467cfa6b24709436cb15e4342fbf57c2d942f64,results/improvements/train/BC_42072/b290/models/b250.d3,52742
+BC,42072,290,1,0,0,c5c151433b193e870849513f5a005a12e167724993ea02505b548cab6c1bfb8c,results/improvements/train/BC_42072/b290/models/b290.d3,60742

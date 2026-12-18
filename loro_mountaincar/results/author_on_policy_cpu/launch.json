@@ -1,0 +1,7 @@
+{
+  "mkl_threads": 1,
+  "started_at": "2026-11-13T23:42:39.5489131+08:00",
+  "protocol": "author",
+  "omp_threads": 1,
+  "method": "on-policy"
+}

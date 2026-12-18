@@ -1,0 +1,12 @@
+{
+  "arm": "JSboth",
+  "seed": 42073,
+  "block": 290,
+  "weights": "532e5e6cb3338a77c3ff48b4ed1c7dadd6c5a6d56a54c1fcc0d57fef13f8b1d8",
+  "cache": "fb7f04fe22b83aa47c7bff34cdebc9be979ad98a84dbc7b1185a42362251fac1",
+  "score_code": "54e79870c126df49288584ab304ec480d8a828a8e0ca0b9c99433ab73d74e67e",
+  "engine": "4cd0e215db55f6894a4ca3e52be1298e3e85266a4972cfdbdfefe29ec9c1f5ec",
+  "gamma": 0.99,
+  "code": "63f37b0691b8a7717d2b8e4aa0b443d69a3a4cc28f925b55ac07cacb197511e3",
+  "table": "93f69352c49b5b3efb7f85f107ff956f91b6da0d2b14b994412186ad1e6ec9d8"
+}

@@ -1,0 +1,8 @@
+arm,seed,block,scheduled,first_event,rolling_event,sha256,path,updates
+JSdemo,42069,0,1,0,0,54eb8ff0ab979e495ab848d227b3e809a9e810360eef869e634076a341ac56d4,results/improvements/extra/JSdemo_42069/run/models/b0.d3,3000
+JSdemo,42069,1,1,0,0,54eb8ff0ab979e495ab848d227b3e809a9e810360eef869e634076a341ac56d4,results/improvements/extra/JSdemo_42069/run/models/b1.d3,3000
+JSdemo,42069,10,1,0,0,3087a409e76810c961e443ceed22fb1aa547c076016ea89f43709941e12e9a00,results/improvements/extra/JSdemo_42069/run/models/b10.d3,4742
+JSdemo,42069,50,1,0,0,1c61ef385401ac3d83675469ac974d402dbb6393c115e46a6bf4c49eb23c06ef,results/improvements/extra/JSdemo_42069/run/models/b50.d3,12742
+JSdemo,42069,100,1,0,0,9b90e82b5f691ef432b108301477ab566de95ef101f36e525c46b5dd9b682362,results/improvements/extra/JSdemo_42069/run/models/b100.d3,22742
+JSdemo,42069,200,1,0,0,88f029d0352da9ae25f85f98d3eccd996ccd99cf64168ac9b07666005573ae37,results/improvements/extra/JSdemo_42069/run/models/b200.d3,42742
+JSdemo,42069,290,1,0,0,6cc22ffcc7c62ffc93186a5197d8e5a6ab42c37f6e8543f54c6582df2f380229,results/improvements/extra/JSdemo_42069/run/models/b290.d3,60742

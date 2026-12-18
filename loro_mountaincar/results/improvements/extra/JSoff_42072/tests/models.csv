@@ -1,0 +1,15 @@
+arm,seed,block,scheduled,first_event,rolling_event,sha256,path,updates
+JSoff,42072,0,1,0,0,bceb0ec5c4054fffba46a016cc0daa1aacc54a59494b13eac5cda69ab32c49d1,results/improvements/extra/JSoff_42072/run/models/b0.d3,3000
+JSoff,42072,1,1,1,0,bceb0ec5c4054fffba46a016cc0daa1aacc54a59494b13eac5cda69ab32c49d1,results/improvements/extra/JSoff_42072/run/models/b1.d3,3000
+JSoff,42072,2,0,0,0,a72ca4a9ea5e57e1c3821f7d3d3304c42f86006fcc8aaab3f6269ddd988cb9f4,results/improvements/extra/JSoff_42072/run/models/b2.d3,3142
+JSoff,42072,3,0,0,0,6dd77030fbd43de7b14ec5f0c969cd071c14066857ebe18bd11bed53174f1e49,results/improvements/extra/JSoff_42072/run/models/b3.d3,3342
+JSoff,42072,5,0,0,0,34823847fc2b12b847b860f4cb00f31e6602a49d4dd10365343bc9eadc488970,results/improvements/extra/JSoff_42072/run/models/b5.d3,3742
+JSoff,42072,10,1,0,0,01332b7403c39c01a0909a53fc0d8b638fc64123c9409e56c2646035a4084128,results/improvements/extra/JSoff_42072/run/models/b10.d3,4742
+JSoff,42072,20,0,0,0,9fc0a91ce841ca4da551a86b28f7574e3722d14dcd83d11a5220c289ec145bbe,results/improvements/extra/JSoff_42072/run/models/b20.d3,6742
+JSoff,42072,50,1,0,0,ddf98af5b78e1ed170e538de636fe9043d41ca5d25ff816a273b86c73eb2965f,results/improvements/extra/JSoff_42072/run/models/b50.d3,12742
+JSoff,42072,100,1,0,0,04788cb95661e473a1fbe972b5d4207ac3a403a46d2b6eb19fc852ab645988dd,results/improvements/extra/JSoff_42072/run/models/b100.d3,22742
+JSoff,42072,150,0,0,0,4049a111f3d14b0a2e01f945df5116b9c56378604193ae849c528140a6c3b848,results/improvements/extra/JSoff_42072/run/models/b150.d3,32742
+JSoff,42072,200,1,0,0,ad9db1d514206c9c84cdc27bef78a937d74612ad5fdf8c8195d687b0b2a8858e,results/improvements/extra/JSoff_42072/run/models/b200.d3,42742
+JSoff,42072,250,0,0,0,8e72c725ea84722c36242d4680005d28563cdb99d5ea63c1d2fc0fbd92fc02f2,results/improvements/extra/JSoff_42072/run/models/b250.d3,52742
+JSoff,42072,284,0,0,1,3030b088691e0f7d8b4914ec449c73b5bf0b2baa7cddd38090fa80cf11464a27,results/improvements/extra/JSoff_42072/run/models/b284.d3,59542
+JSoff,42072,290,1,0,0,7765007996b36e9cedc158551bda5a30678256c524e14c9c73f66b7d24f164f4,results/improvements/extra/JSoff_42072/run/models/b290.d3,60742

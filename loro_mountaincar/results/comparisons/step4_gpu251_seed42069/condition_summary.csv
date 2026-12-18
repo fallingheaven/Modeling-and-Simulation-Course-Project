@@ -1,0 +1,6 @@
+condition,online_blocks,online_cumulative_return,first_improved_online_block,improved_online_blocks,learning_curve_area,last_100_mean,last_500_mean,first_10avg_ge_-190,first_10avg_ge_-170,first_50avg_ge_-150,model_online_blocks,target_update_interval,fixed_start_successes,fixed_start_trials
+LLM,5990,-943316.0,1115.0,3575,254684.0,-132.09,-131.966,2025.0,2375.0,2504.0,5990,200,64,64
+Random,5990,-1198000.0,,0,0.0,-200.0,-200.0,,,,5990,200,0,64
+On-policy pretrain,5990,-989651.0,466.0,2913,208349.0,-130.06,-130.07,2989.0,3061.0,3148.0,5990,200,64,64
+Online,5990,-992320.0,2006.0,3288,205680.0,-156.09,-147.086,2130.0,2404.0,2802.0,6000,1000,56,64
+LORO-mix,5990,-1198000.0,,0,0.0,-200.0,-200.0,,,,6000,1000,0,64

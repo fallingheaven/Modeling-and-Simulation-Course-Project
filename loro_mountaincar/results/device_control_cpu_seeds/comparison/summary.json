@@ -1,0 +1,274 @@
+{
+  "scope": "three independent seeds x matched CPU/CUDA pretraining",
+  "seed_device_results": [
+    {
+      "seed": 42069,
+      "pretrain_device": "CPU",
+      "online_blocks": 5990,
+      "full_round_cumulative_return": -1198000.0,
+      "full_round_mean_return": -200.0,
+      "first_improved_block": NaN,
+      "improved_blocks": 0,
+      "last_100_mean_return": -200.0,
+      "figure2_prefix_cumulative_return": -60000.0,
+      "model_sha256": "1dc4e88a3d8723bf3dafc21ea67166f74e90bcb64d7cd511262bb0943df142d2"
+    },
+    {
+      "seed": 42069,
+      "pretrain_device": "CUDA",
+      "online_blocks": 5990,
+      "full_round_cumulative_return": -889114.0,
+      "full_round_mean_return": -148.4330550918197,
+      "first_improved_block": 607.0,
+      "improved_blocks": 4153,
+      "last_100_mean_return": -130.53,
+      "figure2_prefix_cumulative_return": -60000.0,
+      "model_sha256": "b7a6f142d5e13f6f96e43efe6aee711a2a90159a351160343235df5724d578fd"
+    },
+    {
+      "seed": 42070,
+      "pretrain_device": "CPU",
+      "online_blocks": 5990,
+      "full_round_cumulative_return": -1197962.0,
+      "full_round_mean_return": -199.99365609348914,
+      "first_improved_block": 340.0,
+      "improved_blocks": 1,
+      "last_100_mean_return": -200.0,
+      "figure2_prefix_cumulative_return": -60000.0,
+      "model_sha256": "d84699744b37e849be3fbcd0cdb425176121a792d1ea227be8b7011073d440fa"
+    },
+    {
+      "seed": 42070,
+      "pretrain_device": "CUDA",
+      "online_blocks": 5990,
+      "full_round_cumulative_return": -815434.0,
+      "full_round_mean_return": -136.13255425709517,
+      "first_improved_block": 272.0,
+      "improved_blocks": 5502,
+      "last_100_mean_return": -135.57,
+      "figure2_prefix_cumulative_return": -59891.0,
+      "model_sha256": "8246f52160cf0dbddbcb012b4a45dc4ea7adc9f6f9163fbee8a36847aaa30969"
+    },
+    {
+      "seed": 42071,
+      "pretrain_device": "CPU",
+      "online_blocks": 5990,
+      "full_round_cumulative_return": -811351.0,
+      "full_round_mean_return": -135.450918196995,
+      "first_improved_block": 343.0,
+      "improved_blocks": 5125,
+      "last_100_mean_return": -124.59,
+      "figure2_prefix_cumulative_return": -60000.0,
+      "model_sha256": "974dccf9be66d51dca975da3a451a2fde64bf4d13c178aaf252573af8385eb2d"
+    },
+    {
+      "seed": 42071,
+      "pretrain_device": "CUDA",
+      "online_blocks": 5990,
+      "full_round_cumulative_return": -902496.0,
+      "full_round_mean_return": -150.66711185308847,
+      "first_improved_block": 343.0,
+      "improved_blocks": 3836,
+      "last_100_mean_return": -125.23,
+      "figure2_prefix_cumulative_return": -60000.0,
+      "model_sha256": "1f7f160dd5f672147e9c4d305495f17ee1c3890ea3583992664abf78e7197352"
+    }
+  ],
+  "device_mean_and_sample_std": [
+    {
+      "pretrain_device": "CPU",
+      "metric": "full_round_cumulative_return",
+      "seed_mean": -1069104.3333333333,
+      "sample_std": 223220.93538540092
+    },
+    {
+      "pretrain_device": "CPU",
+      "metric": "first_improved_block",
+      "seed_mean": 341.5,
+      "sample_std": 2.1213203435596424
+    },
+    {
+      "pretrain_device": "CPU",
+      "metric": "improved_blocks",
+      "seed_mean": 1708.6666666666667,
+      "sample_std": 2958.6314967115004
+    },
+    {
+      "pretrain_device": "CPU",
+      "metric": "last_100_mean_return",
+      "seed_mean": -174.86333333333334,
+      "sample_std": 43.537983799589675
+    },
+    {
+      "pretrain_device": "CPU",
+      "metric": "figure2_prefix_cumulative_return",
+      "seed_mean": -60000.0,
+      "sample_std": 0.0
+    },
+    {
+      "pretrain_device": "CUDA",
+      "metric": "full_round_cumulative_return",
+      "seed_mean": -869014.6666666666,
+      "sample_std": 46882.143309935534
+    },
+    {
+      "pretrain_device": "CUDA",
+      "metric": "first_improved_block",
+      "seed_mean": 407.3333333333333,
+      "sample_std": 176.52289747603095
+    },
+    {
+      "pretrain_device": "CUDA",
+      "metric": "improved_blocks",
+      "seed_mean": 4497.0,
+      "sample_std": 884.6699949698758
+    },
+    {
+      "pretrain_device": "CUDA",
+      "metric": "last_100_mean_return",
+      "seed_mean": -130.44333333333336,
+      "sample_std": 5.170544781097372
+    },
+    {
+      "pretrain_device": "CUDA",
+      "metric": "figure2_prefix_cumulative_return",
+      "seed_mean": -59963.666666666664,
+      "sample_std": 62.931179341669214
+    }
+  ],
+  "paired_differences": [
+    {
+      "seed": 42069,
+      "cpu_cumulative_return": -1198000.0,
+      "cuda_cumulative_return": -889114.0,
+      "difference_cuda_minus_cpu": 308886.0,
+      "cpu_first_improved_block": NaN,
+      "cuda_first_improved_block": 607.0,
+      "difference_first_improved_block": NaN,
+      "cpu_improved_blocks": 0,
+      "cuda_improved_blocks": 4153,
+      "difference_improved_blocks": 4153,
+      "cpu_last_100_mean": -200.0,
+      "cuda_last_100_mean": -130.53,
+      "difference_last_100_mean": 69.47,
+      "cpu_fixed_start_successes": 0,
+      "cuda_fixed_start_successes": 64
+    },
+    {
+      "seed": 42070,
+      "cpu_cumulative_return": -1197962.0,
+      "cuda_cumulative_return": -815434.0,
+      "difference_cuda_minus_cpu": 382528.0,
+      "cpu_first_improved_block": 340.0,
+      "cuda_first_improved_block": 272.0,
+      "difference_first_improved_block": -68.0,
+      "cpu_improved_blocks": 1,
+      "cuda_improved_blocks": 5502,
+      "difference_improved_blocks": 5501,
+      "cpu_last_100_mean": -200.0,
+      "cuda_last_100_mean": -135.57,
+      "difference_last_100_mean": 64.43,
+      "cpu_fixed_start_successes": 0,
+      "cuda_fixed_start_successes": 64
+    },
+    {
+      "seed": 42071,
+      "cpu_cumulative_return": -811351.0,
+      "cuda_cumulative_return": -902496.0,
+      "difference_cuda_minus_cpu": -91145.0,
+      "cpu_first_improved_block": 343.0,
+      "cuda_first_improved_block": 343.0,
+      "difference_first_improved_block": 0.0,
+      "cpu_improved_blocks": 5125,
+      "cuda_improved_blocks": 3836,
+      "difference_improved_blocks": -1289,
+      "cpu_last_100_mean": -124.59,
+      "cuda_last_100_mean": -125.23,
+      "difference_last_100_mean": -0.6400000000000006,
+      "cpu_fixed_start_successes": 64,
+      "cuda_fixed_start_successes": 64
+    }
+  ],
+  "weight_comparison": [
+    {
+      "seed": 42069,
+      "cpu_model_sha256": "1dc4e88a3d8723bf3dafc21ea67166f74e90bcb64d7cd511262bb0943df142d2",
+      "cuda_model_sha256": "b7a6f142d5e13f6f96e43efe6aee711a2a90159a351160343235df5724d578fd",
+      "max_abs_parameter_diff": 9.646639227867126e-05,
+      "mean_abs_parameter_diff": 6.404537974507578e-08,
+      "action_agreement": 0.9998,
+      "different_actions": 2,
+      "random_states": 10000
+    },
+    {
+      "seed": 42070,
+      "cpu_model_sha256": "d84699744b37e849be3fbcd0cdb425176121a792d1ea227be8b7011073d440fa",
+      "cuda_model_sha256": "8246f52160cf0dbddbcb012b4a45dc4ea7adc9f6f9163fbee8a36847aaa30969",
+      "max_abs_parameter_diff": 0.00024246051907539368,
+      "mean_abs_parameter_diff": 1.780435689317422e-08,
+      "action_agreement": 0.9999,
+      "different_actions": 1,
+      "random_states": 10000
+    },
+    {
+      "seed": 42071,
+      "cpu_model_sha256": "974dccf9be66d51dca975da3a451a2fde64bf4d13c178aaf252573af8385eb2d",
+      "cuda_model_sha256": "1f7f160dd5f672147e9c4d305495f17ee1c3890ea3583992664abf78e7197352",
+      "max_abs_parameter_diff": 5.2519142627716064e-05,
+      "mean_abs_parameter_diff": 2.726748863018379e-08,
+      "action_agreement": 0.9995,
+      "different_actions": 5,
+      "random_states": 10000
+    }
+  ],
+  "final_policy": [
+    {
+      "seed": 42069,
+      "pretrain_device": "CPU",
+      "fixed_start_trials": 64,
+      "fixed_start_successes": 0,
+      "fixed_start_mean_return": -200.0,
+      "fixed_start_mean_peak": -0.2619133209809661
+    },
+    {
+      "seed": 42069,
+      "pretrain_device": "CUDA",
+      "fixed_start_trials": 64,
+      "fixed_start_successes": 64,
+      "fixed_start_mean_return": -129.984375,
+      "fixed_start_mean_peak": 0.5284416330978274
+    },
+    {
+      "seed": 42070,
+      "pretrain_device": "CPU",
+      "fixed_start_trials": 64,
+      "fixed_start_successes": 0,
+      "fixed_start_mean_return": -200.0,
+      "fixed_start_mean_peak": -0.33268174016848207
+    },
+    {
+      "seed": 42070,
+      "pretrain_device": "CUDA",
+      "fixed_start_trials": 64,
+      "fixed_start_successes": 64,
+      "fixed_start_mean_return": -131.40625,
+      "fixed_start_mean_peak": 0.5289975227788091
+    },
+    {
+      "seed": 42071,
+      "pretrain_device": "CPU",
+      "fixed_start_trials": 64,
+      "fixed_start_successes": 64,
+      "fixed_start_mean_return": -123.921875,
+      "fixed_start_mean_peak": 0.5190871600061655
+    },
+    {
+      "seed": 42071,
+      "pretrain_device": "CUDA",
+      "fixed_start_trials": 64,
+      "fixed_start_successes": 64,
+      "fixed_start_mean_return": -126.359375,
+      "fixed_start_mean_peak": 0.5263582319021225
+    }
+  ]
+}

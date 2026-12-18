@@ -1,0 +1,6 @@
+{
+  "source": "legacy-local\\data\\cache_MountainCar_Neps_10.pkl",
+  "note": "Authors' released cache; not a local retraining run.",
+  "episodes_plotted": 300,
+  "pretrain_steps": 3000
+}

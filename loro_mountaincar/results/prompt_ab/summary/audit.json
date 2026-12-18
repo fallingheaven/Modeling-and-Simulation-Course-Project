@@ -1,0 +1,13 @@
+{
+  "script": "5266944e9b932e350d4d3620d5adb2e7bb53917f815d8942d8bb512c169c7a02",
+  "source": "59d2184868fa36a10e2ae73ff7f14d02562e1a6f4f2ccc4b99daaeec089f99ed",
+  "held_out": 20,
+  "files": {
+    "agreement.csv": "d0e4d9b67852b66e01f9de7e1cab9b20134ca347fb63e20b682b72e00e3277b8",
+    "feature_pairs.csv": "e94dc5f5a200da1118f74617f285022adcff7f4860585b5d0ac4d6ad036cd27b",
+    "features.csv": "516a865df9cb1c0e1e9ff3eee1ff6dbc1b8991f0b2b8bad1742b766d147b9cc8",
+    "fixed_pairs.csv": "f38d42dc12ae8f8c027b68aa28b8b4a230d7963467d2dc691107a28a9e9be0d7",
+    "held_out.csv": "7a400001f539863edc554a30b10bf087f317505d1de0d6b6802cc734529610d7",
+    "switches.csv": "c1732636ea4f1d778ca84be784a967dc46a87a2efd3a5675e1dd0aef8862defb"
+  }
+}

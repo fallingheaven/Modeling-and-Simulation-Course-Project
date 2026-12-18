@@ -1,0 +1,14 @@
+arm,seed,block,scheduled,first_event,rolling_event,sha256,path,updates
+D,42071,0,1,0,0,1f21ac7f6259533e17a90903b28928b6d1a1b3c20d1f01b995713d7c888d914b,results/improvements/train/D_42071/b290/models/b0.d3,3000
+D,42071,1,1,0,0,1f21ac7f6259533e17a90903b28928b6d1a1b3c20d1f01b995713d7c888d914b,results/improvements/train/D_42071/b290/models/b1.d3,3000
+D,42071,2,0,0,0,5abf448dd4a715528b97732b97a7ff7a3d303b3573158d3c9c08c036a18ab6cc,results/improvements/train/D_42071/b290/models/b2.d3,3142
+D,42071,3,0,0,0,6858bdaef7258ed03f34c7db36591cae3fd83efcad36e8524bef42d37ce850ed,results/improvements/train/D_42071/b290/models/b3.d3,3342
+D,42071,5,0,0,0,f79c8fe97390daa067f77b3fd8c772522b46a414668e559d181062c767b69662,results/improvements/train/D_42071/b290/models/b5.d3,3742
+D,42071,10,1,0,0,35402e7011ca9dc29a0121d2701fa7ca035f4a06fa4387622a46232de3577033,results/improvements/train/D_42071/b290/models/b10.d3,4742
+D,42071,20,0,0,0,35b7ca0a1ae50b49ff1ece0dc53441fde99f084123529011b24a342db3406c0b,results/improvements/train/D_42071/b290/models/b20.d3,6742
+D,42071,50,1,0,0,c931d6292c8611a6daa33717ed2d7888dfc13567c13e15cb68057463c2d55892,results/improvements/train/D_42071/b290/models/b50.d3,12742
+D,42071,100,1,0,0,dcb3286ce3fbb1cf102f9b98ec4db0c534a56b6aa6fe9b35cedf13fe8208e2f5,results/improvements/train/D_42071/b290/models/b100.d3,22742
+D,42071,150,0,0,0,78351f3d1752c656f8c40e19786be496eb78fad2525df56c6e3f5e5fe8a60b25,results/improvements/train/D_42071/b290/models/b150.d3,32742
+D,42071,200,1,0,0,a99b1e6891581977b47dba211d59767de9125d6be38e0fcdc0aa8226a28a79c6,results/improvements/train/D_42071/b290/models/b200.d3,42742
+D,42071,250,0,0,0,91c143762e20d320aa5294e5514cb49789e88d9af8ff7c15b9fedfbc5439827e,results/improvements/train/D_42071/b290/models/b250.d3,52742
+D,42071,290,1,0,0,1f0f3fe351aa1daae9e5afec3ec44930ee9d6801b632be55f50b56e0903db329,results/improvements/train/D_42071/b290/models/b290.d3,60742

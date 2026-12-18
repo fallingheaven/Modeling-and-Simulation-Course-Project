@@ -1,0 +1,8 @@
+arm,seed,block,scheduled,first_event,rolling_event,sha256,path,updates
+B,42070,0,1,0,0,977183fa21f7ae794c98e0e9ac987f846f06863ba9d2dac74dd4a41c34b7e23c,results/prompt_ab/train/B_42070/b290/models/b0.d3,3000
+B,42070,1,1,0,0,977183fa21f7ae794c98e0e9ac987f846f06863ba9d2dac74dd4a41c34b7e23c,results/prompt_ab/train/B_42070/b290/models/b1.d3,3000
+B,42070,10,1,0,0,50f6eaadb0a80dca765867d18b0439e9ff67fd1da8f8b0bb5f2040dafe57102e,results/prompt_ab/train/B_42070/b290/models/b10.d3,4742
+B,42070,50,1,0,0,e3b3120b1819dbe51f807b9e22ad1087d8dc0f6f97249f7562802433a1c6db5e,results/prompt_ab/train/B_42070/b290/models/b50.d3,12742
+B,42070,100,1,0,0,debebdb19c7f5907a7f1c53f08128093576119a8b2c4c9c1a505be5113ec01f1,results/prompt_ab/train/B_42070/b290/models/b100.d3,22742
+B,42070,200,1,0,0,f1746d90bdfb57a6a961ad19e36cb71f8ef812a232542093b7555a524a6e5269,results/prompt_ab/train/B_42070/b290/models/b200.d3,42742
+B,42070,290,1,0,0,8de84c049fc19ec7f8f082a058d84448b1dbbb2aae662ea394bff9888d71242b,results/prompt_ab/train/B_42070/b290/models/b290.d3,60742
